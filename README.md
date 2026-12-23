@@ -1,6 +1,6 @@
 # Training Cave – całoroczny basen treningowy przy domu
 
-![Widok z góry bez dachu](rysunki/rzut_z_gory.jpg)
+![Widok z góry bez dachu](rysunki/widok_z_gory.jpg)
 
 Projektuję prywatny budynek z torem 15 m, fitness i odnową. Udostępniam koncepcję, żeby wspólnie znaleźć lepsze i tańsze rozwiązania. Możesz też zrobić na jej podstawie własną wersję.
 
