@@ -25,7 +25,7 @@
 - Podczas postoju, pod pokrywą, wystarcza ok. 30–40 m³/h świeżego powietrza.
 
 ## Maszynownia
-Na 8,75 m² mieści się centrala, osuszanie, filtr, pompa i podgrzewacz wody. Ciasno jest w jednym miejscu: tam, gdzie krzyżują się kanały nawiewu i wywiewu, brakuje ok. 3 cm.
+Na 8,7 m² mieści się centrala, osuszanie, filtr, pompa i podgrzewacz wody. Ciasno jest w jednym miejscu: tam, gdzie krzyżują się kanały nawiewu i wywiewu, brakuje ok. 3 cm.
 
 ## Lato i zima
 - **Zima:** powietrze z zewnątrz jest suche, więc osusza halę. Centrala odzyskuje ciepło.

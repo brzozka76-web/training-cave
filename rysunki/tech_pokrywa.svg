@@ -6,9 +6,9 @@
 <text x='24' y='56' class='tl'>Training Cave, 2026-12-23. Koncepcja - wymiary wstepne. Rama alu z membrana, 3 segmenty; dzwigary BSH 140 x 360 bez otworow, folia aluminiowa pod dzwigarami.</text>
 <text x='90' y='108' class='tt'>A: Rzut - wal, rolki, pasy, naped (widok z gory, dach pominiety)</text>
 <rect x='90' y='130' width='1190' height='504' fill='#f4f9fc' stroke='#333' stroke-width='3'/>
-<rect x='90' y='130' width='690.2' height='245' fill='#efe8dc' stroke='#999'/>
+<rect x='90' y='130' width='690.2' height='242.9' fill='#efe8dc' stroke='#999'/>
 <text x='279' y='252.5' class='ts' style='fill:#7f6a4a'>maszynownia / fitness / szatnia (pas N, strona sucha)</text>
-<rect x='90' y='375' width='781.2' height='8.4' fill='#7f8c8d'/><text x='786.5' y='252.5' class='ts' style='fill:#7f6a4a'>WC / prysznic</text>
+<rect x='90' y='372.9' width='781.2' height='10.5' fill='#7f8c8d'/><text x='786.5' y='252.5' class='ts' style='fill:#7f6a4a'>WC / prysznic</text>
 <polygon points='1151.9,130 1280,130 1280,258.1 1210,258.1 1151.9,200' fill='#e3f2fa' stroke='#2b7bb0'/><text x='1190.4' y='189.5' class='ts'>jacuzzi</text>
 <rect x='160' y='403' width='1050' height='161' fill='#bfe3f5' stroke='#2b7bb0' stroke-width='2'/>
 <rect x='154.4' y='397.4' width='353.5' height='172.2' fill='none' stroke='#7d3c98' stroke-width='2' stroke-dasharray='8 4'/>
@@ -79,7 +79,7 @@
 <text x='94.8' y='1137.1' class='ts'>polka N 0,28</text><text x='417.8' y='1137.1' class='ts'>plaza S 1,00</text>
 <rect x='498.5' y='844.5' width='17.1' height='275.5' fill='#aeb6bf' stroke='#555'/><rect x='515.6' y='795.1' width='19' height='324.9' fill='#e9ecef' stroke='#777'/>
 <text x='424.4' y='1020.3' class='ts'>slup S 18 +</text><text x='424.4' y='1033.6' class='ts'>EPS 20</text>
-<rect x='147' y='861.8' width='11.4' height='258.2' fill='#eef0f1' stroke='#555'/><text x='91.9' y='1034.5' class='ts'>sciana</text><text x='91.9' y='1047.8' class='ts'>dzialowa</text>
+<rect x='144.2' y='861.8' width='14.3' height='258.2' fill='#eef0f1' stroke='#555'/><text x='91.9' y='1034.5' class='ts'>sciana</text><text x='91.9' y='1047.8' class='ts'>dzialowa</text>
 <polygon points='90,864.9 513.7,843.7 513.7,809.5 90,830.7' fill='#d7b98e' stroke='#8a6a3a' opacity='0.6'/>
 <text x='185' y='844' class='ts'>dzwigar 140 x 360 (w tle)</text>
 <rect x='151.8' y='816' width='9.5' height='11.4' fill='#a8865c' stroke='#6b4520'/>

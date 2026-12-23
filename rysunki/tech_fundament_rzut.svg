@@ -52,13 +52,13 @@
 <text x='525.1' y='546.8' class='tb' style=''>NIECKA 15,00 x 2,30: plyta 15,70 x 3,00 x 0,20 (-1,30 / -1,50) na XPS 20, bloczki styropianowe z betonem + XPS 10, obsypana</text>
 <text x='525.1' y='580.1' class='ts' style=''>spod scian niecki -1,30 > spod law -1,40: obciazenie law nie daje parcia na sciany niecki</text>
 <rect x='143.26' y='435.8' width='811.04' height='20.72' fill='#e59866' stroke='#a04000' stroke-width='1.2'/>
-<line x1='129.94' y1='451.34' x2='951.34' y2='451.34' stroke='#7d6608' stroke-width='3' stroke-dasharray='8 4'/>
-<line x1='314.94' y1='192.34' x2='314.94' y2='446.9' stroke='#7d6608' stroke-width='3' stroke-dasharray='8 4'/>
-<line x1='745.62' y1='192.34' x2='745.62' y2='446.9' stroke='#7d6608' stroke-width='3' stroke-dasharray='8 4'/>
-<line x1='850.7' y1='192.34' x2='850.7' y2='446.9' stroke='#7d6608' stroke-width='3' stroke-dasharray='8 4'/>
+<line x1='129.94' y1='450.05' x2='951.34' y2='450.05' stroke='#7d6608' stroke-width='3' stroke-dasharray='8 4'/>
+<line x1='314.94' y1='192.34' x2='314.94' y2='445.61' stroke='#7d6608' stroke-width='3' stroke-dasharray='8 4'/>
+<line x1='745.62' y1='192.34' x2='745.62' y2='445.61' stroke='#7d6608' stroke-width='3' stroke-dasharray='8 4'/>
+<line x1='850.7' y1='192.34' x2='850.7' y2='445.61' stroke='#7d6608' stroke-width='3' stroke-dasharray='8 4'/>
 <line x1='855.14' y1='287.8' x2='940.24' y2='287.8' stroke='#7d6608' stroke-width='3' stroke-dasharray='8 4'/>
 <line x1='940.24' y1='192.34' x2='940.24' y2='287.8' stroke='#7d6608' stroke-width='3' stroke-dasharray='8 4'/>
-<line x1='947.64' y1='369.2' x2='947.64' y2='446.9' stroke='#7d6608' stroke-width='3' stroke-dasharray='8 4'/>
+<line x1='947.64' y1='369.2' x2='947.64' y2='445.61' stroke='#7d6608' stroke-width='3' stroke-dasharray='8 4'/>
 <text x='152.14' y='241.18' class='tb' style=''>MASZYNOWNIA</text>
 <text x='421.5' y='241.18' class='tb' style=''>FITNESS</text>
 <text x='758.2' y='241.18' class='tb' style=''>SZATNIA</text>
@@ -172,14 +172,14 @@
 <line x1='906.84' y1='1072.4' x2='906.84' y2='1015.2' stroke='#17202a' stroke-width='2'/>
 <line x1='984.32' y1='984' x2='927.12' y2='984' stroke='#6e2c00' stroke-width='1.5'/>
 <line x1='927.12' y1='885.2' x2='887.6' y2='885.2' stroke='#555' stroke-width='1' stroke-dasharray='4 3'/>
-<rect x='501.76' y='958' width='16.64' height='46.8' fill='#fff' stroke='none'/>
+<rect x='499.94' y='958' width='18.46' height='46.8' fill='#fff' stroke='none'/>
 <rect x='487.2' y='981.92' width='29.12' height='20.8' fill='#e59866' stroke='#a04000' stroke-width='1.2'/>
 <rect x='516.32' y='981.92' width='2.08' height='22.88' fill='#fcf3cf' stroke='#1c2833' stroke-width='1.2'/>
-<rect x='501.76' y='961.12' width='1.04' height='20.8' fill='url(#xps)' stroke='none'/>
-<rect x='515.28' y='961.12' width='3.12' height='20.8' fill='url(#xps)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='499.94' y='961.12' width='1.04' height='20.8' fill='url(#xps)' stroke='none'/>
+<rect x='513.46' y='961.12' width='4.94' height='20.8' fill='url(#xps)' stroke='#1c2833' stroke-width='1.2'/>
 <rect x='515.28' y='958' width='29.12' height='3.12' fill='#aed6f1' stroke='#1c2833' stroke-width='1.2'/>
-<rect x='502.8' y='947.6' width='12.48' height='34.32' fill='#c98f4a' stroke='#1c2833' stroke-width='1.2'/>
-<rect x='502.8' y='885.2' width='12.48' height='62.4' fill='#fdebd0' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='500.98' y='947.6' width='12.48' height='34.32' fill='#c98f4a' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='499.68' y='885.2' width='15.6' height='62.4' fill='#fdebd0' stroke='#1c2833' stroke-width='1.2'/>
 <text x='523.6' y='900.8' class='ts' style=''>sciana dzialowa fitness / hala na stelazu</text>
 <line x1='862.64' y1='1103.6' x2='820' y2='1128.2' stroke='#8e44ad' stroke-width='1.5' stroke-dasharray='5 3'/>
 <text x='580.8' y='1036' class='tb' style=''>NIECKA - woda 1,20 m</text>

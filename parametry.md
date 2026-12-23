@@ -9,9 +9,9 @@ Stan: grudzień 2026, koncepcja. To jest plik, który warto dać swojemu AI jako
 | Wnętrze | 17,00 × 7,20 m (122,4 m²) |
 | Obrys z ociepleniem | 17,78 × 7,98 m |
 | Hala basenowa | 83,4 m², w tym niecka 34,5 m² |
-| Fitness | 20,0 m² |
-| Maszynownia | 8,75 m² |
-| Szatnia / WC / prysznic | 4,6 / 1,4 / 1,2 m² |
+| Fitness | 19,8 m² |
+| Maszynownia | 8,7 m² |
+| Szatnia / WC / prysznic | 4,5 / 1,4 / 1,2 m² |
 | Wysokość hali w świetle | ok. 2,5–2,9 m (dach ze spadkiem 5 %) |
 | Ściany | silikat 18 cm + EPS grafitowy 20 cm, U ok. 0,145 |
 | Dach | dźwigary z drewna klejonego 140 × 360 + płyty PIR 160 mm, U ok. 0,14 |

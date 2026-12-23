@@ -48,23 +48,23 @@
 <rect x='250' y='1068.9' width='264' height='33' fill='#e8dfc8' stroke='#1c2833' stroke-width='1.1'/>
 <rect x='250' y='1035.9' width='290.4' height='33' fill='url(#bet)' stroke='#1c2833' stroke-width='1.1'/>
 <rect x='448' y='1035.9' width='92.4' height='66' fill='url(#bet)' stroke='#1c2833' stroke-width='1.1'/>
-<rect x='250' y='986.4' width='247.5' height='49.5' fill='url(#xps)' stroke='#1c2833' stroke-width='1.1'/>
-<rect x='250' y='966.6' width='244.2' height='19.8' fill='#e5e7e9' stroke='#1c2833' stroke-width='1.1'/>
-<rect x='250' y='960' width='244.2' height='6.6' fill='#c8b28a' stroke='#1c2833' stroke-width='1.1'/>
+<rect x='250' y='986.4' width='241.73' height='49.5' fill='url(#xps)' stroke='#1c2833' stroke-width='1.1'/>
+<rect x='250' y='966.6' width='237.6' height='19.8' fill='#e5e7e9' stroke='#1c2833' stroke-width='1.1'/>
+<rect x='250' y='960' width='237.6' height='6.6' fill='#c8b28a' stroke='#1c2833' stroke-width='1.1'/>
 <rect x='514' y='1108.5' width='33' height='56.1' fill='url(#xps)' stroke='#1c2833' stroke-width='1.1'/>
 <rect x='540.4' y='1035.9' width='6.6' height='72.6' fill='#fcf3cf' stroke='#1c2833' stroke-width='1.1'/>
-<rect x='537.1' y='969.9' width='9.9' height='66' fill='url(#xps)' stroke='#1c2833' stroke-width='1.1'/>
+<rect x='531.33' y='969.9' width='15.68' height='66' fill='url(#xps)' stroke='#1c2833' stroke-width='1.1'/>
 <rect x='547' y='969.9' width='16.5' height='194.7' fill='#e9ecef' stroke='#1c2833' stroke-width='1.1'/>
 <rect x='563.5' y='969.9' width='49.5' height='194.7' fill='url(#bet)' stroke='#1c2833' stroke-width='1.1'/>
 <rect x='613' y='969.9' width='16.5' height='194.7' fill='#e9ecef' stroke='#1c2833' stroke-width='1.1'/>
 <rect x='629.5' y='993' width='148.5' height='171.6' fill='#bfe1f3' stroke='#2b7bb0'/>
-<rect x='497.5' y='927' width='39.6' height='108.9' fill='#c98f4a' stroke='#1c2833' stroke-width='1.1'/>
-<rect x='497.5' y='778.5' width='39.6' height='148.5' fill='#eef0f1' stroke='#1c2833' stroke-width='1.1'/>
-<rect x='499.15' y='913.8' width='36.3' height='13.2' fill='#a8865c' stroke='#6b4520'/>
+<rect x='491.73' y='927' width='39.6' height='108.9' fill='#c98f4a' stroke='#1c2833' stroke-width='1.1'/>
+<rect x='487.6' y='778.5' width='49.5' height='148.5' fill='#eef0f1' stroke='#1c2833' stroke-width='1.1'/>
+<rect x='491.73' y='913.8' width='33' height='13.2' fill='#a8865c' stroke='#6b4520'/>
 <rect x='537.1' y='960' width='92.4' height='9.9' fill='#c8b28a' stroke='#1c2833' stroke-width='1.1'/>
 <line x1='540.4' y1='971.55' x2='540.4' y2='894' stroke='#2471a3' stroke-width='3'/>
 <line x1='537.1' y1='971.55' x2='629.5' y2='971.55' stroke='#2471a3' stroke-width='3'/>
-<line x1='250' y1='1036.56' x2='497.5' y2='1036.56' stroke='#1e8449' stroke-width='2'/>
+<line x1='250' y1='1036.56' x2='491.73' y2='1036.56' stroke='#1e8449' stroke-width='2'/>
 <ellipse cx='543.04' cy='943.5' rx='5' ry='22' fill='#27ae60' stroke='#145a32' stroke-width='0.6'/>
 <ellipse cx='546.67' cy='936.9' rx='5' ry='22' fill='#27ae60' stroke='#145a32' stroke-width='0.6'/>
 <ellipse cx='550.3' cy='943.5' rx='5' ry='22' fill='#27ae60' stroke='#145a32' stroke-width='0.6'/>
@@ -77,15 +77,15 @@
 <circle cx='461.2' cy='1088.7' r='4.5' fill='#922b21'/>
 <circle cx='527.2' cy='1088.7' r='4.5' fill='#922b21'/>
 <rect x='457.9' y='1045.8' width='72.6' height='46.2' fill='none' stroke='#922b21' stroke-width='1.8'/>
-<line x1='517.3' y1='1026' x2='517.3' y2='1078.8' stroke='#111' stroke-width='3'/>
+<line x1='510.7' y1='1026' x2='510.7' y2='1078.8' stroke='#111' stroke-width='3'/>
 <line x1='448' y1='1144.8' x2='540.4' y2='1144.8' stroke='#c0392b' stroke-width='1.1'/>
 <line x1='443' y1='1149.8' x2='453' y2='1139.8' stroke='#c0392b' stroke-width='1.1'/>
 <line x1='535.4' y1='1149.8' x2='545.4' y2='1139.8' stroke='#c0392b' stroke-width='1.1'/>
 <text x='494.2' y='1138.8' class='tr' text-anchor='middle'>28</text>
-<line x1='497.5' y1='765.3' x2='537.1' y2='765.3' stroke='#c0392b' stroke-width='1.1'/>
-<line x1='492.5' y1='770.3' x2='502.5' y2='760.3' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='487.6' y1='765.3' x2='537.1' y2='765.3' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='482.6' y1='770.3' x2='492.6' y2='760.3' stroke='#c0392b' stroke-width='1.1'/>
 <line x1='532.1' y1='770.3' x2='542.1' y2='760.3' stroke='#c0392b' stroke-width='1.1'/>
-<text x='517.3' y='759.3' class='tr' text-anchor='middle'>12</text>
+<text x='512.35' y='759.3' class='tr' text-anchor='middle'>15</text>
 <line x1='537.1' y1='880.8' x2='629.5' y2='880.8' stroke='#c0392b' stroke-width='1.1'/>
 <line x1='532.1' y1='885.8' x2='542.1' y2='875.8' stroke='#c0392b' stroke-width='1.1'/>
 <line x1='624.5' y1='885.8' x2='634.5' y2='875.8' stroke='#c0392b' stroke-width='1.1'/>
@@ -95,7 +95,7 @@
 <line x1='423.2' y1='1106.9' x2='433.2' y2='1096.9' stroke='#c0392b' stroke-width='1.1'/>
 <text x='422.2' y='1068.9' class='tr' text-anchor='middle' transform='rotate(-90 422.2 1068.9)'>20</text>
 <line x1='517.3' y1='828' x2='890' y2='745' stroke='#777' stroke-width='0.8'/><circle cx='517.3' cy='828' r='2.6' fill='#222'/>
-<text x='895' y='749' class='tl'>sciana dzialowa na stelazu 12 cm, u gory glowica przesuwna z luzem 25 mm</text>
+<text x='895' y='749' class='tl'>sciana dzialowa na stelazu, z okladzinami 15 cm, u gory glowica przesuwna z luzem 25 mm</text>
 <line x1='550.3' y1='936.9' x2='890' y2='781' stroke='#777' stroke-width='0.8'/><circle cx='550.3' cy='936.9' r='2.6' fill='#222'/>
 <text x='895' y='785' class='tl'>trawa sztuczna szer. 8 cm przy scianie, mocowana sztywno</text>
 <line x1='540.4' y1='907.2' x2='890' y2='817' stroke='#777' stroke-width='0.8'/><circle cx='540.4' cy='907.2' r='2.6' fill='#222'/>
@@ -103,7 +103,7 @@
 <line x1='517.3' y1='999.6' x2='890' y2='853' stroke='#777' stroke-width='0.8'/><circle cx='517.3' cy='999.6' r='2.6' fill='#222'/>
 <text x='895' y='857' class='tl'>cokol z twardego PIR 12 cm, przyklejony i kotwiony do belki</text>
 <line x1='542.05' y1='1006.2' x2='890' y2='889' stroke='#777' stroke-width='0.8'/><circle cx='542.05' cy='1006.2' r='2.6' fill='#222'/>
-<text x='895' y='893' class='tl'>dylatacja i ocieplenie 3 cm miedzy cokolem a niecka, u gory tasma z petla</text>
+<text x='895' y='893' class='tl'>dylatacja i ocieplenie ok. 5 cm miedzy cokolem a niecka, u gory tasma z petla</text>
 <line x1='464.5' y1='1068.9' x2='890' y2='925' stroke='#777' stroke-width='0.8'/><circle cx='464.5' cy='1068.9' r='2.6' fill='#222'/>
 <text x='895' y='929' class='tl'>BELKA 28 x 20 w chudziaku: 4 fi10, strzemiona fi6 co 25, beton C20/25 lub wyzszy</text>
 <line x1='543.7' y1='1078.8' x2='890' y2='961' stroke='#777' stroke-width='0.8'/><circle cx='543.7' cy='1078.8' r='2.6' fill='#222'/>

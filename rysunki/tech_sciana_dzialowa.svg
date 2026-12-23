@@ -4,7 +4,7 @@
 <pattern id='wel' width='12' height='8' patternUnits='userSpaceOnUse'><rect width='12' height='8' fill='#fdf3c4'/><path d='M0,5 Q3,0 6,5 T12,5' fill='none' stroke='#d4a72c' stroke-width='0.8'/></pattern>
 <pattern id='mur' width='10' height='10' patternUnits='userSpaceOnUse' patternTransform='rotate(45)'><rect width='10' height='10' fill='#ece7dc'/><line x1='0' y1='0' x2='0' y2='10' stroke='#a39b8b' stroke-width='1.2'/></pattern></defs><rect width='1890' height='1900' fill='#fff'/>
 <text x='24' y='34' class='h' text-anchor='start'>Sciana dzialowa hala / pomieszczenia na stelazu drewnianym 50 x 100</text>
-<text x='24' y='56' class='tl' text-anchor='start'>Training Cave, 2026-12-23, koncepcja (y 3,50-3,62, x 0-11,16). Wymiary w m, poziomy od posadzki 0,00. Przekroje i mocowania - do sprawdzenia przez konstruktora.</text>
+<text x='24' y='56' class='tl' text-anchor='start'>Training Cave, 2026-12-23, koncepcja (z okladzinami y 3,47-3,62, x 0-11,16). Wymiary w m, poziomy od posadzki 0,00. Przekroje i mocowania - do sprawdzenia przez konstruktora.</text>
 <text x='40' y='92' class='tt' text-anchor='start'>1. Widok od hali (W z lewej) - podzial slupkow; plyta cementowa i laty zdjete</text>
 <rect x='60' y='169.5' width='1618.2' height='376' fill='url(#wel)' stroke='#9a7d0a' stroke-width='0.6'/>
 <rect x='60' y='560' width='1682' height='8.7' fill='#7f9bb5' stroke='#333'/>
@@ -105,43 +105,43 @@
 <text x='60' y='672' class='ts' text-anchor='start'>Slupki 50 x 100 (C24, suszone, impregnowane), osie x: 0,925; 0,975; 1,52; 2,05; 2,56; 3,10; 3,65; 4,15; 4,605; 4,655; 7,105; 7,155; 7,56; 7,97; 8,38; 8,92; 9,37; 9,80; 10,35; 10,85; 11,135. Rozstaw do ok. 0,57 m; podwojne przy drzwiach i przeszkleniu; przy scianach poprzecznych (2,56; 8,38; 9,80) slupek w ich osi.</text>
 <text x='60' y='690' class='ts' text-anchor='start'>Przerywane niebieskie - sciany poprzeczne od strony N (stelaz 50 x 100, welna 10, GK obustronnie; ok. 12,5 cm). Zawory wywiewu O200: x 2,25 / 5,60 / 8,70, miedzy slupkami.</text>
 <text x='40' y='735' class='tt' text-anchor='start'>2. Glowica przesuwna (przekroj pod dzwigarem)</text>
-<rect x='70' y='1081.9' width='138' height='150.4' fill='#f7f3ea'/>
-<rect x='277' y='1081.9' width='179.4' height='150.4' fill='#eef6fb'/>
+<rect x='70' y='1081.9' width='117.3' height='150.4' fill='#f7f3ea'/>
+<rect x='290.8' y='1081.9' width='165.6' height='150.4' fill='#eef6fb'/>
 <polygon points='70,1090.9 456.4,1071.5 456.4,823.1 70,842.5' fill='#eadcc5' stroke='#8a6a3a'/>
 <rect x='242.5' y='770' width='69' height='62.1' fill='#a8865c' stroke='#6b4520'/>
 <text x='318.4' y='807.9' class='ts' text-anchor='start'>platew srodkowa</text>
 <text x='318.4' y='823.1' class='ts' text-anchor='start'>(os y 3,60)</text>
 <text x='83.8' y='928.7' class='tb' text-anchor='start'>dzwigar BSH 140 x 360</text>
-<rect x='208' y='1133.6' width='69' height='98.7' fill='url(#wel)' stroke='#9a7d0a' stroke-width='0.6'/>
-<rect x='208' y='1099.1' width='69' height='34.5' fill='#d7b98e' stroke='#6b4520'/>
-<rect x='208' y='1086.7' width='69' height='12.4' fill='url(#wel)' stroke='none'/>
-<rect x='199.4' y='1130.2' width='8.6' height='102.1' fill='#f5b7d0' stroke='#555' stroke-width='0.7'/>
-<rect x='277' y='1130.2' width='17.2' height='102.1' fill='#e2c496' stroke='#8a6a3a' stroke-width='0.7'/>
-<rect x='294.3' y='1130.2' width='8.6' height='102.1' fill='#95a5a6' stroke='#444' stroke-width='0.7'/>
-<rect x='205.9' y='1084.6' width='73.1' height='2.1' fill='#5d6d7e' stroke='#1c2833' stroke-width='0.6'/>
-<rect x='205.9' y='1084.6' width='2.1' height='41.4' fill='#5d6d7e' stroke='#1c2833' stroke-width='0.6'/>
-<rect x='277' y='1084.6' width='2.1' height='41.4' fill='#5d6d7e' stroke='#1c2833' stroke-width='0.6'/>
+<rect x='195.9' y='1133.6' width='69' height='98.7' fill='url(#wel)' stroke='#9a7d0a' stroke-width='0.6'/>
+<rect x='195.9' y='1099.1' width='69' height='34.5' fill='#d7b98e' stroke='#6b4520'/>
+<rect x='195.9' y='1086.7' width='69' height='12.4' fill='url(#wel)' stroke='none'/>
+<rect x='187.3' y='1130.2' width='8.6' height='102.1' fill='#f5b7d0' stroke='#555' stroke-width='0.7'/>
+<rect x='264.9' y='1130.2' width='17.2' height='102.1' fill='#e2c496' stroke='#8a6a3a' stroke-width='0.7'/>
+<rect x='282.2' y='1130.2' width='8.6' height='102.1' fill='#95a5a6' stroke='#444' stroke-width='0.7'/>
+<rect x='193.9' y='1084.6' width='73.1' height='2.1' fill='#5d6d7e' stroke='#1c2833' stroke-width='0.6'/>
+<rect x='193.9' y='1084.6' width='2.1' height='41.4' fill='#5d6d7e' stroke='#1c2833' stroke-width='0.6'/>
+<rect x='264.9' y='1084.6' width='2.1' height='41.4' fill='#5d6d7e' stroke='#1c2833' stroke-width='0.6'/>
 <polyline points='70,1092.2 456.4,1072.9 ' fill='none' stroke='#b03a2e' stroke-width='2.5'/>
-<polyline points='280.8,1232.3 280.8,1121.9 287.4,1101.2 281.1,1082.6 ' fill='none' stroke='#b03a2e' stroke-width='2.5'/>
+<polyline points='268.7,1232.3 268.7,1121.9 275.3,1101.2 269.1,1083.3 ' fill='none' stroke='#b03a2e' stroke-width='2.5'/>
 <rect x='346' y='1077.1' width='110.4' height='48.3' fill='url(#wel)' stroke='none' opacity='0'/>
-<line x1='208' y1='1173.7' x2='277' y2='1173.7' stroke='#333' marker-start='url(#ar)' marker-end='url(#ar)'/>
-<text x='242.5' y='1168.7' class='td' text-anchor='middle'>10</text>
-<line x1='187.3' y1='1099.1' x2='187.3' y2='1086.7' stroke='#c0392b' stroke-width='2'/>
-<text x='190.8' y='1070.2' class='tr' text-anchor='end'>luz 25 mm</text>
-<line x1='242.5' y1='1119.8' x2='152.8' y2='1149.5' stroke='#c0392b' stroke-width='0.8'/>
-<circle cx='242.5' cy='1119.8' r='2' fill='#c0392b'/>
+<line x1='195.9' y1='1173.7' x2='264.9' y2='1173.7' stroke='#333' marker-start='url(#ar)' marker-end='url(#ar)'/>
+<text x='230.4' y='1168.7' class='td' text-anchor='middle'>10</text>
+<line x1='175.2' y1='1099.1' x2='175.2' y2='1086.7' stroke='#c0392b' stroke-width='2'/>
+<text x='178.7' y='1070.2' class='tr' text-anchor='end'>luz 25 mm</text>
+<line x1='230.4' y1='1119.8' x2='152.8' y2='1149.5' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='230.4' cy='1119.8' r='2' fill='#c0392b'/>
 <circle cx='152.8' cy='1149.5' r='9' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='152.8' y='1153.5' class='tn' text-anchor='middle'>1</text>
-<line x1='207' y1='1116.4' x2='152.8' y2='1121.9' stroke='#c0392b' stroke-width='0.8'/>
-<circle cx='207' cy='1116.4' r='2' fill='#c0392b'/>
+<line x1='194.9' y1='1116.4' x2='152.8' y2='1121.9' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='194.9' cy='1116.4' r='2' fill='#c0392b'/>
 <circle cx='152.8' cy='1121.9' r='9' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='152.8' y='1125.9' class='tn' text-anchor='middle'>2</text>
-<line x1='242.5' y1='1092.2' x2='373.6' y2='1032.2' stroke='#c0392b' stroke-width='0.8'/>
-<circle cx='242.5' cy='1092.2' r='2' fill='#c0392b'/>
+<line x1='230.4' y1='1092.2' x2='373.6' y2='1032.2' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='230.4' cy='1092.2' r='2' fill='#c0392b'/>
 <circle cx='373.6' cy='1032.2' r='9' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='373.6' y='1036.2' class='tn' text-anchor='middle'>3</text>
-<line x1='285.3' y1='1106' x2='373.6' y2='1115' stroke='#c0392b' stroke-width='0.8'/>
-<circle cx='285.3' cy='1106' r='2' fill='#c0392b'/>
+<line x1='273.2' y1='1106' x2='373.6' y2='1115' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='273.2' cy='1106' r='2' fill='#c0392b'/>
 <circle cx='373.6' cy='1115' r='9' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='373.6' y='1119' class='tn' text-anchor='middle'>4</text>
-<line x1='242.5' y1='1211.6' x2='152.8' y2='1197.8' stroke='#c0392b' stroke-width='0.8'/>
-<circle cx='242.5' cy='1211.6' r='2' fill='#c0392b'/>
+<line x1='230.4' y1='1211.6' x2='152.8' y2='1197.8' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='230.4' cy='1211.6' r='2' fill='#c0392b'/>
 <circle cx='152.8' cy='1197.8' r='9' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='152.8' y='1201.8' class='tn' text-anchor='middle'>5</text>
 <line x1='415' y1='1075' x2='415' y2='1032.2' stroke='#c0392b' stroke-width='0.8'/>
 <circle cx='415' cy='1075' r='2' fill='#c0392b'/>
@@ -149,8 +149,8 @@
 <text x='76.9' y='1222' class='tb' text-anchor='start'>strona N</text>
 <text x='387.4' y='1222' class='tb' text-anchor='start'>HALA</text>
 <text x='540' y='735' class='tt' text-anchor='start'>3. Cokol i belka w chudziaku (przekroj N-S)</text>
-<rect x='580' y='770' width='117.5' height='244.4' fill='#f7f3ea'/>
-<rect x='762.1' y='770' width='170.4' height='244.4' fill='#eef6fb'/>
+<rect x='580' y='770' width='103.4' height='244.4' fill='#f7f3ea'/>
+<rect x='753.9' y='770' width='178.6' height='244.4' fill='#eef6fb'/>
 <rect x='580' y='1216.5' width='188' height='47' fill='#e0d2a8' stroke='none'/>
 <rect x='580' y='1122.5' width='47' height='47' fill='#b5b5b5' stroke='#333'/>
 <rect x='627' y='1122.5' width='131.6' height='94' fill='#e59866' stroke='#a04000' stroke-width='1.5'/>
@@ -160,44 +160,42 @@
 <rect x='768' y='1014.4' width='35.3' height='61.1' fill='#f6c6d4' stroke='#444'/>
 <rect x='873.8' y='1014.4' width='11.8' height='249.1' fill='#fdfbe8' stroke='#888'/>
 <rect x='885.5' y='1061.4' width='47' height='202.1' fill='#aed6f1'/>
-<rect x='580' y='1052' width='112.8' height='70.5' fill='#f6c6d4' stroke='#444'/>
-<rect x='580' y='1023.8' width='112.8' height='28.2' fill='#d9d9d9' stroke='#333'/>
-<rect x='580' y='1014.4' width='112.8' height='9.4' fill='#aed6f1' stroke='#333'/>
-<rect x='753.9' y='1014.4' width='14.1' height='108.1' fill='#f6c6d4' stroke='#444'/>
-<rect x='762.1' y='1008.8' width='123.4' height='5.6' fill='#aed6f1' stroke='#333'/>
-<rect x='763.3' y='1000.3' width='37.6' height='8.5' fill='#27ae60'/>
-<rect x='697.5' y='967.4' width='56.4' height='155.1' fill='#c98f4a' stroke='#5b3a12'/>
-<rect x='697.5' y='943.9' width='47' height='23.5' fill='#d7b98e' stroke='#6b4520'/>
-<rect x='697.5' y='770' width='47' height='173.9' fill='url(#wel)' stroke='#9a7d0a' stroke-width='0.6'/>
-<rect x='691.6' y='770' width='5.9' height='239.7' fill='#f5b7d0' stroke='#555' stroke-width='0.7'/>
-<rect x='744.5' y='770' width='11.8' height='197.4' fill='#e2c496' stroke='#8a6a3a' stroke-width='0.7'/>
-<rect x='756.3' y='770' width='5.9' height='237.4' fill='#95a5a6' stroke='#444' stroke-width='0.7'/>
-<polyline points='745.2,770 745.2,965.5 754.6,966.5 754.6,1005 ' fill='none' stroke='#b03a2e' stroke-width='2.5'/>
-<polyline points='885.5,1014.4 764.2,1014.4 763.3,920.4 ' fill='none' stroke='#2471a3' stroke-width='3'/>
-<line x1='721' y1='938.3' x2='721' y2='1183.6' stroke='#1c2833' stroke-width='3'/>
+<rect x='580' y='1052' width='104.6' height='70.5' fill='#f6c6d4' stroke='#444'/>
+<rect x='580' y='1023.8' width='103.4' height='28.2' fill='#d9d9d9' stroke='#333'/>
+<rect x='580' y='1014.4' width='103.4' height='9.4' fill='#aed6f1' stroke='#333'/>
+<rect x='745.7' y='1014.4' width='22.3' height='108.1' fill='#f6c6d4' stroke='#444'/>
+<rect x='753.9' y='1008.8' width='131.6' height='5.6' fill='#aed6f1' stroke='#333'/>
+<rect x='755.1' y='1000.3' width='37.6' height='8.5' fill='#27ae60'/>
+<rect x='689.3' y='967.4' width='56.4' height='155.1' fill='#c98f4a' stroke='#5b3a12'/>
+<rect x='689.3' y='943.9' width='47' height='23.5' fill='#d7b98e' stroke='#6b4520'/>
+<rect x='689.3' y='770' width='47' height='173.9' fill='url(#wel)' stroke='#9a7d0a' stroke-width='0.6'/>
+<rect x='683.4' y='770' width='5.9' height='239.7' fill='#f5b7d0' stroke='#555' stroke-width='0.7'/>
+<rect x='736.3' y='770' width='11.8' height='197.4' fill='#e2c496' stroke='#8a6a3a' stroke-width='0.7'/>
+<rect x='748' y='770' width='5.9' height='237.4' fill='#95a5a6' stroke='#444' stroke-width='0.7'/>
+<polyline points='737,770 737,965.5 746.4,966.5 746.4,1005 ' fill='none' stroke='#b03a2e' stroke-width='2.5'/>
+<polyline points='885.5,1014.4 756,1014.4 755.1,920.4 ' fill='none' stroke='#2471a3' stroke-width='3'/>
+<line x1='712.8' y1='938.3' x2='712.8' y2='1183.6' stroke='#1c2833' stroke-width='3'/>
 <line x1='627' y1='1249.4' x2='758.6' y2='1249.4' stroke='#333' marker-start='url(#ar)' marker-end='url(#ar)'/>
 <text x='692.8' y='1244.4' class='td' text-anchor='middle'>28</text>
-<line x1='697.5' y1='873.4' x2='753.9' y2='873.4' stroke='#333' marker-start='url(#ar)' marker-end='url(#ar)'/>
-<text x='725.7' y='868.4' class='td' text-anchor='middle'>12 na rzucie</text>
-<line x1='697.5' y1='901.6' x2='697.5' y2='770' stroke='#c0392b' stroke-width='1.2' stroke-dasharray='7 4'/>
-<line x1='753.9' y1='901.6' x2='753.9' y2='770' stroke='#c0392b' stroke-width='1.2' stroke-dasharray='7 4'/>
-<line x1='725.7' y1='1070.8' x2='659.9' y2='967.4' stroke='#c0392b' stroke-width='0.8'/>
-<circle cx='725.7' cy='1070.8' r='2' fill='#c0392b'/>
+<line x1='683.4' y1='873.4' x2='753.9' y2='873.4' stroke='#333' marker-start='url(#ar)' marker-end='url(#ar)'/>
+<text x='718.7' y='868.4' class='td' text-anchor='middle'>15</text>
+<line x1='716.3' y1='1070.8' x2='659.9' y2='967.4' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='716.3' cy='1070.8' r='2' fill='#c0392b'/>
 <circle cx='659.9' cy='967.4' r='9' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='659.9' y='971.4' class='tn' text-anchor='middle'>7</text>
-<line x1='706.9' y1='955.7' x2='659.9' y2='929.8' stroke='#c0392b' stroke-width='0.8'/>
-<circle cx='706.9' cy='955.7' r='2' fill='#c0392b'/>
+<line x1='697.5' y1='955.7' x2='659.9' y2='929.8' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='697.5' cy='955.7' r='2' fill='#c0392b'/>
 <circle cx='659.9' cy='929.8' r='9' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='659.9' y='933.8' class='tn' text-anchor='middle'>8</text>
-<line x1='721' y1='1155.4' x2='659.9' y2='1193' stroke='#c0392b' stroke-width='0.8'/>
-<circle cx='721' cy='1155.4' r='2' fill='#c0392b'/>
+<line x1='711.6' y1='1155.4' x2='659.9' y2='1193' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='711.6' cy='1155.4' r='2' fill='#c0392b'/>
 <circle cx='659.9' cy='1193' r='9' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='659.9' y='1197' class='tn' text-anchor='middle'>9</text>
-<line x1='761' y1='990.9' x2='810.3' y2='958' stroke='#c0392b' stroke-width='0.8'/>
-<circle cx='761' cy='990.9' r='2' fill='#c0392b'/>
+<line x1='751.6' y1='990.9' x2='810.3' y2='958' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='751.6' cy='990.9' r='2' fill='#c0392b'/>
 <circle cx='810.3' cy='958' r='9' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='810.3' y='962' class='tn' text-anchor='middle'>10</text>
-<line x1='763.8' y1='934.5' x2='810.3' y2='911' stroke='#c0392b' stroke-width='0.8'/>
-<circle cx='763.8' cy='934.5' r='2' fill='#c0392b'/>
+<line x1='755.5' y1='934.5' x2='810.3' y2='911' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='755.5' cy='934.5' r='2' fill='#c0392b'/>
 <circle cx='810.3' cy='911' r='9' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='810.3' y='915' class='tn' text-anchor='middle'>11</text>
-<line x1='761' y1='1070.8' x2='819.7' y2='1108.4' stroke='#c0392b' stroke-width='0.8'/>
-<circle cx='761' cy='1070.8' r='2' fill='#c0392b'/>
+<line x1='758.6' y1='1070.8' x2='819.7' y2='1108.4' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='758.6' cy='1070.8' r='2' fill='#c0392b'/>
 <circle cx='819.7' cy='1108.4' r='9' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='819.7' y='1112.4' class='tn' text-anchor='middle'>12</text>
 <text x='584.7' y='784.1' class='tb' text-anchor='start'>strona N</text>
 <text x='847.9' y='784.1' class='tb' text-anchor='start'>HALA</text>
@@ -328,7 +326,7 @@
 <circle cx='649' cy='1626' r='9' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='649' y='1630' class='tn' text-anchor='middle'>11</text>
 <text x='666' y='1630' class='ts' text-anchor='start'>hydroizolacja 2K z polki wywinieta min. 20 cm, tasma z petla w narozu</text>
 <circle cx='649' cy='1646' r='9' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='649' y='1650' class='tn' text-anchor='middle'>12</text>
-<text x='666' y='1650' class='ts' text-anchor='start'>dylatacja XPS 3 cm miedzy cokolem a niecka, pod nia pianka PE 2 cm</text>
+<text x='666' y='1650' class='ts' text-anchor='start'>dylatacja XPS ok. 5 cm miedzy cokolem a niecka, pod nia pianka PE 2 cm</text>
 <circle cx='649' cy='1666' r='9' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='649' y='1670' class='tn' text-anchor='middle'>13</text>
 <text x='666' y='1670' class='ts' text-anchor='start'>slupki podwojne 2 x 50 x 100 na cala wysokosc; rygiel dolny 50 x 100 (+0,75-0,80),</text>
 <text x='666' y='1685' class='ts' text-anchor='start'>gorny 100 x 100 (+2,20-2,30), krotkie slupki co 0,60 m</text>
@@ -346,9 +344,9 @@
 <text x='666' y='1805' class='ts' text-anchor='start'>oscieznica nierdzewna / alu 0,85 x 2,05, prog niski z profilem dylatacyjnym</text>
 <rect x='1200' y='1240' width='515' height='262' fill='#fef9e7' stroke='#b7950b'/>
 <text x='1212' y='1262' class='tr' text-anchor='start'>Do rozstrzygniecia (rysunek tego nie zmienia):</text>
-<text x='1212' y='1284' class='ts' text-anchor='start'>A. Grubosc: warstwy daja 15,0 cm (GK 1,25 + stelaz 10 + laty 2,5 + plyta 1,25),</text>
-<text x='1212' y='1305' class='ts' text-anchor='start'>    z latami 40 mm 16,5 cm, przy prysznicu 17,5 cm + plytki. Na rzucie jest 12 cm.</text>
-<text x='1212' y='1326' class='ts' text-anchor='start'>    Lico od hali wypada na y 3,64 (rzut 3,62), od N na y 3,49 (rzut 3,50).</text>
+<text x='1212' y='1284' class='ts' text-anchor='start'>A. Grubosc przyjeta: 15,0 cm (GK 1,25 + stelaz 10 + laty 2,5 + plyta 1,25), y 3,47-3,62.</text>
+<text x='1212' y='1305' class='ts' text-anchor='start'>    Przy prysznicu uklad 4b ma 17,5 cm + plytki - swiatlo ok. 0,94 zamiast 0,97 m,</text>
+<text x='1212' y='1326' class='ts' text-anchor='start'>    chyba ze plyta cementowa pojdzie od prysznica wprost na stelaz (15 cm).</text>
 <text x='1212' y='1347' class='ts' text-anchor='start'>B. Zawory O200 (+2,45-2,65) wchodza ok. 1 cm w oczep (spod +2,64) -</text>
 <text x='1212' y='1368' class='ts' text-anchor='start'>    os zaworow trzeba obnizyc do ok. +2,52.</text>
 <text x='1212' y='1389' class='ts' text-anchor='start'>C. Gora sciany: tak samo jak na detalu wentylacji:</text>

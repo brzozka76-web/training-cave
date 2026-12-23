@@ -4,24 +4,24 @@
 <style>.t{font-size:12px;fill:#222}.ts{font-size:10.5px;fill:#333}.tb{font-size:13px;font-weight:bold;fill:#222}.h{font-size:18px;font-weight:bold}.n{font-size:12px;fill:#222}.warn{font-size:12px;fill:#b03a2e}</style></defs>
 <rect width='1600' height='1560' fill='#fff'/>
 <text x='30' y='36' class='h'>Zabudowa maszynowni: rzut i przekroj</text>
-<text x='30' y='58' class='t'>2026-12-23. Maszynownia 2,50 x 3,50 m. Centrala - krocce boczne, wykonanie lewe. Zespol DX z obejsciem i mieszaniem, bez wentylatora przewietrzania. Uklad orientacyjny - do potwierdzenia po DTR urzadzen.</text>
+<text x='30' y='58' class='t'>2026-12-23. Maszynownia 2,50 x 3,47 m. Centrala - krocce boczne, wykonanie lewe. Zespol DX z obejsciem i mieszaniem, bez wentylatora przewietrzania. Uklad orientacyjny - do potwierdzenia po DTR urzadzen.</text>
 <text x='30' y='105' class='tb'>RZUT (urzadzenia na posadzce - wypelnione, pod stropem - kontury przerywane / kolorowe)</text>
 <rect x='224' y='244' width='600' height='800' fill='#dfe3e6' stroke='#999'/>
 <rect x='264' y='284' width='560' height='760' fill='#8f9ea9'/>
 <rect x='300' y='320' width='524' height='724' fill='#fff'/>
 <rect x='800' y='320' width='24' height='724' fill='#e2c496' stroke='#8a6a3a'/>
-<rect x='300' y='1020' width='524' height='24' fill='#e2c496' stroke='#8a6a3a'/>
+<rect x='300' y='1014' width='524' height='30' fill='#e2c496' stroke='#8a6a3a'/>
 <rect x='224' y='520' width='76' height='180' fill='#fff'/>
 <path d='M 224 700 L 44 700 A 180 180 0 0 1 224 520' fill='none' stroke='#777' stroke-dasharray='4 3'/>
-<rect x='310' y='1020' width='170' height='24' fill='#fff'/>
+<rect x='310' y='1014' width='170' height='30' fill='#fff'/>
 <path d='M 310 1044 L 310 1214 A 170 170 0 0 0 480 1044' fill='none' stroke='#777' stroke-dasharray='4 3'/>
 <text x='144' y='644' class='ts' text-anchor='middle'>drzwi zewn.</text>
 <text x='394' y='1220' class='ts' text-anchor='middle'>drzwi do hali (plaza W)</text>
 <text x='860' y='600' class='tb' text-anchor='middle' transform='rotate(-90 860 600)'>FITNESS</text>
 <text x='650' y='1180' class='tb' text-anchor='middle'>HALA</text>
 <text x='610' y='272' class='ts' text-anchor='middle'>sciana N: Silka 18 + EPS 20</text>
-<rect x='306' y='320' width='28' height='700' fill='none' stroke='#8e6e53' stroke-width='1.2' stroke-dasharray='8 4'/>
-<rect x='770' y='320' width='28' height='700' fill='none' stroke='#8e6e53' stroke-width='1.2' stroke-dasharray='8 4'/>
+<rect x='306' y='320' width='28' height='694' fill='none' stroke='#8e6e53' stroke-width='1.2' stroke-dasharray='8 4'/>
+<rect x='770' y='320' width='28' height='694' fill='none' stroke='#8e6e53' stroke-width='1.2' stroke-dasharray='8 4'/>
 <text x='320' y='314' class='ts' fill='#8e6e53' text-anchor='middle'>dzwigar 1</text>
 <text x='784' y='314' class='ts' fill='#8e6e53' text-anchor='middle'>dzwigar 2</text>
 <rect x='410' y='474' width='234' height='120' fill='url(#hz)' stroke='none' opacity='0.7'/>
@@ -49,8 +49,8 @@
 <text x='789' y='550' class='ts' text-anchor='middle' transform='rotate(-90 789 550)'>rozdzielnica</text>
 <rect x='780' y='350' width='20' height='80' fill='#d5d8dc' stroke='#555'/>
 <text x='768' y='390' class='ts' text-anchor='middle' transform='rotate(-90 768 390)'>AHU-KIT</text>
-<rect x='500' y='1004' width='160' height='16' fill='#d5d8dc' stroke='#555'/>
-<text x='580' y='996' class='ts' text-anchor='middle'>kolektory basenowe (sciana)</text>
+<rect x='500' y='998' width='160' height='16' fill='#d5d8dc' stroke='#555'/>
+<text x='580' y='990' class='ts' text-anchor='middle'>kolektory basenowe (sciana)</text>
 <rect x='312' y='910' width='30' height='30' fill='#5d6d7e' stroke='#222'/>
 <text x='210' y='932' class='ts' text-anchor='end'>wpust</text>
 <circle cx='312' cy='440' r='14' fill='#fff' stroke='#7e5109' stroke-width='2'/>
@@ -66,8 +66,8 @@
 <circle cx='372' cy='440' r='31.5' fill='#fbeee6' fill-opacity='0.8' stroke='#d35400' stroke-width='2' stroke-dasharray='5 3'/>
 <text x='372' y='446' class='ts' fill='#d35400' text-anchor='middle'>Wr</text>
 <text x='210' y='424' class='ts' fill='#d35400' text-anchor='end'>wyrzut O315 - pion przez dach</text>
-<rect x='690' y='925' width='134' height='80' fill='#fbeee6' fill-opacity='0.55' stroke='#d35400' stroke-width='1.5' stroke-dasharray='6 3'/>
-<rect x='690' y='352' width='80' height='573' fill='#fbeee6' fill-opacity='0.55' stroke='#d35400' stroke-width='1.5' stroke-dasharray='6 3'/>
+<rect x='690' y='919' width='134' height='80' fill='#fbeee6' fill-opacity='0.55' stroke='#d35400' stroke-width='1.5' stroke-dasharray='6 3'/>
+<rect x='690' y='352' width='80' height='567' fill='#fbeee6' fill-opacity='0.55' stroke='#d35400' stroke-width='1.5' stroke-dasharray='6 3'/>
 <line x1='664' y1='396' x2='720' y2='380' stroke='#d35400' stroke-width='2'/>
 <circle cx='720' cy='380' r='31.5' fill='#fbeee6' fill-opacity='0.8' stroke='#d35400' stroke-width='2'/>
 <text x='720' y='386' class='ts' fill='#d35400' text-anchor='middle'>Wy</text>
@@ -102,16 +102,16 @@
 <text x='210' y='820' class='ts' fill='#7d3c98' text-anchor='end'>skropliny 1/2 cala z syfonem -> wpust</text>
 <line x1='300' y1='136' x2='800' y2='136' stroke='#333'/>
 <text x='550' y='128' class='t' text-anchor='middle'>2,50</text>
-<line x1='28' y1='320' x2='28' y2='1020' stroke='#333'/>
-<text x='20' y='670' class='t' text-anchor='middle' transform='rotate(-90 20 670)'>3,50</text>
+<line x1='28' y1='320' x2='28' y2='1014' stroke='#333'/>
+<text x='20' y='670' class='t' text-anchor='middle' transform='rotate(-90 20 670)'>3,47</text>
 <g transform='translate(780,200)'><path d='M0,-22 L7,0 L0,-5 L-7,0 z' fill='#333'/><text x='0' y='14' class='t' text-anchor='middle'>N</text></g>
 <text x='940' y='272.24' class='tb'>PRZEKROJ N-S w osi x 0,47 (przez DX i piony), widok na W</text>
 <rect x='919.96' y='860' width='671.5' height='23.7' fill='#c8cfd6'/>
 <rect x='919.96' y='386' width='31.6' height='474' fill='#dfe3e6' stroke='#999'/>
 <rect x='951.56' y='458.68' width='28.44' height='401.32' fill='#8f9ea9'/>
-<rect x='1533' y='434.98' width='18.96' height='101.12' fill='#e2c496' stroke='#8a6a3a'/>
-<rect x='1533' y='536.1' width='18.96' height='323.9' fill='#fff' stroke='#999' stroke-dasharray='3 2'/>
-<text x='1542.48' y='702' class='ts' transform='rotate(-90 1542.48 702)' text-anchor='middle'>drzwi do hali h 2,05</text>
+<rect x='1528.26' y='434.98' width='23.7' height='101.12' fill='#e2c496' stroke='#8a6a3a'/>
+<rect x='1528.26' y='536.1' width='23.7' height='323.9' fill='#fff' stroke='#999' stroke-dasharray='3 2'/>
+<text x='1537.74' y='702' class='ts' transform='rotate(-90 1537.74 702)' text-anchor='middle'>drzwi do hali h 2,05</text>
 <rect x='1138' y='536.1' width='142.2' height='323.9' fill='none' stroke='#999' stroke-dasharray='4 3'/>
 <text x='1209.1' y='741.5' class='ts' fill='#777' text-anchor='middle'>drzwi zewn. W</text>
 <polygon points='980,458.68 1580.4,428.66 1580.4,371.78 980,401.8' fill='#f0e2d0' stroke='#8e6e53' stroke-dasharray='6 3'/>
@@ -151,7 +151,7 @@
 <text x='875.72' y='450.78' class='ts' fill='#7d3c98' text-anchor='end'>+2,59</text>
 <text x='1292.84' y='434.98' class='ts'></text>
 <text x='1130.1' y='615.1' class='warn'>zapas nad DX do folii: ok. 2,5 cm (krawedz N)</text>
-<line x1='980' y1='544' x2='1533' y2='544' stroke='#999' stroke-dasharray='2 3'/>
+<line x1='980' y1='544' x2='1528.26' y2='544' stroke='#999' stroke-dasharray='2 3'/>
 <text x='1109.56' y='559.8' class='ts' fill='#777'>wys. przejscia +2,00</text>
 <text x='980' y='910.56' class='t' text-anchor='middle'>N</text>
 <text x='1580.4' y='910.56' class='t' text-anchor='middle'>S</text>
@@ -162,7 +162,7 @@
 <text x='30' y='1358' class='n'>4. Wysokosc DX: gora +2,59, folia nad krawedzia N na +2,62 - zapas ok. 2,5 cm. W polozeniu z (y 1,35) zapasu nie byloby wcale: dzwigar jest przy N nizej (+2,54 zamiast +2,57).</text>
 <text x='30' y='1380' class='warn'>5. Kolizja - krzyzowanie po stronie E (x 1,95-2,21): nawiew O315 ma gore na +2,34, wywiew 400x200 pod folia ma spod na ok. +2,35 przy y 0,63. Bez izolacji 1-2 cm luzu, z izolacja 20 mm brakuje ok. 3 cm.</text>
 <text x='30' y='1402' class='n'>6. Mozliwe wyjscia (do decyzji): wywiew w polu miedzy dzwigarami 1 i 2 (nad folia, jak nawiew) albo nawiew na krzyzowaniu plaski 400 x 200.</text>
-<text x='30' y='1424' class='n'>7. Wywiew wchodzi z fitness na y 3,03-3,43 pod dzwigarem 2 (spod ok. +2,45), dalej na N nad pompa CWU (x 1,95-2,35), wzdluz spadku dachu, w dol do krocca Wy.</text>
+<text x='30' y='1424' class='n'>7. Wywiew wchodzi z fitness na y 3,00-3,40 pod dzwigarem 2 (spod ok. +2,45), dalej na N nad pompa CWU (x 1,95-2,35), wzdluz spadku dachu, w dol do krocca Wy.</text>
 <text x='30' y='1446' class='n'>8. Nawiew za mieszaczem idzie w gore w pole miedzy dzwigarami 1 i 2, przez folie sufitu (szczelny mankiet), nad sciana dzialowa przy x 1,30 do hali. Przejscie jest obok drzwi do hali.</text>
 <text x='30' y='1468' class='n'>9. Filtr O600, pompa, pompa CWU 150 l, rozdzielnica i drzwi - jak na rzucie. Stacja pH / Cl i AHU-KIT - polozenie przyjete tutaj. Wolne przejscie miedzy drzwiami: x 0-1,0.</text>
 <text x='30' y='1490' class='n'>10. Sciany: zewnetrzne Silka 18 + EPS 20, dzialowe na stelazu drewnianym (od maszynowni plyty na wilgoc). Nie narysowano rur basenowych, kabli i rur do jednostek zewnetrznych.</text>

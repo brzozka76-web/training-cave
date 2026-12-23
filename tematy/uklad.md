@@ -12,11 +12,11 @@ Z szatni wchodzisz do fitness albo krótkim korytarzem obok prysznica i WC na ba
 | Pomieszczenie | Powierzchnia |
 |---|---|
 | Hala basenowa (w tym niecka 34,5 m²) | 83,4 m² |
-| Fitness | 20,0 m² |
-| Maszynownia | 8,75 m² |
-| Szatnia | 4,55 m² |
+| Fitness | 19,8 m² |
+| Maszynownia | 8,7 m² |
+| Szatnia | 4,5 m² |
 | WC | 1,43 m² |
-| Prysznic | 1,20 m² |
+| Prysznic | 1,16 m² |
 
 ## Rzut z wymiarami
 ## Materiały we wnętrzu
@@ -46,6 +46,6 @@ Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.
 
 ## Pytania, na które szukamy odpowiedzi
 
-- Co byś zmienił w układzie fitness 5,70 × 3,50 m?
+- Co byś zmienił w układzie fitness 5,70 × 3,47 m?
 - Jaki sprzęt sprawdza się przy basenie, a czego nie warto kupować?
-- WC 1,10 × 1,30 m i prysznic 1,00 m: czy to wystarczy w codziennym użyciu?
+- WC 1,10 × 1,30 m i prysznic 1,20 × 0,97 m: czy to wystarczy w codziennym użyciu?
