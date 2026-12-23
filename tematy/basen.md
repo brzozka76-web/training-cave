@@ -23,15 +23,14 @@
 | Wejście | drabinka 3-stopniowa ze stali AISI 316, wyjmowana |
 
 ## Obieg wody i rury
-Rysunek pokazuje wcześniejszą nieckę 2,50 m i ocieplenie ścian 15 cm. Dziś jest 2,30 m i 10 cm, więc rury trzeba jeszcze raz przeliczyć.
+- Dysze są ok. 0,50 m pod lustrem wody. Wyżej przeszkadza belka, na której stoi ściana działowa. To propozycja, do sprawdzenia przez technologa.
 - Przepływ ok. 7 m³/h, pełna wymiana wody w ok. 6 h, pompa ok. 10 h dziennie na niskich obrotach.
 - Każdy skimmer i odpływ ma osobną rurę do maszynowni. Rury leżą w rowkach ocieplenia.
 - Próba ciśnieniowa 6 bar przez 24 h przed zasypaniem.
 - Płukanie filtra raz w tygodniu, ok. 26 m³ wody rocznie.
 
 ## Pokrywa podnoszona pod sufit
-Rysunek pokazuje wcześniejszą nieckę 2,50 m i dźwigary 320 mm. Zasada działania jest ta sama.
-- 3 segmenty po ok. 35 kg, jeden wał, 12 pasów i silnik ok. 0,25 kW.
+- 3 segmenty 5,05 × 2,46 m, po ok. 35 kg, jeden wał, 12 pasów i silnik ok. 0,25 kW.
 - Zabezpieczenia: wyłączniki krańcowe, czujnik luźnego pasa, zapadki u góry, przycisk działający tylko po przytrzymaniu.
 - Podniesiona pokrywa jest sufitem nad wodą. Opuszczona ogranicza parowanie do ok. 0,2 kg/h.
 
@@ -57,5 +56,6 @@ Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.
 - Jaką pokrywę masz w krytym basenie, ile kosztowała i jak się sprawdza?
 - Czy membrana na ramie podnoszonej pod sufit ma słaby punkt, którego nie widzę?
 - Czy przy 1–2 osobach warto dołożyć lampę UV?
+- Dysze 0,30 czy 0,50 m pod lustrem wody: czy głębiej mieszają wodę wystarczająco dobrze?
 - Bloczki styropianowe czy żelbet z deskowania: co wybrać przy niecce 15 × 2,3 m?
 - Kto zrobi dobrze folię zbrojoną 1,5 mm i za ile za m²?

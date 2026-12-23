@@ -50,11 +50,11 @@
 <path d='M 631.4 469.5 A 56 56 0 0 1 687.4 413.5' fill='none' stroke='#888' stroke-dasharray='4 3'/>
 <rect x='814.1' y='326' width='49' height='7' fill='#fff'/>
 <path d='M 863.1 331.6 L 856.8 355.4 L 850.5 331.6' fill='none' stroke='#222' stroke-width='1.6'/>
-<rect x='108.5' y='235' width='81.9' height='56' fill='#fdebd0' stroke='#555'/>
-<text x='149.8' y='260.2' class='ts' text-anchor='middle'>centrala</text>
-<text x='149.8' y='274.2' class='ts' text-anchor='middle'>BSR 1100</text>
-<rect x='192.5' y='242' width='35' height='38.5' fill='#fadbd8' stroke='#555'/>
-<text x='210' y='265.1' class='ts' text-anchor='middle'>DX</text>
+<rect x='143.5' y='242' width='81.9' height='46.9' fill='#fdebd0' stroke='#555'/>
+<text x='184' y='262' class='ts' text-anchor='middle'>centrala</text>
+<text x='184' y='276' class='ts' text-anchor='middle'>went.</text>
+<rect x='119' y='368' width='37.8' height='31.5' fill='#fadbd8' stroke='#555' stroke-dasharray='5 3'/>
+<text x='138' y='387' class='ts' text-anchor='middle'>DX</text>
 <circle cx='253.4' cy='378.5' r='21' fill='#fff' stroke='#555'/>
 <text x='253.4' y='382' class='ts' text-anchor='middle'>CWU</text>
 <circle cx='199.5' cy='441.5' r='21' fill='#fff' stroke='#555'/>

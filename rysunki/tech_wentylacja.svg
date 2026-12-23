@@ -50,11 +50,11 @@
 <path d='M 631.4 469.5 A 56 56 0 0 1 687.4 413.5' fill='none' stroke='#888' stroke-dasharray='4 3'/>
 <rect x='814.1' y='326' width='49' height='7' fill='#fff'/>
 <path d='M 863.1 331.6 L 856.8 355.4 L 850.5 331.6' fill='none' stroke='#222' stroke-width='1.6'/>
-<rect x='108.5' y='235' width='81.9' height='56' fill='#fdebd0' stroke='#555'/>
-<text x='149.8' y='260.2' class='ts' text-anchor='middle'>centrala</text>
-<text x='149.8' y='274.2' class='ts' text-anchor='middle'>BSR 1100</text>
-<rect x='192.5' y='242' width='35' height='38.5' fill='#fadbd8' stroke='#555'/>
-<text x='210' y='265.1' class='ts' text-anchor='middle'>DX</text>
+<rect x='143.5' y='242' width='81.9' height='46.9' fill='#fdebd0' stroke='#555'/>
+<text x='184.1' y='263' class='ts' text-anchor='middle'>centrala</text>
+<text x='184.1' y='277' class='ts' text-anchor='middle'>went.</text>
+<rect x='119' y='368' width='37.8' height='31.5' fill='#fadbd8' stroke='#555' stroke-dasharray='5 3'/>
+<text x='137.9' y='386.9' class='ts' text-anchor='middle'>DX</text>
 <circle cx='253.4' cy='378.5' r='21' fill='#fff' stroke='#555'/>
 <text x='253.4' y='382' class='ts' text-anchor='middle'>CWU</text>
 <circle cx='199.5' cy='441.5' r='21' fill='#fff' stroke='#555'/>
@@ -83,10 +83,10 @@
 <rect x='800.1' y='473' width='74.2' height='4.2' fill='#7f8c8d'/>
 <rect x='990.5' y='508' width='35' height='14' fill='#d6eaf8' stroke='#555'/>
 <text x='1008' y='534.6' class='ts' text-anchor='middle'>drabinka</text>
-<rect x='924' y='259.5' width='136.5' height='45.5' rx='5' fill='none' stroke='#8a6a3a' stroke-dasharray='6 4'/>
-<text x='991.9' y='286.1' class='ts' text-anchor='middle'>lezak (opcja)</text>
-<rect x='924' y='322.5' width='136.5' height='45.5' rx='5' fill='none' stroke='#8a6a3a' stroke-dasharray='6 4'/>
-<text x='991.9' y='349.1' class='ts' text-anchor='middle'>lezak (opcja)</text>
+<rect x='946.4' y='256' width='45.5' height='136.5' rx='5' fill='none' stroke='#8a6a3a' stroke-dasharray='6 4'/>
+<text x='971.6' y='323.9' class='ts' text-anchor='middle' transform='rotate(-90 971.6 323.9)'>lezak (opcja)</text>
+<rect x='1016.4' y='256' width='45.5' height='136.5' rx='5' fill='none' stroke='#8a6a3a' stroke-dasharray='6 4'/>
+<text x='1041.6' y='323.9' class='ts' text-anchor='middle' transform='rotate(-90 1041.6 323.9)'>lezak (opcja)</text>
 <polygon points='1169,237.1 1292.9,237.1 1292.9,361 1225.9,361 1169,304.1' stroke-linejoin='round' fill='#6b5a4c' stroke='#6b5a4c' stroke-width='4'/>
 <polygon points='1178.1,246.2 1283.8,246.2 1283.8,351.9 1229.6,351.9 1178.1,300.4' stroke-linejoin='round' fill='#eef3f5' stroke='#eef3f5' stroke-width='6'/>
 <polygon points='1185.8,253.9 1276.1,253.9 1276.1,344.2 1232.7,344.2 1185.8,297.3' stroke-linejoin='round' fill='#9fd6ee' stroke='#9fd6ee' stroke-width='10'/>
@@ -103,8 +103,8 @@
 <text x='848.4' y='439.4' class='tn' text-anchor='middle'>Prysznic</text>
 <text x='848.4' y='453.4' class='ts' text-anchor='middle'>1,20 m2</text>
 <text x='821.8' y='376.4' class='ts' text-anchor='middle'>korytarz</text>
-<text x='1036' y='396' class='tb' text-anchor='middle'>Hala basenowa</text>
-<text x='1036' y='410' class='ts' text-anchor='middle'>83,44 m2 (w tym niecka 34,50 m2)</text>
+<text x='1036' y='422.6' class='tb' text-anchor='middle'>Hala basenowa</text>
+<text x='1036' y='436.6' class='ts' text-anchor='middle'>83,44 m2 (w tym niecka 34,50 m2)</text>
 <text x='700' y='588.5' class='tb' text-anchor='middle'>Niecka 15,00 x 2,30 m, woda 1,20 m</text>
 <text x='700' y='603.9' class='ts' text-anchor='middle'>ok. 41,4 m3</text>
 <text x='700' y='719.4' class='ts' text-anchor='middle'>plaza S 1,00</text>
@@ -204,15 +204,15 @@
 <text x='520' y='946' class='tl'>Sciana N bez zmian (4,0 m od granicy); budynek rosnie na S o 0,70 m. Niecka zwezona od N: 20 cm przechodzi na polke, plaza S zostaje 1,00 m.</text>
 <text x='520' y='967' class='tl'>Polka N 28 cm: trawa szer. 8 cm przy scianie (zielona), 12 cm wolne, oparcie pokrywy 8 cm. Obrys pokrywy (linia) 15,16 x 2,46 m.</text>
 <text x='520' y='988' class='tl'>Sciana dzialowa nie stoi juz nad rdzeniem sciany niecki - potrzebuje wlasnego podparcia (pogrubiony chudziak), dylatacja pod polka; do detalu.</text>
-<text x='520' y='1009' class='tl'>Skimmery, dysze, nawiew S i wal pokrywy - do przeprojektowania na nowy uklad.</text>
-<text x='520' y='1030' class='tl'>Sciana E: 1 okno 1,80 (y 2,30-4,10, jak okna S) zamiast 2 x 1,00 - wolne od jacuzzi (47 cm) + harmonijka 2,00. Lezaki pogladowo.</text>
+<text x='520' y='1009' class='tl'>Skimmery, dysze, nawiew i wal pokrywy - osobne rysunki w czesciach 05 i 07.</text>
+<text x='520' y='1030' class='tl'>Sciana E: 1 okno 1,80 (y 2,30-4,10, jak okna S) zamiast 2 x 1,00 - wolne od jacuzzi (47 cm) + harmonijka 2,00. Lezaki pogladowo, przodem do S.</text>
 <text x='520' y='1051' class='tl'>Jacuzzi Hot Spring TX (2 os., 720 l, z woda i ludzmi 1 165 kg = ok. 3,5 kN/m2): narozne, dosuniete do scian N i E. Zasilanie i odplyw do ustalenia.</text>
 <rect x='0' y='0' width='1440' height='104' fill='#fff'/><rect x='0' y='905' width='1440' height='215' fill='#fff'/>
 <text x='24' y='70' class='h'>Schemat wentylacji (hala 7,20 m, niecka 2,30 m, jacuzzi)</text><text x='24' y='92' class='tl'>2026-12-23. Nawiew 1 000, wywiew 1 060 m3/h (hala w podcisnieniu). Przekroje kanalow wewnetrzne w mm, przeplywy w m3/h. Nie zastepuje projektu.</text>
-<polyline points='157.5,294.5 157.5,322.5 196,322.5 196,505.2 124.6,505.2 124.6,711 901.6,711' fill='none' stroke='#1f6fb5' stroke-width='9' stroke-linejoin='round' opacity='0.85' />
+<polyline points='225.4,279.1 248.5,279.1 248.5,343.5 137.9,343.5 137.9,452 196,452 196,505.2 124.6,505.2 124.6,711 901.6,711' fill='none' stroke='#1f6fb5' stroke-width='9' stroke-linejoin='round' opacity='0.85' />
 <polyline points='901.6,711 1275.4,711' fill='none' stroke='#1f6fb5' stroke-width='6' stroke-linejoin='round' opacity='0.85' />
 <polyline points='1275.4,711 1275.4,379.9' fill='none' stroke='#1f6fb5' stroke-width='4' stroke-linejoin='round' opacity='0.85' />
-<polyline points='175,294.5 227.5,294.5 227.5,466 728,466' fill='none' stroke='#d35400' stroke-width='9' stroke-linejoin='round' opacity='0.85' />
+<polyline points='225.4,256 264.6,256 264.6,466 728,466' fill='none' stroke='#d35400' stroke-width='9' stroke-linejoin='round' opacity='0.85' />
 <polyline points='728,466 945,466 945,256 1218,256' fill='none' stroke='#d35400' stroke-width='6' stroke-linejoin='round' opacity='0.85' />
 <polyline points='843.5,466 843.5,287.5' fill='none' stroke='#d35400' stroke-width='3.5' stroke-linejoin='round' opacity='0.85' />
 <circle cx='262.5' cy='484.2' r='8' fill='#fff' stroke='#d35400' stroke-width='3'/>
@@ -263,7 +263,7 @@
 <rect x='689.5' y='211' width='26' height='24' fill='#abebc6' stroke='#1e8449' stroke-width='2'/>
 <text x='702.1' y='203' text-anchor='middle' style='font-size:11px;font-weight:bold;fill:#1e8449;stroke:#fff;stroke-width:3px;paint-order:stroke'>rek. 60</text>
 <line x1='24' y1='931' x2='64' y2='931' stroke='#1f6fb5' stroke-width='8'/><text x='74' y='935' class='tl'>nawiew hali, zejscia D1-D10 do nawiewnikow przy szybach</text><line x1='470' y1='931' x2='510' y2='931' stroke='#d35400' stroke-width='8'/><text x='520' y='935' class='tl'>wywiew hali, zawory i kratki</text><rect x='760' y='921' width='16' height='14' fill='#abebc6' stroke='#1e8449'/><text x='784' y='935' class='tl'>rekuperatory scienne (fitness, szatnia)</text>
-<text x='24' y='959' class='tl'>Opor nawiewu ok. 72 Pa, wywiewu ok. 42 Pa (bez centrali, filtrow i DX). Centrala BSR 1100 + DX bez zmian.</text>
+<text x='24' y='959' class='tl'>Opor nawiewu ok. 72 Pa, wywiewu ok. 42 Pa (bez centrali, filtrow i DX). </text>
 <text x='24' y='983' class='tl'>Parowanie: plywanie 7,4 kg/h, samo jacuzzi 3,1 kg/h. Jacuzzi uzywac po plywaniu, przy zakrytej niecce.</text>
 <text x='24' y='1007' class='tl'>WC przy scianie N ma osobne odejscie O100 nad korytarzem.</text>
 <text x='24' y='1031' class='tl'>E: jedno okno 1,80 i harmonijka - D9 na filarze 0,50 m, D10 miedzy jacuzzi a oknem. D8 przy drzwiach maszynowni - skrzydlo z ogranicznikiem otwarcia.</text>

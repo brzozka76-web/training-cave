@@ -26,6 +26,11 @@ Z szatni wchodzisz do fitness albo krótkim korytarzem obok prysznica i WC na ba
 - **Fitness:** podłoga gumowa 10 mm, przy atlasie 15–20 mm.
 - **Zasada:** w hali tylko materiały odporne na wilgoć i chlor, bez zamkniętych pustek, w których mogłaby skraplać się para.
 
+## WC i prysznic
+## Fitness, szatnia i maszynownia
+## Sufit hali
+Nad basenem nie ma lamel, bo sufitem jest tam podniesiona pokrywa.
+
 ## Koszt wykończenia
 | Pozycja | Materiał | Robocizna | Razem |
 |---|--:|--:|--:|

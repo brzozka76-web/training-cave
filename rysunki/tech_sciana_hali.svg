@@ -1,0 +1,666 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1800' height='2596' viewBox='0 0 1800 2596' font-family='Segoe UI, Arial, sans-serif'>
+<style>.h{font-size:21px;font-weight:bold}.tt{font-size:15px;font-weight:bold}.ts{font-size:11px;fill:#111}.tb{font-size:11.5px;fill:#1b4f72;font-weight:bold}.tr{font-size:11px;fill:#c0392b;font-weight:bold}.tl{font-size:12px;fill:#222}.tg{font-size:11px;fill:#666;font-style:italic}.td{font-size:11px;fill:#111;font-weight:bold}.th{font-size:11px;fill:#fff;font-weight:bold}</style>
+<defs>
+<pattern id='zb' width='8' height='8' patternUnits='userSpaceOnUse'><rect width='8' height='8' fill='#c4c4c4'/><circle cx='2' cy='2' r='1' fill='#777'/><circle cx='6' cy='6' r='0.8' fill='#888'/></pattern>
+<pattern id='sil' width='24' height='12' patternUnits='userSpaceOnUse'><rect width='24' height='12' fill='#ecebe4'/><path d='M0,0 H24 M12,0 V6 M0,6 H24 M0,6 V12' stroke='#b9b6a8' stroke-width='0.8'/></pattern>
+<pattern id='eps' width='8' height='8' patternUnits='userSpaceOnUse'><rect width='8' height='8' fill='#c9ccd1'/><circle cx='2' cy='3' r='0.9' fill='#6c7178'/><circle cx='6' cy='7' r='0.7' fill='#6c7178'/></pattern>
+<pattern id='lam' width='6' height='10' patternUnits='userSpaceOnUse'><rect width='6' height='10' fill='#b9814a'/><rect x='4' width='2' height='10' fill='#7a4f27'/></pattern>
+<pattern id='wpc' width='10' height='22' patternUnits='userSpaceOnUse'><rect width='10' height='22' fill='#a97c50'/><rect y='16' width='10' height='6' fill='#5d4128'/></pattern><pattern id='grn' width='10' height='10' patternUnits='userSpaceOnUse'><rect width='10' height='10' fill='#e9dcc0'/><circle cx='3' cy='4' r='1' fill='#b49b7c'/></pattern></defs>
+<rect width='1800' height='2596' fill='#fff'/>
+<text x='24' y='34' class='h'>Sciana zewnetrzna hali: warstwy, kleje, badania</text>
+<text x='24' y='56' class='tl'>Training Cave, 2026-12-23, koncepcja. Silka E18 + ETICS z EPS grafitowym 20 cm. Elewacja: tynk silikonowy grafit na W, N, S przy 5 oknach stalych i E przy narozu N (2,19 m); deska WPC na legarach alu tylko przy harmonijce S i na dalszej czesci E.</text>
+<text x='24' y='74' class='tl'>Od hali: (wyrownanie) + grunt bitumiczny + papa samoprzylepna z Al + panele PVC na kleju MS. Przekroje pionowe 450 px = 1 m, poziome 1000 px = 1 m; cienkie warstwy (do 10 mm) pogrubione na rysunku.</text>
+<text x='40' y='108' class='tt'>A. Przekroj pionowy - dol sciany w strefie deski WPC (E, harmonijka S), styk z posadzka i cokolem; w strefie tynku bez warstw 12-14</text>
+<rect x='40' y='150' width='271' height='202.5' fill='#eef6fb'/>
+<text x='60' y='217.5' class='tb' text-anchor='start'>HALA 29 C / 50-55 %</text>
+<rect x='543.7' y='150' width='158.3' height='315' fill='#f7f7f2'/>
+<text x='561.7' y='190.5' class='tb' text-anchor='start'>ZEWNATRZ</text>
+<rect x='416' y='465' width='284' height='166.5' fill='url(#grn)'/>
+<rect x='40' y='546' width='263' height='85.5' fill='url(#grn)'/>
+<rect x='40' y='352.5' width='268' height='9' fill='#7f9bb5' stroke='#333'/>
+<rect x='40' y='361.5' width='272' height='27' fill='#d9d9d9' stroke='#333'/>
+<line x1='40' y1='361.5' x2='320' y2='361.5' stroke='#1f618d' stroke-width='2'/>
+<rect x='312' y='361.5' width='8' height='27' fill='#fff' stroke='#999'/>
+<rect x='40' y='388.5' width='285' height='27' fill='#f6c6d4' stroke='#444'/>
+<rect x='40' y='415.5' width='263' height='40.5' fill='#f6c6d4' stroke='#444'/>
+<rect x='40' y='456' width='253' height='45' fill='#b5b5b5' stroke='#333'/>
+<rect x='293' y='456' width='10' height='45' fill='#fdfefe' stroke='#999'/>
+<rect x='40' y='501' width='263' height='45' fill='#e0d2a8' stroke='#333'/>
+<polyline points='40,388.5 324.5,388.5 324.5,285' fill='none' stroke='#2e86c1' stroke-width='2' stroke-dasharray='5 3'/>
+<rect x='303' y='483' width='108' height='148.5' fill='#bdbdbd' stroke='#333'/>
+<rect x='303' y='415.5' width='108' height='67.5' fill='url(#zb)' stroke='#333'/>
+<rect x='330' y='150' width='81' height='265.5' fill='url(#sil)' stroke='#333'/>
+<line x1='330' y1='415.5' x2='411' y2='415.5' stroke='#000' stroke-width='3'/>
+<rect x='325' y='150' width='5' height='211.5' fill='#e5e0d6' stroke='#888' stroke-width='0.6'/>
+<rect x='320' y='150' width='4.5' height='211.5' fill='#4d5656' stroke='#222'/>
+<rect x='317' y='150' width='3' height='198' fill='#f5e6a8' stroke='#9a7d0a' stroke-width='0.6'/>
+<rect x='311' y='150' width='6' height='198' fill='#e8f1f8' stroke='#5d6d7e'/>
+<rect x='318' y='262.5' width='2' height='99' fill='#1f618d'/>
+<rect x='308' y='347.1' width='9' height='4' fill='#fdfefe' stroke='#555' stroke-width='0.6'/>
+<rect x='411' y='600' width='3' height='31.5' fill='#222'/>
+<rect x='414' y='600' width='45' height='31.5' fill='#f6c6d4' stroke='#444'/>
+<rect x='411' y='330' width='3' height='270' fill='#222'/>
+<rect x='416' y='330' width='90' height='270' fill='#f6c6d4' stroke='#444'/>
+<rect x='506' y='330' width='4' height='135' fill='#7b7d7d' stroke='#333' stroke-width='0.6'/>
+<rect x='411' y='150' width='5' height='180' fill='#f5e6a8' stroke='#9a7d0a' stroke-width='0.6'/>
+<rect x='416' y='150' width='90' height='180' fill='url(#eps)' stroke='#555'/>
+<rect x='506' y='150' width='3' height='180' fill='#f2f3f4' stroke='#7f8c8d' stroke-width='0.6'/>
+<rect x='509' y='150' width='3' height='180' fill='#5d6d7e' stroke='#333' stroke-width='0.6'/>
+<rect x='510' y='465' width='190' height='6' fill='#b49b7c' stroke='#666'/>
+<line x1='360' y1='253.5' x2='512' y2='253.5' stroke='#1c2833' stroke-width='2' stroke-dasharray='5 2'/>
+<circle cx='504' cy='253.5' r='5' fill='none' stroke='#1c2833' stroke-width='1.5'/>
+<rect x='350' y='178.5' width='180' height='6' fill='#909497' stroke='#333'/>
+<rect x='516' y='172.5' width='14' height='18' fill='#d5dbdb' stroke='#566573'/>
+<rect x='530' y='150' width='11.7' height='67.5' fill='url(#wpc)' stroke='#6e4b2a'/>
+<line x1='530' y1='217.5' x2='541.7' y2='217.5' stroke='#7a4f27' stroke-width='1.5'/>
+<polyline points='32,150 364,150 368,142 372,158 376,150 708,150' fill='none' stroke='#000' stroke-width='1.2'/>
+<line x1='700' y1='352.5' x2='715' y2='352.5' stroke='#555'/>
+<text x='720' y='356.5' class='tg' text-anchor='start'>+-0,00 posadzka</text>
+<line x1='700' y1='415.5' x2='715' y2='415.5' stroke='#555'/>
+<text x='720' y='419.5' class='tg' text-anchor='start'>-0,14</text>
+<line x1='700' y1='483' x2='715' y2='483' stroke='#555'/>
+<text x='720' y='487' class='tg' text-anchor='start'>-0,29</text>
+<line x1='700' y1='330' x2='715' y2='330' stroke='#555'/>
+<text x='720' y='334' class='tg' text-anchor='start'>+0,05 gora cokolu XPS</text>
+<line x1='700' y1='465' x2='715' y2='465' stroke='#555'/>
+<text x='720' y='469' class='tg' text-anchor='start'>ok. -0,25 teren</text>
+<line x1='700' y1='217.5' x2='715' y2='217.5' stroke='#555'/>
+<text x='720' y='221.5' class='tg' text-anchor='start'>+0,30 dol okladziny WPC</text>
+<line x1='314' y1='190.5' x2='260' y2='163.5' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='314' cy='190.5' r='2' fill='#c0392b'/>
+<circle cx='260' cy='163.5' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='260' y='167.5' class='tr' text-anchor='middle'>1</text>
+<line x1='318.5' y1='217.5' x2='260' y2='190.5' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='318.5' cy='217.5' r='2' fill='#c0392b'/>
+<circle cx='260' cy='190.5' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='260' y='194.5' class='tr' text-anchor='middle'>2</text>
+<line x1='322' y1='244.5' x2='260' y2='217.5' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='322' cy='244.5' r='2' fill='#c0392b'/>
+<circle cx='260' cy='217.5' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='260' y='221.5' class='tr' text-anchor='middle'>3</text>
+<line x1='327' y1='271.5' x2='260' y2='244.5' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='327' cy='271.5' r='2' fill='#c0392b'/>
+<circle cx='260' cy='244.5' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='260' y='248.5' class='tr' text-anchor='middle'>4/5</text>
+<line x1='370' y1='307.5' x2='365' y2='163.5' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='370' cy='307.5' r='2' fill='#c0392b'/>
+<circle cx='365' cy='163.5' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='365' y='167.5' class='tr' text-anchor='middle'>6</text>
+<line x1='413.5' y1='298.5' x2='425' y2='141' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='413.5' cy='298.5' r='2' fill='#c0392b'/>
+<circle cx='425' cy='141' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='425' y='145' class='tr' text-anchor='middle'>7</text>
+<line x1='476' y1='298.5' x2='470' y2='141' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='476' cy='298.5' r='2' fill='#c0392b'/>
+<circle cx='470' cy='141' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='470' y='145' class='tr' text-anchor='middle'>8</text>
+<line x1='504' y1='253.5' x2='455' y2='217.5' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='504' cy='253.5' r='2' fill='#c0392b'/>
+<circle cx='455' cy='217.5' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='455' y='221.5' class='tr' text-anchor='middle'>9</text>
+<line x1='507.5' y1='285' x2='535' y2='262.5' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='507.5' cy='285' r='2' fill='#c0392b'/>
+<circle cx='535' cy='262.5' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='535' y='266.5' class='tr' text-anchor='middle'>10</text>
+<line x1='510.5' y1='307.5' x2='535' y2='289.5' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='510.5' cy='307.5' r='2' fill='#c0392b'/>
+<circle cx='535' cy='289.5' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='535' y='293.5' class='tr' text-anchor='middle'>11</text>
+<line x1='390' y1='181.5' x2='520' y2='141' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='390' cy='181.5' r='2' fill='#c0392b'/>
+<circle cx='520' cy='141' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='520' y='145' class='tr' text-anchor='middle'>12</text>
+<line x1='520' y1='181.5' x2='565' y2='141' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='520' cy='181.5' r='2' fill='#c0392b'/>
+<circle cx='565' cy='141' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='565' y='145' class='tr' text-anchor='middle'>13</text>
+<line x1='536.7' y1='204' x2='610' y2='141' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='536.7' cy='204' r='2' fill='#c0392b'/>
+<circle cx='610' cy='141' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='610' y='145' class='tr' text-anchor='middle'>14</text>
+<text x='40' y='653.5' class='ts' text-anchor='start'>Styk z posadzka (D5 wg): folia PE 0,2 mm na XPS posadzki, pod jastrychem, wywinieta na mur do +0,15 (przerywana niebieska); papa scienna (3)</text>
+<text x='40' y='668.5' class='ts' text-anchor='start'>schodzi do wierzchu jastrychu i zachodzi na wywiniecie ok. 15 cm - sklejona tasma butylowa. Hydroizolacja 2K na jastrychu (niebieska linia), tasma</text>
+<text x='40' y='683.5' class='ts' text-anchor='start'>narozna z petla nad dylatacja 1 cm, wywinieta na pape do +0,20 (pod panelem). Panel (1) od +0,01 nad plytkami, szczelina 5 mm - silikon sanitarny /</text>
+<text x='40' y='698.5' class='ts' text-anchor='start'>MS. Dylatacja chudziaka od sciany fundamentowej 2-3 cm (pianka PE). XPS posadzki - gorna warstwa na wystepie wienca. Zewnatrz: cokol XPS 20 (-0,55 /</text>
+<text x='40' y='713.5' class='ts' text-anchor='start'>+0,05) w licu EPS, z tynkiem mozaikowym; ponizej hydroizolacja + XPS 10 na scianie fundamentowej; okladzina WPC (tylko E i harmonijka S) od</text>
+<text x='40' y='728.5' class='ts' text-anchor='start'>+0,30 (strefa bryzgow), opaska zwirowa. W strefie tynku: warstwy 1-11, listwa startowa z okapnikiem na +0,05.</text>
+<text x='40' y='758' class='tt'>B. Przekroj pionowy - gora sciany (sciana E, przekroj w polowie dlugosci), styk z folia sufitu</text>
+<rect x='40' y='800' width='271' height='360' fill='#eef6fb'/>
+<rect x='543.7' y='800' width='158.3' height='360' fill='#f7f7f2'/>
+<text x='60' y='1115' class='tb' text-anchor='start'>HALA</text>
+<text x='561.7' y='1115' class='tb' text-anchor='start'>ZEWNATRZ</text>
+<rect x='253.5' y='831.5' width='63' height='162' fill='#d7b98e' stroke='#8a6a3a'/>
+<text x='285' y='885.5' class='ts' text-anchor='middle'>dzwigar</text>
+<text x='285' y='898.5' class='ts' text-anchor='middle'>140 x 360</text>
+<rect x='40' y='998' width='271' height='22.5' fill='url(#lam)' stroke='#7a4f27'/>
+<rect x='330' y='921.5' width='81' height='238.5' fill='url(#sil)' stroke='#333'/>
+<rect x='330' y='813.5' width='81' height='108' fill='url(#zb)' stroke='#333'/>
+<rect x='330' y='800' width='81' height='13.5' fill='#fff'/>
+<rect x='325' y='993.5' width='5' height='166.5' fill='#e5e0d6' stroke='#888' stroke-width='0.6'/>
+<rect x='320' y='993.5' width='4.5' height='166.5' fill='#4d5656' stroke='#222'/>
+<rect x='317' y='1022.8' width='3' height='137.3' fill='#f5e6a8' stroke='#9a7d0a' stroke-width='0.6'/>
+<rect x='311' y='1022.8' width='6' height='137.3' fill='#e8f1f8' stroke='#5d6d7e'/>
+<polyline points='40,993.5 319,993.5 319,1038.5' fill='none' stroke='#7f8c8d' stroke-width='2.5'/>
+<rect x='319' y='1000.3' width='2' height='36' fill='#1c2833'/>
+<rect x='312' y='998' width='4' height='20.3' fill='#566573'/>
+<rect x='411' y='800' width='5' height='360' fill='#f5e6a8' stroke='#9a7d0a' stroke-width='0.6'/>
+<rect x='416' y='800' width='90' height='360' fill='url(#eps)' stroke='#555'/>
+<rect x='506' y='800' width='3' height='360' fill='#f2f3f4' stroke='#7f8c8d' stroke-width='0.6'/>
+<rect x='509' y='800' width='3' height='360' fill='#5d6d7e' stroke='#333' stroke-width='0.6'/>
+<rect x='350' y='1035.5' width='180' height='6' fill='#909497' stroke='#333'/>
+<rect x='516' y='1029.5' width='14' height='18' fill='#d5dbdb' stroke='#566573'/>
+<rect x='530' y='822.5' width='11.7' height='337.5' fill='url(#wpc)' stroke='#6e4b2a'/>
+<polyline points='32,800 364,800 368,792 372,808 376,800 708,800' fill='none' stroke='#000' stroke-width='1.2'/>
+<polyline points='32,1160 364,1160 368,1152 372,1168 376,1160 708,1160' fill='none' stroke='#000' stroke-width='1.2'/>
+<line x1='700' y1='993.5' x2='715' y2='993.5' stroke='#555'/>
+<text x='720' y='997.5' class='tg' text-anchor='start'>+2,72 sufit (+2,54 N, +2,90 S)</text>
+<line x1='700' y1='921.5' x2='715' y2='921.5' stroke='#555'/>
+<text x='720' y='925.5' class='tg' text-anchor='start'>spod wienca (poziom wg konstrukcji)</text>
+<line x1='319' y1='1016' x2='260' y2='1056.5' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='319' cy='1016' r='2' fill='#c0392b'/>
+<circle cx='260' cy='1056.5' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='260' y='1060.5' class='tr' text-anchor='middle'>F</text>
+<line x1='314' y1='1070' x2='260' y2='1092.5' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='314' cy='1070' r='2' fill='#c0392b'/>
+<circle cx='260' cy='1092.5' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='260' y='1096.5' class='tr' text-anchor='middle'>1</text>
+<line x1='322' y1='1115' x2='260' y2='1128.5' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='322' cy='1115' r='2' fill='#c0392b'/>
+<circle cx='260' cy='1128.5' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='260' y='1132.5' class='tr' text-anchor='middle'>3</text>
+<line x1='476' y1='890' x2='470' y2='831.5' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='476' cy='890' r='2' fill='#c0392b'/>
+<circle cx='470' cy='831.5' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='470' y='835.5' class='tr' text-anchor='middle'>8</text>
+<line x1='390' y1='1038.5' x2='520' y2='831.5' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='390' cy='1038.5' r='2' fill='#c0392b'/>
+<circle cx='520' cy='831.5' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='520' y='835.5' class='tr' text-anchor='middle'>12</text>
+<line x1='520' y1='1038.5' x2='565' y2='831.5' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='520' cy='1038.5' r='2' fill='#c0392b'/>
+<circle cx='565' cy='831.5' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='565' y='835.5' class='tr' text-anchor='middle'>13</text>
+<line x1='536.7' y1='890' x2='610' y2='831.5' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='536.7' cy='890' r='2' fill='#c0392b'/>
+<circle cx='610' cy='831.5' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='610' y='835.5' class='tr' text-anchor='middle'>14</text>
+<text x='40' y='1182' class='ts' text-anchor='start'>F - folia aluminiowa sufitu pod dzwigarami zawinieta na pape sciany ok. 10 cm, tasma butylowa na calym obwodzie + listwa dociskowa /</text>
+<text x='40' y='1197' class='ts' text-anchor='start'>kolki; papa konczy sie pod sufitem. Panel (1) do spodu lamel sufitu; na S</text>
+<text x='40' y='1212' class='ts' text-anchor='start'>panele do +2,64, wyzej obudowa kanalu z lamel. Wyzej: platwie, dach PIR 160, okap / attyka - wg rysunkow konstrukcji i</text>
+<text x='40' y='1227' class='ts' text-anchor='start'>okapu (detal okapu S, N). Sufit i wieniec na E opadaja ze spadkiem dachu 5 % (N - S).</text>
+<text x='1000' y='127' class='tt'>C1. Przekroj poziomy - tynk silikonowy grafit: W, N, S przy 5 oknach stalych, E przy narozu N (2,19 m)</text>
+<rect x='910' y='175' width='90' height='260' fill='#eef6fb'/>
+<text x='918' y='195' class='tb' text-anchor='start'>HALA</text>
+<rect x='1000' y='175' width='9' height='260' fill='#e8f1f8' stroke='#5d6d7e'/>
+<rect x='1009' y='175' width='7' height='260' fill='#f5e6a8' stroke='#9a7d0a' stroke-width='0.6'/>
+<rect x='1016' y='175' width='7' height='260' fill='#4d5656' stroke='#222'/>
+<rect x='1023' y='175' width='7' height='260' fill='#e5e0d6' stroke='#888' stroke-width='0.6'/>
+<rect x='1030' y='175' width='180' height='260' fill='url(#sil)' stroke='#333'/>
+<rect x='1210' y='175' width='10' height='260' fill='#f5e6a8' stroke='#9a7d0a' stroke-width='0.6'/>
+<rect x='1220' y='175' width='200' height='260' fill='url(#eps)' stroke='#555'/>
+<rect x='1420' y='175' width='7' height='260' fill='#f2f3f4' stroke='#7f8c8d' stroke-width='0.6'/>
+<rect x='1427' y='175' width='7' height='260' fill='#3a3f44' stroke='#222'/>
+<rect x='1434' y='175' width='326' height='260' fill='#f7f7f2'/>
+<text x='1444' y='195' class='tb' text-anchor='start'>ZEWNATRZ</text>
+<line x1='1004.5' y1='183' x2='1006' y2='157' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1004.5' cy='183' r='2' fill='#c0392b'/>
+<circle cx='1006' cy='157' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1006' y='161' class='tr' text-anchor='middle'>1</text>
+<line x1='1012.5' y1='183' x2='1032' y2='157' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1012.5' cy='183' r='2' fill='#c0392b'/>
+<circle cx='1032' cy='157' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1032' y='161' class='tr' text-anchor='middle'>2</text>
+<line x1='1019.5' y1='183' x2='1058' y2='157' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1019.5' cy='183' r='2' fill='#c0392b'/>
+<circle cx='1058' cy='157' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1058' y='161' class='tr' text-anchor='middle'>3</text>
+<line x1='1026.5' y1='183' x2='1084' y2='157' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1026.5' cy='183' r='2' fill='#c0392b'/>
+<circle cx='1084' cy='157' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1084' y='161' class='tr' text-anchor='middle'>4/5</text>
+<line x1='1120' y1='183' x2='1120' y2='157' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1120' cy='183' r='2' fill='#c0392b'/>
+<circle cx='1120' cy='157' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1120' y='161' class='tr' text-anchor='middle'>6</text>
+<line x1='1215' y1='183' x2='1215' y2='157' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1215' cy='183' r='2' fill='#c0392b'/>
+<circle cx='1215' cy='157' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1215' y='161' class='tr' text-anchor='middle'>7</text>
+<line x1='1320' y1='183' x2='1320' y2='157' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1320' cy='183' r='2' fill='#c0392b'/>
+<circle cx='1320' cy='157' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1320' y='161' class='tr' text-anchor='middle'>8</text>
+<line x1='1423.5' y1='183' x2='1423.5' y2='157' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1423.5' cy='183' r='2' fill='#c0392b'/>
+<circle cx='1423.5' cy='157' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1423.5' y='161' class='tr' text-anchor='middle'>10</text>
+<line x1='1430.5' y1='183' x2='1449.5' y2='157' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1430.5' cy='183' r='2' fill='#c0392b'/>
+<circle cx='1449.5' cy='157' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1449.5' y='161' class='tr' text-anchor='middle'>11</text>
+<text x='1000' y='455' class='ts' text-anchor='start'>Kolor grafitowy z HBW &gt;= 20 (EPS grafitowy pod ciemnym tynkiem - warunek systemu, T10). Kolki (9) - w przekroju A. Grubosc od</text>
+<text x='1000' y='470' class='ts' text-anchor='start'>panelu do tynku ok. 0,42 m. U ok. 0,14-0,15. W pomieszczeniach N od wnetrza folia Al, laty i GK zamiast warstw 1-5.</text>
+<text x='1000' y='507' class='tt'>C2. Przekroj poziomy - deska WPC na legarach alu: przy harmonijce S i na E poza strefa tynku</text>
+<rect x='910' y='555' width='90' height='260' fill='#eef6fb'/>
+<text x='918' y='575' class='tb' text-anchor='start'>HALA</text>
+<rect x='1000' y='555' width='9' height='260' fill='#e8f1f8' stroke='#5d6d7e'/>
+<rect x='1009' y='555' width='7' height='260' fill='#f5e6a8' stroke='#9a7d0a' stroke-width='0.6'/>
+<rect x='1016' y='555' width='7' height='260' fill='#4d5656' stroke='#222'/>
+<rect x='1023' y='555' width='7' height='260' fill='#e5e0d6' stroke='#888' stroke-width='0.6'/>
+<rect x='1030' y='555' width='180' height='260' fill='url(#sil)' stroke='#333'/>
+<rect x='1210' y='555' width='10' height='260' fill='#f5e6a8' stroke='#9a7d0a' stroke-width='0.6'/>
+<rect x='1220' y='555' width='200' height='260' fill='url(#eps)' stroke='#555'/>
+<rect x='1420' y='555' width='7' height='260' fill='#f2f3f4' stroke='#7f8c8d' stroke-width='0.6'/>
+<rect x='1427' y='555' width='7' height='260' fill='#5d6d7e' stroke='#333' stroke-width='0.6'/>
+<rect x='1434' y='555' width='40' height='260' fill='#fbfcfc' stroke='#bbb' stroke-dasharray='4 3'/>
+<rect x='1434' y='665' width='40' height='30' fill='#d5dbdb' stroke='#566573'/>
+<rect x='1474' y='555' width='26' height='260' fill='#a97c50' stroke='#6e4b2a'/>
+<rect x='1490' y='591' width='10' height='14' fill='#fbfcfc' stroke='#6e4b2a' stroke-width='0.6'/>
+<rect x='1490' y='641' width='10' height='14' fill='#fbfcfc' stroke='#6e4b2a' stroke-width='0.6'/>
+<rect x='1490' y='691' width='10' height='14' fill='#fbfcfc' stroke='#6e4b2a' stroke-width='0.6'/>
+<rect x='1490' y='741' width='10' height='14' fill='#fbfcfc' stroke='#6e4b2a' stroke-width='0.6'/>
+<rect x='1490' y='791' width='10' height='14' fill='#fbfcfc' stroke='#6e4b2a' stroke-width='0.6'/>
+<line x1='1474' y1='573' x2='1500' y2='573' stroke='#3b2a1a' stroke-width='1.2' stroke-dasharray='3 2'/>
+<line x1='1474' y1='773' x2='1500' y2='773' stroke='#3b2a1a' stroke-width='1.2' stroke-dasharray='3 2'/>
+<rect x='1500' y='555' width='260' height='260' fill='#f7f7f2'/>
+<text x='1510' y='575' class='tb' text-anchor='start'>ZEWNATRZ</text>
+<line x1='1004.5' y1='563' x2='1006' y2='537' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1004.5' cy='563' r='2' fill='#c0392b'/>
+<circle cx='1006' cy='537' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1006' y='541' class='tr' text-anchor='middle'>1</text>
+<line x1='1012.5' y1='563' x2='1032' y2='537' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1012.5' cy='563' r='2' fill='#c0392b'/>
+<circle cx='1032' cy='537' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1032' y='541' class='tr' text-anchor='middle'>2</text>
+<line x1='1019.5' y1='563' x2='1058' y2='537' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1019.5' cy='563' r='2' fill='#c0392b'/>
+<circle cx='1058' cy='537' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1058' y='541' class='tr' text-anchor='middle'>3</text>
+<line x1='1026.5' y1='563' x2='1084' y2='537' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1026.5' cy='563' r='2' fill='#c0392b'/>
+<circle cx='1084' cy='537' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1084' y='541' class='tr' text-anchor='middle'>4/5</text>
+<line x1='1120' y1='563' x2='1120' y2='537' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1120' cy='563' r='2' fill='#c0392b'/>
+<circle cx='1120' cy='537' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1120' y='541' class='tr' text-anchor='middle'>6</text>
+<line x1='1215' y1='563' x2='1215' y2='537' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1215' cy='563' r='2' fill='#c0392b'/>
+<circle cx='1215' cy='537' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1215' y='541' class='tr' text-anchor='middle'>7</text>
+<line x1='1320' y1='563' x2='1320' y2='537' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1320' cy='563' r='2' fill='#c0392b'/>
+<circle cx='1320' cy='537' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1320' y='541' class='tr' text-anchor='middle'>8</text>
+<line x1='1423.5' y1='563' x2='1423.5' y2='537' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1423.5' cy='563' r='2' fill='#c0392b'/>
+<circle cx='1423.5' cy='537' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1423.5' y='541' class='tr' text-anchor='middle'>10</text>
+<line x1='1430.5' y1='563' x2='1449.5' y2='537' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1430.5' cy='563' r='2' fill='#c0392b'/>
+<circle cx='1449.5' cy='537' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1449.5' y='541' class='tr' text-anchor='middle'>11</text>
+<line x1='1454' y1='563' x2='1475.5' y2='537' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1454' cy='563' r='2' fill='#c0392b'/>
+<circle cx='1475.5' cy='537' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1475.5' y='541' class='tr' text-anchor='middle'>13</text>
+<line x1='1487' y1='563' x2='1501.5' y2='537' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1487' cy='563' r='2' fill='#c0392b'/>
+<circle cx='1501.5' cy='537' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1501.5' y='541' class='tr' text-anchor='middle'>14</text>
+<text x='1000' y='835' class='ts' text-anchor='start'>Na wysokosci legara; deska WPC 219 x 26 (krycie 200 mm, rowki 14 mm co 50 mm, pioro-wpust - przerywane linie, szczelina</text>
+<text x='1000' y='850' class='ts' text-anchor='start'>1 mm). Konsola i kolki (9) - w przekroju A. Grubosc: od panelu do tynku ok. 0,42 m, z okladzina ok. 0,49 m. U ok.</text>
+<text x='1000' y='865' class='ts' text-anchor='start'>0,14-0,15.</text>
+<line x1='1090' y1='615' x2='1425' y2='615' stroke='#1c2833' stroke-width='2' stroke-dasharray='5 2'/>
+<text x='1330' y='609' class='ts' text-anchor='start'>9 kolek</text>
+<rect x='1070' y='682' width='424' height='6' fill='#909497' stroke='#333'/>
+<text x='1330' y='677' class='ts' text-anchor='start'>12 konsola z przekladka termiczna</text>
+<text x='1000' y='897' class='tt'>D. Przekroj poziomy - opcja: plytki klinkierowe / elastyczne w systemie ETICS</text>
+<rect x='910' y='945' width='90' height='260' fill='#eef6fb'/>
+<text x='918' y='965' class='tb' text-anchor='start'>HALA</text>
+<rect x='1000' y='945' width='9' height='260' fill='#e8f1f8' stroke='#5d6d7e'/>
+<rect x='1009' y='945' width='7' height='260' fill='#f5e6a8' stroke='#9a7d0a' stroke-width='0.6'/>
+<rect x='1016' y='945' width='7' height='260' fill='#4d5656' stroke='#222'/>
+<rect x='1023' y='945' width='7' height='260' fill='#e5e0d6' stroke='#888' stroke-width='0.6'/>
+<rect x='1030' y='945' width='180' height='260' fill='url(#sil)' stroke='#333'/>
+<rect x='1210' y='945' width='10' height='260' fill='#f5e6a8' stroke='#9a7d0a' stroke-width='0.6'/>
+<rect x='1220' y='945' width='200' height='260' fill='url(#eps)' stroke='#555'/>
+<rect x='1420' y='945' width='7' height='260' fill='#f2f3f4' stroke='#7f8c8d' stroke-width='0.6'/>
+<rect x='1427' y='945' width='7' height='260' fill='#f5e6a8' stroke='#9a7d0a' stroke-width='0.6'/>
+<rect x='1434' y='949' width='10' height='118' fill='#a04000' stroke='#5b2c06'/>
+<rect x='1434' y='1077' width='10' height='118' fill='#a04000' stroke='#5b2c06'/>
+<rect x='1434' y='939' width='10' height='10' fill='#d5d8dc' stroke='#888' stroke-width='0.5'/>
+<rect x='1434' y='1067' width='10' height='10' fill='#d5d8dc' stroke='#888' stroke-width='0.5'/>
+<rect x='1434' y='1195' width='10' height='10' fill='#d5d8dc' stroke='#888' stroke-width='0.5'/>
+<rect x='1444' y='945' width='316' height='260' fill='#f7f7f2'/>
+<text x='1454' y='965' class='tb' text-anchor='start'>ZEWNATRZ</text>
+<line x1='1004.5' y1='953' x2='1006' y2='927' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1004.5' cy='953' r='2' fill='#c0392b'/>
+<circle cx='1006' cy='927' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1006' y='931' class='tr' text-anchor='middle'>1</text>
+<line x1='1012.5' y1='953' x2='1032' y2='927' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1012.5' cy='953' r='2' fill='#c0392b'/>
+<circle cx='1032' cy='927' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1032' y='931' class='tr' text-anchor='middle'>2</text>
+<line x1='1019.5' y1='953' x2='1058' y2='927' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1019.5' cy='953' r='2' fill='#c0392b'/>
+<circle cx='1058' cy='927' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1058' y='931' class='tr' text-anchor='middle'>3</text>
+<line x1='1026.5' y1='953' x2='1084' y2='927' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1026.5' cy='953' r='2' fill='#c0392b'/>
+<circle cx='1084' cy='927' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1084' y='931' class='tr' text-anchor='middle'>4/5</text>
+<line x1='1120' y1='953' x2='1120' y2='927' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1120' cy='953' r='2' fill='#c0392b'/>
+<circle cx='1120' cy='927' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1120' y='931' class='tr' text-anchor='middle'>6</text>
+<line x1='1215' y1='953' x2='1215' y2='927' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1215' cy='953' r='2' fill='#c0392b'/>
+<circle cx='1215' cy='927' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1215' y='931' class='tr' text-anchor='middle'>7</text>
+<line x1='1320' y1='953' x2='1320' y2='927' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1320' cy='953' r='2' fill='#c0392b'/>
+<circle cx='1320' cy='927' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1320' y='931' class='tr' text-anchor='middle'>8</text>
+<line x1='1423.5' y1='953' x2='1423.5' y2='927' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1423.5' cy='953' r='2' fill='#c0392b'/>
+<circle cx='1423.5' cy='927' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1423.5' y='931' class='tr' text-anchor='middle'>10P</text>
+<line x1='1430.5' y1='953' x2='1449.5' y2='927' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1430.5' cy='953' r='2' fill='#c0392b'/>
+<circle cx='1449.5' cy='927' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1449.5' y='931' class='tr' text-anchor='middle'>11P</text>
+<line x1='1439' y1='953' x2='1475.5' y2='927' stroke='#c0392b' stroke-width='0.8'/>
+<circle cx='1439' cy='953' r='2' fill='#c0392b'/>
+<circle cx='1475.5' cy='927' r='10' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='1475.5' y='931' class='tr' text-anchor='middle'>12P</text>
+<text x='1000' y='1225' class='ts' text-anchor='start'>Kolki 9P przez siatke (po zatopieniu siatki), min. 8 szt./m2 wg oceny systemu; fugi 13P co plytke (szare). Cala elewacja z</text>
+<text x='1000' y='1240' class='ts' text-anchor='start'>jednego systemu z ETA / KOT obejmujaca plytki.</text>
+<line x1='1090' y1='1009' x2='1427' y2='1009' stroke='#1c2833' stroke-width='2' stroke-dasharray='5 2'/>
+<circle cx='1424' cy='1009' r='6' fill='none' stroke='#1c2833' stroke-width='1.5'/>
+<text x='1330' y='1003' class='ts' text-anchor='start'>9P kolek przez siatke</text>
+<rect x='1000' y='1275' width='760' height='185' fill='#fef9e7' stroke='#b7950b'/>
+<text x='1010' y='1295' class='td' text-anchor='start'>Wilgoc i cieplo (koncepcja):</text>
+<text x='1010' y='1313' class='ts' text-anchor='start'>- od hali papa z Al sd &gt;= ok. 1 500 m, na zewnatrz EPS 20 + wyprawa sd ok. 7-12 m - sciana szczelna od hali, otwarta na zewnatrz</text>
+<text x='1010' y='1329' class='ts' text-anchor='start'>(poprawny uklad).</text>
+<text x='1010' y='1345' class='ts' text-anchor='start'>- wilgoc technologiczna muru wysycha w roku 2-3, ETICS w roku 3, papa w roku 4 - po pomiarze</text>
+<text x='1010' y='1361' class='ts' text-anchor='start'>wilgotnosci (T1).</text>
+<text x='1010' y='1377' class='ts' text-anchor='start'>- nie stosowac na zewnatrz okladzin szczelnych klejonych do ETICS (panele PVC / HPL) - zamkniecie muru miedzy dwiema</text>
+<text x='1010' y='1393' class='ts' text-anchor='start'>paroizolacjami.</text>
+<text x='1010' y='1409' class='ts' text-anchor='start'>- U ok. 0,14-0,15 W/m2K (WT 2021: &lt;= 0,20); EPS 15 cm odrzucony - na zelbecie S z kolkami ok. 0,20-0,21.</text>
+<text x='1010' y='1425' class='ts' text-anchor='start'>- hala w podcisnieniu - powietrze z hali nie jest wtlaczane w nieszczelnosci sciany.</text>
+<text x='20' y='1492' class='tt'>1. Warstwy (od hali na zewnatrz); W, N, S przy oknach stalych i E przy narozu N: warstwy 1-11 (tynk grafit); harmonijka S i dalsza czesc E: 1-14 (deska WPC)</text>
+<rect x='20' y='1500' width='42' height='22' fill='#1b4f72' stroke='#888'/>
+<text x='25' y='1515' class='th' text-anchor='start'>Nr</text>
+<rect x='62' y='1500' width='120' height='22' fill='#1b4f72' stroke='#888'/>
+<text x='67' y='1515' class='th' text-anchor='start'>Warstwa</text>
+<rect x='182' y='1500' width='600' height='22' fill='#1b4f72' stroke='#888'/>
+<text x='187' y='1515' class='th' text-anchor='start'>Material / wymagania</text>
+<rect x='782' y='1500' width='62' height='22' fill='#1b4f72' stroke='#888'/>
+<text x='787' y='1515' class='th' text-anchor='start'>mm</text>
+<rect x='844' y='1500' width='896' height='22' fill='#1b4f72' stroke='#888'/>
+<text x='849' y='1515' class='th' text-anchor='start'>Klej / mocowanie / uwagi</text>
+<rect x='20' y='1522' width='42' height='36' fill='#fff' stroke='#bbb'/>
+<text x='25' y='1537' class='ts' text-anchor='start'>1</text>
+<rect x='62' y='1522' width='120' height='36' fill='#fff' stroke='#bbb'/>
+<text x='67' y='1537' class='ts' text-anchor='start'>Panel scienny</text>
+<rect x='182' y='1522' width='600' height='36' fill='#fff' stroke='#bbb'/>
+<text x='187' y='1537' class='ts' text-anchor='start'>sztywny panel PVC do pomieszczen mokrych (dopuszczony przez producenta do strefy z woda), kolor wg 11;</text>
+<text x='187' y='1551' class='ts' text-anchor='start'>W / E / N hali do spodu lamel sufitu, na S do +2,64</text>
+<rect x='782' y='1522' width='62' height='36' fill='#fff' stroke='#bbb'/>
+<text x='787' y='1537' class='ts' text-anchor='start'>8-10</text>
+<rect x='844' y='1522' width='896' height='36' fill='#fff' stroke='#bbb'/>
+<text x='849' y='1537' class='ts' text-anchor='start'>klej hybrydowy MS (system producenta paneli) pasami pionowymi co ok. 15-20 cm, w strefie bryzgow do ok. +1,20 na calej powierzchni;</text>
+<text x='849' y='1551' class='ts' text-anchor='start'>laczenia pioro-wpust / profile PVC, dylatacje 3-5 mm w listwach; styk z posadzka 5 mm - silikon sanitarny / MS</text>
+<rect x='20' y='1558' width='42' height='36' fill='#fff' stroke='#bbb'/>
+<text x='25' y='1573' class='ts' text-anchor='start'>2</text>
+<rect x='62' y='1558' width='120' height='36' fill='#fff' stroke='#bbb'/>
+<text x='67' y='1573' class='ts' text-anchor='start'>Klej</text>
+<rect x='182' y='1558' width='600' height='36' fill='#fff' stroke='#bbb'/>
+<text x='187' y='1573' class='ts' text-anchor='start'>hybrydowy MS polimer bez rozpuszczalnikow, deklarowana przyczepnosc do bitumu / aluminium i PVC,</text>
+<text x='187' y='1587' class='ts' text-anchor='start'>odporny na 30 C i wilgoc</text>
+<rect x='782' y='1558' width='62' height='36' fill='#fff' stroke='#bbb'/>
+<text x='787' y='1573' class='ts' text-anchor='start'>2-3</text>
+<rect x='844' y='1558' width='896' height='36' fill='#fff' stroke='#bbb'/>
+<text x='849' y='1573' class='ts' text-anchor='start'>proba przyczepnosci do wierzchu papy przed zakupem calosci (T7)</text>
+<rect x='20' y='1594' width='42' height='36' fill='#fff' stroke='#bbb'/>
+<text x='25' y='1609' class='ts' text-anchor='start'>3</text>
+<rect x='62' y='1594' width='120' height='36' fill='#fff' stroke='#bbb'/>
+<text x='67' y='1609' class='ts' text-anchor='start'>Paroizolacja</text>
+<rect x='182' y='1594' width='600' height='36' fill='#fff' stroke='#bbb'/>
+<text x='187' y='1609' class='ts' text-anchor='start'>papa samoprzylepna 1,5 mm (SBS, wkladka Al + poliester + welon szklany, wierzch folia</text>
+<text x='187' y='1623' class='ts' text-anchor='start'>Al), sd &gt;= ok. 1 500 m</text>
+<rect x='782' y='1594' width='62' height='36' fill='#fff' stroke='#bbb'/>
+<text x='787' y='1609' class='ts' text-anchor='start'>1,5</text>
+<rect x='844' y='1594' width='896' height='36' fill='#fff' stroke='#bbb'/>
+<text x='849' y='1609' class='ts' text-anchor='start'>samoprzylepna na zimno, zaklady 8-10 cm dociskane walkiem; styki: posadzka - zaklad na folie PE (D5), sufit - folia Al (F),</text>
+<text x='849' y='1623' class='ts' text-anchor='start'>okna / drzwi - tasma paroszczelna do ramy; przebicia - kolnierze; potwierdzic u producenta montaz na pionowym silikacie</text>
+<rect x='20' y='1630' width='42' height='22' fill='#fff' stroke='#bbb'/>
+<text x='25' y='1645' class='ts' text-anchor='start'>4</text>
+<rect x='62' y='1630' width='120' height='22' fill='#fff' stroke='#bbb'/>
+<text x='67' y='1645' class='ts' text-anchor='start'>Grunt</text>
+<rect x='182' y='1630' width='600' height='22' fill='#fff' stroke='#bbb'/>
+<text x='187' y='1645' class='ts' text-anchor='start'>grunt bitumiczny wskazany przez producenta do papy samoprzylepnej (roztwor / emulsja)</text>
+<rect x='782' y='1630' width='62' height='22' fill='#fff' stroke='#bbb'/>
+<text x='787' y='1645' class='ts' text-anchor='start'>film</text>
+<rect x='844' y='1630' width='896' height='22' fill='#fff' stroke='#bbb'/>
+<text x='849' y='1645' class='ts' text-anchor='start'>na suchy (T1), odpylony mur lub warstwe 5; czas schniecia wg karty</text>
+<rect x='20' y='1652' width='42' height='36' fill='#fff' stroke='#bbb'/>
+<text x='25' y='1667' class='ts' text-anchor='start'>5</text>
+<rect x='62' y='1652' width='120' height='36' fill='#fff' stroke='#bbb'/>
+<text x='67' y='1667' class='ts' text-anchor='start'>Wyrownanie</text>
+<rect x='182' y='1652' width='600' height='36' fill='#fff' stroke='#bbb'/>
+<text x='187' y='1667' class='ts' text-anchor='start'>tylko gdzie odchylka &gt; 3 mm / 2 m (T2): cienka zaprawa cementowa / cementowo-wapienna do wyrownywania</text>
+<text x='187' y='1681' class='ts' text-anchor='start'>scian, bez gipsu</text>
+<rect x='782' y='1652' width='62' height='36' fill='#fff' stroke='#bbb'/>
+<text x='787' y='1667' class='ts' text-anchor='start'>0-10</text>
+<rect x='844' y='1652' width='896' height='36' fill='#fff' stroke='#bbb'/>
+<text x='849' y='1667' class='ts' text-anchor='start'>schnie min. ok. 2-4 tygodnie przed gruntem - pomiar wilgotnosci (T1); na stykach mur / zelbet siatka w zaprawie</text>
+<rect x='20' y='1688' width='42' height='22' fill='#fff' stroke='#bbb'/>
+<text x='25' y='1703' class='ts' text-anchor='start'>6</text>
+<rect x='62' y='1688' width='120' height='22' fill='#fff' stroke='#bbb'/>
+<text x='67' y='1703' class='ts' text-anchor='start'>Mur</text>
+<rect x='182' y='1688' width='600' height='22' fill='#fff' stroke='#bbb'/>
+<text x='187' y='1703' class='ts' text-anchor='start'>Silka E18 na zaprawie cienkowarstwowej; na S slupy 18 x 44 i pas 18 x 70 zelbetowe</text>
+<rect x='782' y='1688' width='62' height='22' fill='#fff' stroke='#bbb'/>
+<text x='787' y='1703' class='ts' text-anchor='start'>180</text>
+<rect x='844' y='1688' width='896' height='22' fill='#fff' stroke='#bbb'/>
+<text x='849' y='1703' class='ts' text-anchor='start'>mur nosny; odchylki wg PN-EN 1996 - im rowniej, tym mniej warstwy 5</text>
+<rect x='20' y='1710' width='42' height='22' fill='#fff' stroke='#bbb'/>
+<text x='25' y='1725' class='ts' text-anchor='start'>7</text>
+<rect x='62' y='1710' width='120' height='22' fill='#fff' stroke='#bbb'/>
+<text x='67' y='1725' class='ts' text-anchor='start'>Klej do EPS</text>
+<rect x='182' y='1710' width='600' height='22' fill='#fff' stroke='#bbb'/>
+<text x='187' y='1725' class='ts' text-anchor='start'>zaprawa klejaca systemu ETICS (cementowa, do EPS)</text>
+<rect x='782' y='1710' width='62' height='22' fill='#fff' stroke='#bbb'/>
+<text x='787' y='1725' class='ts' text-anchor='start'>ok. 10</text>
+<rect x='844' y='1710' width='896' height='22' fill='#fff' stroke='#bbb'/>
+<text x='849' y='1725' class='ts' text-anchor='start'>metoda obwodowo-punktowa: pas obwodowy ciagly + 6-8 plackow, kontakt &gt;= 40 % (T5); podloze - T3</text>
+<rect x='20' y='1732' width='42' height='36' fill='#fff' stroke='#bbb'/>
+<text x='25' y='1747' class='ts' text-anchor='start'>8</text>
+<rect x='62' y='1732' width='120' height='36' fill='#fff' stroke='#bbb'/>
+<text x='67' y='1747' class='ts' text-anchor='start'>Ocieplenie</text>
+<rect x='182' y='1732' width='600' height='36' fill='#fff' stroke='#bbb'/>
+<text x='187' y='1747' class='ts' text-anchor='start'>EPS grafitowy fasadowy lambda &lt;= 0,031, TR &gt;= 100 kPa (wg systemu), 200 mm, plyty frezowane / na</text>
+<text x='187' y='1761' class='ts' text-anchor='start'>mijanke</text>
+<rect x='782' y='1732' width='62' height='36' fill='#fff' stroke='#bbb'/>
+<text x='787' y='1747' class='ts' text-anchor='start'>200</text>
+<rect x='844' y='1732' width='896' height='36' fill='#fff' stroke='#bbb'/>
+<text x='849' y='1747' class='ts' text-anchor='start'>S, W i E - oslona siatka na rusztowaniu w czasie montazu (grafit w sloncu sie odksztalca); szczeliny &gt; 2 mm - pianka niskoprezna</text>
+<rect x='20' y='1768' width='42' height='36' fill='#fff' stroke='#bbb'/>
+<text x='25' y='1783' class='ts' text-anchor='start'>9</text>
+<rect x='62' y='1768' width='120' height='36' fill='#fff' stroke='#bbb'/>
+<text x='67' y='1783' class='ts' text-anchor='start'>Laczniki</text>
+<rect x='182' y='1768' width='600' height='36' fill='#fff' stroke='#bbb'/>
+<text x='187' y='1783' class='ts' text-anchor='start'>kolki fasadowe z trzpieniem stalowym, kategoria C (Silka E - bloki drazone), montaz zaglebiony z</text>
+<text x='187' y='1797' class='ts' text-anchor='start'>zaslepka EPS</text>
+<rect x='782' y='1768' width='62' height='36' fill='#fff' stroke='#bbb'/>
+<text x='787' y='1783' class='ts' text-anchor='start'>-</text>
+<rect x='844' y='1768' width='896' height='36' fill='#fff' stroke='#bbb'/>
+<text x='849' y='1783' class='ts' text-anchor='start'>ok. 6 szt./m2, strefy krawedziowe wiecej - wg obliczen ssania wiatru i proby wyrywania (T4)</text>
+<rect x='20' y='1804' width='42' height='36' fill='#fff' stroke='#bbb'/>
+<text x='25' y='1819' class='ts' text-anchor='start'>10</text>
+<rect x='62' y='1804' width='120' height='36' fill='#fff' stroke='#bbb'/>
+<text x='67' y='1819' class='ts' text-anchor='start'>Warstwa zbrojona</text>
+<rect x='182' y='1804' width='600' height='36' fill='#fff' stroke='#bbb'/>
+<text x='187' y='1819' class='ts' text-anchor='start'>zaprawa klejowa systemu + siatka z wlokna szklanego 145-165 g/m2 (alkaliodporna), naroza z siatka,</text>
+<text x='187' y='1833' class='ts' text-anchor='start'>ukosy przy narozach okien</text>
+<rect x='782' y='1804' width='62' height='36' fill='#fff' stroke='#bbb'/>
+<text x='787' y='1819' class='ts' text-anchor='start'>4-5</text>
+<rect x='844' y='1804' width='896' height='36' fill='#fff' stroke='#bbb'/>
+<text x='849' y='1819' class='ts' text-anchor='start'>zaklady siatki &gt;= 10 cm; ta sama zaprawa co 7, jesli system przewiduje</text>
+<rect x='20' y='1840' width='42' height='36' fill='#fff' stroke='#bbb'/>
+<text x='25' y='1855' class='ts' text-anchor='start'>11</text>
+<rect x='62' y='1840' width='120' height='36' fill='#fff' stroke='#bbb'/>
+<text x='67' y='1855' class='ts' text-anchor='start'>Wyprawa</text>
+<rect x='182' y='1840' width='600' height='36' fill='#fff' stroke='#bbb'/>
+<text x='187' y='1855' class='ts' text-anchor='start'>podklad gruntujacy + tynk silikonowy 1,5 mm, grafit HBW &gt;= 20; za deska WPC kolor</text>
+<text x='187' y='1869' class='ts' text-anchor='start'>dowolny (niewidoczny) - ew. sama warstwa zbrojona, do potwierdzenia z systemem ETICS</text>
+<rect x='782' y='1840' width='62' height='36' fill='#fff' stroke='#bbb'/>
+<text x='787' y='1855' class='ts' text-anchor='start'>2</text>
+<rect x='844' y='1840' width='896' height='36' fill='#fff' stroke='#bbb'/>
+<text x='849' y='1855' class='ts' text-anchor='start'>widoczna elewacja: W, N, S przy 5 oknach (11,55 m od naroza W), E 2,19 m od naroza N; cokol - tynk mozaikowy na XPS 20</text>
+<rect x='20' y='1876' width='42' height='36' fill='#fff' stroke='#bbb'/>
+<text x='25' y='1891' class='ts' text-anchor='start'>12</text>
+<rect x='62' y='1876' width='120' height='36' fill='#fff' stroke='#bbb'/>
+<text x='67' y='1891' class='ts' text-anchor='start'>Konsole</text>
+<rect x='182' y='1876' width='600' height='36' fill='#fff' stroke='#bbb'/>
+<text x='187' y='1891' class='ts' text-anchor='start'>konsole / kotwy dystansowe do montazu przez ETICS z przekladka termiczna (alu lub stal nierdzewna) pod</text>
+<text x='187' y='1905' class='ts' text-anchor='start'>legary, co ok. 0,6 m (ok. 4 szt./m2)</text>
+<rect x='782' y='1876' width='62' height='36' fill='#fff' stroke='#bbb'/>
+<text x='787' y='1891' class='ts' text-anchor='start'>-</text>
+<rect x='844' y='1876' width='896' height='36' fill='#fff' stroke='#bbb'/>
+<text x='849' y='1891' class='ts' text-anchor='start'>kotwy chemiczne z tuleja siatkowa w Silce E (drazenia) - nosnosc z proby wyciagania (T4);</text>
+<text x='849' y='1905' class='ts' text-anchor='start'>przejscie przez warstwe 10-11 uszczelnione kolnierzem / tasma systemowa</text>
+<rect x='20' y='1912' width='42' height='36' fill='#fff' stroke='#bbb'/>
+<text x='25' y='1927' class='ts' text-anchor='start'>13</text>
+<rect x='62' y='1912' width='120' height='36' fill='#fff' stroke='#bbb'/>
+<text x='67' y='1927' class='ts' text-anchor='start'>Legary</text>
+<rect x='182' y='1912' width='600' height='36' fill='#fff' stroke='#bbb'/>
+<text x='187' y='1927' class='ts' text-anchor='start'>legary poziome aluminiowe co 40-45 cm (wg producenta deski) na konsolach; szczelina wentylowana ok. 40</text>
+<text x='187' y='1941' class='ts' text-anchor='start'>mm</text>
+<rect x='782' y='1912' width='62' height='36' fill='#fff' stroke='#bbb'/>
+<text x='787' y='1927' class='ts' text-anchor='start'>40</text>
+<rect x='844' y='1912' width='896' height='36' fill='#fff' stroke='#bbb'/>
+<text x='849' y='1927' class='ts' text-anchor='start'>polaczenie z konsola wkretami nierdzewnymi; dol i gora szczeliny otwarte, siatka przeciw owadom</text>
+<rect x='20' y='1948' width='42' height='64' fill='#fff' stroke='#bbb'/>
+<text x='25' y='1963' class='ts' text-anchor='start'>14</text>
+<rect x='62' y='1948' width='120' height='64' fill='#fff' stroke='#bbb'/>
+<text x='67' y='1963' class='ts' text-anchor='start'>Deska WPC</text>
+<rect x='182' y='1948' width='600' height='64' fill='#fff' stroke='#bbb'/>
+<text x='187' y='1963' class='ts' text-anchor='start'>deska elewacyjna kompozyt WPC lamelowa 219 x 26 mm, krycie 200 mm, dl. 2,9 m</text>
+<text x='187' y='1977' class='ts' text-anchor='start'>pionowo, komorowa;</text>
+<text x='187' y='1991' class='ts' text-anchor='start'>tylko filar S1, pas nad harmonijka S, naroze SE i E od 0,50 m przed oknem;</text>
+<text x='187' y='2005' class='ts' text-anchor='start'>od +0,30 nad terenem, jedna deska na wysokosc sciany (bez laczenia na dlugosci)</text>
+<rect x='782' y='1948' width='62' height='64' fill='#fff' stroke='#bbb'/>
+<text x='787' y='1963' class='ts' text-anchor='start'>26</text>
+<rect x='844' y='1948' width='896' height='64' fill='#fff' stroke='#bbb'/>
+<text x='849' y='1963' class='ts' text-anchor='start'>wkret nierdzewny przez dolna warge wpustu w kazdy legar, szczelina 1 mm miedzy deskami (dystans 15 mm przy montazu),</text>
+<text x='849' y='1977' class='ts' text-anchor='start'>na koncach szczelina 5-10 mm; listwy startowe / koncowe / narozne, komory zamkniete gora i dol (siatka / zaslepki)</text>
+<text x='20' y='2044' class='tt'>2. Opcja - plytki w systemie ETICS: warstwy 1-8 bez zmian (EPS i klej wg oceny systemu), zamiast 9-14:</text>
+<rect x='20' y='2052' width='42' height='22' fill='#1b4f72' stroke='#888'/>
+<text x='25' y='2067' class='th' text-anchor='start'>Nr</text>
+<rect x='62' y='2052' width='120' height='22' fill='#1b4f72' stroke='#888'/>
+<text x='67' y='2067' class='th' text-anchor='start'>Warstwa</text>
+<rect x='182' y='2052' width='600' height='22' fill='#1b4f72' stroke='#888'/>
+<text x='187' y='2067' class='th' text-anchor='start'>Material / wymagania</text>
+<rect x='782' y='2052' width='62' height='22' fill='#1b4f72' stroke='#888'/>
+<text x='787' y='2067' class='th' text-anchor='start'>mm</text>
+<rect x='844' y='2052' width='896' height='22' fill='#1b4f72' stroke='#888'/>
+<text x='849' y='2067' class='th' text-anchor='start'>Klej / mocowanie / uwagi</text>
+<rect x='20' y='2074' width='42' height='36' fill='#fff' stroke='#bbb'/>
+<text x='25' y='2089' class='ts' text-anchor='start'>9P</text>
+<rect x='62' y='2074' width='120' height='36' fill='#fff' stroke='#bbb'/>
+<text x='67' y='2089' class='ts' text-anchor='start'>Laczniki</text>
+<rect x='182' y='2074' width='600' height='36' fill='#fff' stroke='#bbb'/>
+<text x='187' y='2089' class='ts' text-anchor='start'>kolki z trzpieniem stalowym montowane przez siatke - po zatopieniu siatki, w jednym cyklu (talerzyk</text>
+<text x='187' y='2103' class='ts' text-anchor='start'>dociska siatke)</text>
+<rect x='782' y='2074' width='62' height='36' fill='#fff' stroke='#bbb'/>
+<text x='787' y='2089' class='ts' text-anchor='start'>-</text>
+<rect x='844' y='2074' width='896' height='36' fill='#fff' stroke='#bbb'/>
+<text x='849' y='2089' class='ts' text-anchor='start'>min. 8 szt./m2 wg oceny systemu, dlugosc i kategoria C wg T4</text>
+<rect x='20' y='2110' width='42' height='22' fill='#fff' stroke='#bbb'/>
+<text x='25' y='2125' class='ts' text-anchor='start'>10P</text>
+<rect x='62' y='2110' width='120' height='22' fill='#fff' stroke='#bbb'/>
+<text x='67' y='2125' class='ts' text-anchor='start'>Warstwa zbrojona</text>
+<rect x='182' y='2110' width='600' height='22' fill='#fff' stroke='#bbb'/>
+<text x='187' y='2125' class='ts' text-anchor='start'>zaprawa systemu + siatka &gt;= 160 g/m2, wg systemu grubsza warstwa lub 2 siatki</text>
+<rect x='782' y='2110' width='62' height='22' fill='#fff' stroke='#bbb'/>
+<text x='787' y='2125' class='ts' text-anchor='start'>5-6</text>
+<rect x='844' y='2110' width='896' height='22' fill='#fff' stroke='#bbb'/>
+<text x='849' y='2125' class='ts' text-anchor='start'>zgodnie z instrukcja systemu; po zatopieniu siatki kolkowanie 9P</text>
+<rect x='20' y='2132' width='42' height='36' fill='#fff' stroke='#bbb'/>
+<text x='25' y='2147' class='ts' text-anchor='start'>11P</text>
+<rect x='62' y='2132' width='120' height='36' fill='#fff' stroke='#bbb'/>
+<text x='67' y='2147' class='ts' text-anchor='start'>Klej do plytek</text>
+<rect x='182' y='2132' width='600' height='36' fill='#fff' stroke='#bbb'/>
+<text x='187' y='2147' class='ts' text-anchor='start'>elastyczny klej cementowy klasy C2TE S1 (lub klej z systemu), metoda kombinowana - na podloze i na</text>
+<text x='187' y='2161' class='ts' text-anchor='start'>plytke</text>
+<rect x='782' y='2132' width='62' height='36' fill='#fff' stroke='#bbb'/>
+<text x='787' y='2147' class='ts' text-anchor='start'>5-6</text>
+<rect x='844' y='2132' width='896' height='36' fill='#fff' stroke='#bbb'/>
+<text x='849' y='2147' class='ts' text-anchor='start'>100 % pokrycia spodu plytki (T6), bez plackow; temperatura podloza i powietrza 5-25 C, bez slonca i deszczu</text>
+<rect x='20' y='2168' width='42' height='64' fill='#fff' stroke='#bbb'/>
+<text x='25' y='2183' class='ts' text-anchor='start'>12P</text>
+<rect x='62' y='2168' width='120' height='64' fill='#fff' stroke='#bbb'/>
+<text x='67' y='2183' class='ts' text-anchor='start'>Plytki</text>
+<rect x='182' y='2168' width='600' height='64' fill='#fff' stroke='#bbb'/>
+<text x='187' y='2183' class='ts' text-anchor='start'>klinkierowe elewacyjne mrozoodporne, nasiakliwosc &lt;= 3 % (PN-EN 14411), 8-12 mm; masa i wymiar wg oceny</text>
+<text x='187' y='2197' class='ts' text-anchor='start'>systemu</text>
+<text x='187' y='2211' class='ts' text-anchor='start'>(np. do 40 kg/m2 i 0,54 m2); albo plytki elastyczne systemowe na</text>
+<text x='187' y='2225' class='ts' text-anchor='start'>kleju dyspersyjnym</text>
+<rect x='782' y='2168' width='62' height='64' fill='#fff' stroke='#bbb'/>
+<text x='787' y='2183' class='ts' text-anchor='start'>8-12</text>
+<rect x='844' y='2168' width='896' height='64' fill='#fff' stroke='#bbb'/>
+<text x='849' y='2183' class='ts' text-anchor='start'>kolor jasny / sredni - HBW wg systemu (T10); ciemne plytki na S tylko jesli system dopuszcza</text>
+<rect x='20' y='2232' width='42' height='22' fill='#fff' stroke='#bbb'/>
+<text x='25' y='2247' class='ts' text-anchor='start'>13P</text>
+<rect x='62' y='2232' width='120' height='22' fill='#fff' stroke='#bbb'/>
+<text x='67' y='2247' class='ts' text-anchor='start'>Fugi, dylatacje</text>
+<rect x='182' y='2232' width='600' height='22' fill='#fff' stroke='#bbb'/>
+<text x='187' y='2247' class='ts' text-anchor='start'>zaprawa do fug elewacyjnych - mrozoodporna, elastyczna, paroprzepuszczalna, szer. 8-12 mm</text>
+<rect x='782' y='2232' width='62' height='22' fill='#fff' stroke='#bbb'/>
+<text x='787' y='2247' class='ts' text-anchor='start'>-</text>
+<rect x='844' y='2232' width='896' height='22' fill='#fff' stroke='#bbb'/>
+<text x='849' y='2247' class='ts' text-anchor='start'>dylatacje elastyczne co ok. 3-4 m, przy narozach, oknach, konsolach i nad cokolem</text>
+<text x='20' y='2272' class='ts' text-anchor='start'>Opcja plytek: caly uklad 7-13P z jednego systemu ETICS z ocena techniczna (ETA lub KOT) obejmujaca okladzine z plytek - klej, EPS, siatka, kolki, klej do plytek i fuga od jednego producenta.</text>
+<text x='20' y='2306' class='tt'>3. Badania i kontrole</text>
+<rect x='20' y='2314' width='42' height='22' fill='#1b4f72' stroke='#888'/>
+<text x='25' y='2329' class='th' text-anchor='start'>Nr</text>
+<rect x='62' y='2314' width='300' height='22' fill='#1b4f72' stroke='#888'/>
+<text x='67' y='2329' class='th' text-anchor='start'>Badanie</text>
+<rect x='362' y='2314' width='260' height='22' fill='#1b4f72' stroke='#888'/>
+<text x='367' y='2329' class='th' text-anchor='start'>Kiedy</text>
+<rect x='622' y='2314' width='1118' height='22' fill='#1b4f72' stroke='#888'/>
+<text x='627' y='2329' class='th' text-anchor='start'>Kryterium / uwagi</text>
+<rect x='20' y='2336' width='42' height='22' fill='#fff' stroke='#bbb'/>
+<text x='25' y='2351' class='ts' text-anchor='start'>T1</text>
+<rect x='62' y='2336' width='300' height='22' fill='#fff' stroke='#bbb'/>
+<text x='67' y='2351' class='ts' text-anchor='start'>Wilgotnosc muru i warstwy 5</text>
+<rect x='362' y='2336' width='260' height='22' fill='#fff' stroke='#bbb'/>
+<text x='367' y='2351' class='ts' text-anchor='start'>przed ETICS (rok 3), przed papa (rok 4)</text>
+<rect x='622' y='2336' width='1118' height='22' fill='#fff' stroke='#bbb'/>
+<text x='627' y='2351' class='ts' text-anchor='start'>metoda CM lub miernik; wg producenta papy i systemu ETICS, orientacyjnie &lt;= ok. 4 % masy; mur musi przeschnac</text>
+<rect x='20' y='2358' width='42' height='22' fill='#fff' stroke='#bbb'/>
+<text x='25' y='2373' class='ts' text-anchor='start'>T2</text>
+<rect x='62' y='2358' width='300' height='22' fill='#fff' stroke='#bbb'/>
+<text x='67' y='2373' class='ts' text-anchor='start'>Rownosc muru</text>
+<rect x='362' y='2358' width='260' height='22' fill='#fff' stroke='#bbb'/>
+<text x='367' y='2373' class='ts' text-anchor='start'>przed papa</text>
+<rect x='622' y='2358' width='1118' height='22' fill='#fff' stroke='#bbb'/>
+<text x='627' y='2373' class='ts' text-anchor='start'>lata 2 m: odchylka &lt;= 3 mm - bez warstwy 5; wieksze - wyrownanie miejscowe</text>
+<rect x='20' y='2380' width='42' height='22' fill='#fff' stroke='#bbb'/>
+<text x='25' y='2395' class='ts' text-anchor='start'>T3</text>
+<rect x='62' y='2380' width='300' height='22' fill='#fff' stroke='#bbb'/>
+<text x='67' y='2395' class='ts' text-anchor='start'>Nosnosc podloza pod klej EPS</text>
+<rect x='362' y='2380' width='260' height='22' fill='#fff' stroke='#bbb'/>
+<text x='367' y='2395' class='ts' text-anchor='start'>przed ETICS</text>
+<rect x='622' y='2380' width='1118' height='22' fill='#fff' stroke='#bbb'/>
+<text x='627' y='2395' class='ts' text-anchor='start'>pull-off zaprawy klejacej z muru &gt;= 0,08 MPa lub wg systemu; mur czysty, bez mleczka cementowego i kurzu</text>
+<rect x='20' y='2402' width='42' height='22' fill='#fff' stroke='#bbb'/>
+<text x='25' y='2417' class='ts' text-anchor='start'>T4</text>
+<rect x='62' y='2402' width='300' height='22' fill='#fff' stroke='#bbb'/>
+<text x='67' y='2417' class='ts' text-anchor='start'>Proba wyrywania kolkow i kotew w Silce E18</text>
+<rect x='362' y='2402' width='260' height='22' fill='#fff' stroke='#bbb'/>
+<text x='367' y='2417' class='ts' text-anchor='start'>przed ETICS i przed konsolami</text>
+<rect x='622' y='2402' width='1118' height='22' fill='#fff' stroke='#bbb'/>
+<text x='627' y='2417' class='ts' text-anchor='start'>na budowie: kolki wg EAD 330196, kotwy konsol wg wytycznych producenta; min. 5 prob na typ - wynik ustala liczbe kolkow i rozstaw konsol</text>
+<rect x='20' y='2424' width='42' height='22' fill='#fff' stroke='#bbb'/>
+<text x='25' y='2439' class='ts' text-anchor='start'>T5</text>
+<rect x='62' y='2424' width='300' height='22' fill='#fff' stroke='#bbb'/>
+<text x='67' y='2439' class='ts' text-anchor='start'>Przyklejenie EPS</text>
+<rect x='362' y='2424' width='260' height='22' fill='#fff' stroke='#bbb'/>
+<text x='367' y='2439' class='ts' text-anchor='start'>w trakcie, losowo</text>
+<rect x='622' y='2424' width='1118' height='22' fill='#fff' stroke='#bbb'/>
+<text x='627' y='2439' class='ts' text-anchor='start'>odklejenie 1-2 plyt: kontakt &gt;= 40 % (opcja plytek - wg oceny systemu), pas obwodowy ciagly</text>
+<rect x='20' y='2446' width='42' height='22' fill='#fff' stroke='#bbb'/>
+<text x='25' y='2461' class='ts' text-anchor='start'>T6</text>
+<rect x='62' y='2446' width='300' height='22' fill='#fff' stroke='#bbb'/>
+<text x='67' y='2461' class='ts' text-anchor='start'>Pole probne plytek (opcja)</text>
+<rect x='362' y='2446' width='260' height='22' fill='#fff' stroke='#bbb'/>
+<text x='367' y='2461' class='ts' text-anchor='start'>przed elewacja z plytek</text>
+<rect x='622' y='2446' width='1118' height='22' fill='#fff' stroke='#bbb'/>
+<text x='627' y='2461' class='ts' text-anchor='start'>ok. 1 m2; po 28 dniach odrywanie 3-5 plytek - zerwanie w EPS albo &gt;= wartosc z oceny systemu; pokrycie klejem 100 %</text>
+<rect x='20' y='2468' width='42' height='22' fill='#fff' stroke='#bbb'/>
+<text x='25' y='2483' class='ts' text-anchor='start'>T7</text>
+<rect x='62' y='2468' width='300' height='22' fill='#fff' stroke='#bbb'/>
+<text x='67' y='2483' class='ts' text-anchor='start'>Przyczepnosc papy i kleju MS</text>
+<rect x='362' y='2468' width='260' height='22' fill='#fff' stroke='#bbb'/>
+<text x='367' y='2483' class='ts' text-anchor='start'>przed panelami (rok 4)</text>
+<rect x='622' y='2468' width='1118' height='22' fill='#fff' stroke='#bbb'/>
+<text x='627' y='2483' class='ts' text-anchor='start'>pasek papy 5 cm po 3 dniach - zerwanie w podlozu / papie, nie na styku; klej MS do wierzchu papy po kilku dniach w ok. 30 C</text>
+<rect x='20' y='2490' width='42' height='22' fill='#fff' stroke='#bbb'/>
+<text x='25' y='2505' class='ts' text-anchor='start'>T8</text>
+<rect x='62' y='2490' width='300' height='22' fill='#fff' stroke='#bbb'/>
+<text x='67' y='2505' class='ts' text-anchor='start'>Szczelnosc powietrzna (blower door)</text>
+<rect x='362' y='2490' width='260' height='22' fill='#fff' stroke='#bbb'/>
+<text x='367' y='2505' class='ts' text-anchor='start'>po papie i folii sufitu, przed panelami</text>
+<rect x='622' y='2490' width='1118' height='22' fill='#fff' stroke='#bbb'/>
+<text x='627' y='2505' class='ts' text-anchor='start'>n50 - cel do ustalenia (orientacyjnie &lt;= 1,0 1/h); nieszczelnosci - dym / termowizja przy podcisnieniu; poprawki przed panelami</text>
+<rect x='20' y='2512' width='42' height='22' fill='#fff' stroke='#bbb'/>
+<text x='25' y='2527' class='ts' text-anchor='start'>T9</text>
+<rect x='62' y='2512' width='300' height='22' fill='#fff' stroke='#bbb'/>
+<text x='67' y='2527' class='ts' text-anchor='start'>Termowizja</text>
+<rect x='362' y='2512' width='260' height='22' fill='#fff' stroke='#bbb'/>
+<text x='367' y='2527' class='ts' text-anchor='start'>pierwsza zima</text>
+<rect x='622' y='2512' width='1118' height='22' fill='#fff' stroke='#bbb'/>
+<text x='627' y='2527' class='ts' text-anchor='start'>mostki przy konsolach, kolkach, wiencu, narozach i cokole; temperatura lica wewn. &gt; punkt rosy hali (ok. 17,6-19 C)</text>
+<rect x='20' y='2534' width='42' height='22' fill='#fff' stroke='#bbb'/>
+<text x='25' y='2549' class='ts' text-anchor='start'>T10</text>
+<rect x='62' y='2534' width='300' height='22' fill='#fff' stroke='#bbb'/>
+<text x='67' y='2549' class='ts' text-anchor='start'>Kolor - HBW</text>
+<rect x='362' y='2534' width='260' height='22' fill='#fff' stroke='#bbb'/>
+<text x='367' y='2549' class='ts' text-anchor='start'>przed zamowieniem wyprawy / plytek</text>
+<rect x='622' y='2534' width='1118' height='22' fill='#fff' stroke='#bbb'/>
+<text x='627' y='2549' class='ts' text-anchor='start'>HBW &gt;= 20 (EPS grafit) lub wg systemu - karta koloru producenta</text>
+</svg>

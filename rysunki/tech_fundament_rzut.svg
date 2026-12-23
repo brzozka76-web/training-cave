@@ -1,0 +1,312 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1640' height='1600' viewBox='0 0 1640 1600' font-family='Segoe UI, Arial, sans-serif'>
+<defs>
+<pattern id='bet' width='10' height='10' patternUnits='userSpaceOnUse'><rect width='10' height='10' fill='#d5d8dc'/><circle cx='3' cy='4' r='0.8' fill='#909497'/><circle cx='8' cy='8' r='0.6' fill='#909497'/></pattern>
+<pattern id='betL' width='10' height='10' patternUnits='userSpaceOnUse'><rect width='10' height='10' fill='#b3b6b7'/><circle cx='3' cy='4' r='0.8' fill='#707b7c'/><circle cx='8' cy='8' r='0.6' fill='#707b7c'/></pattern>
+<pattern id='xps' width='8' height='8' patternUnits='userSpaceOnUse'><rect width='8' height='8' fill='#f5d0e6'/><path d='M0 8 L8 0' stroke='#d98cbf' stroke-width='0.8'/></pattern>
+<pattern id='eps' width='6' height='6' patternUnits='userSpaceOnUse'><rect width='6' height='6' fill='#fffbe6'/><circle cx='3' cy='3' r='0.9' fill='#d4c27a'/></pattern>
+<pattern id='wel' width='8' height='8' patternUnits='userSpaceOnUse'><rect width='8' height='8' fill='#fdf2e9'/><path d='M0,4 Q2,0 4,4 T8,4' stroke='#d68910' stroke-width='0.7' fill='none'/></pattern>
+<pattern id='blk' width='16' height='9' patternUnits='userSpaceOnUse'><rect width='16' height='9' fill='#aeb6bf'/><path d='M0 0.5 H16 M8 0 V4.5 M0 4.5 H16 M0 4.5 V9' stroke='#566573' stroke-width='0.8' fill='none'/></pattern>
+<pattern id='sil' width='12' height='8' patternUnits='userSpaceOnUse'><rect width='12' height='8' fill='#f2f3f4'/><path d='M0 0.5 H12 M6 0 V4 M0 4 H12 M0 4 V8' stroke='#99a3a4' stroke-width='0.7' fill='none'/></pattern>
+<pattern id='zas' width='9' height='9' patternUnits='userSpaceOnUse'><rect width='9' height='9' fill='#f9e79f'/><circle cx='2' cy='2' r='0.8' fill='#b7950b'/><circle cx='6' cy='6' r='0.7' fill='#b7950b'/></pattern>
+<pattern id='grn' width='12' height='12' patternUnits='userSpaceOnUse'><rect width='12' height='12' fill='#f6ead2'/><circle cx='3' cy='3' r='0.7' fill='#c5a46d'/><circle cx='9' cy='8' r='0.7' fill='#c5a46d'/></pattern>
+<pattern id='stab' width='10' height='10' patternUnits='userSpaceOnUse'><rect width='10' height='10' fill='#e8dfc8'/><circle cx='5' cy='5' r='1' fill='#b8a77a'/></pattern>
+<pattern id='wod' width='14' height='8' patternUnits='userSpaceOnUse'><rect width='14' height='8' fill='#d6eaf8'/><path d='M0 4 Q3.5 2 7 4 T14 4' stroke='#5dade2' stroke-width='0.8' fill='none'/></pattern>
+<pattern id='md' width='9' height='9' patternUnits='userSpaceOnUse'><path d='M0 0 H9 M0 0 V9' stroke='#c0392b' stroke-width='0.7' fill='none'/></pattern>
+<pattern id='mg' width='9' height='9' patternUnits='userSpaceOnUse'><path d='M4.5 0 V9 M0 4.5 H9' stroke='#1f618d' stroke-width='0.7' fill='none'/></pattern>
+<marker id='ar' markerWidth='8' markerHeight='8' refX='7' refY='4' orient='auto'><path d='M0,0 L8,4 L0,8 z' fill='#333'/></marker>
+<marker id='ar2' markerWidth='8' markerHeight='8' refX='1' refY='4' orient='auto'><path d='M8,0 L0,4 L8,8 z' fill='#333'/></marker>
+</defs>
+<style>.h{font-size:20px;font-weight:bold;fill:#1c2833}.h2{font-size:15px;font-weight:bold;fill:#1c2833}.tl{font-size:12px;fill:#34495e}.ts{font-size:11px;fill:#222}.tb{font-size:11px;fill:#222;font-weight:bold}.tc{font-size:11px;fill:#222;text-anchor:middle}.tr{font-size:11px;fill:#222;text-anchor:end}.cn{font-size:10px;font-weight:bold;fill:#fff;text-anchor:middle}</style>
+<rect width='1640' height='1600' fill='#fff'/>
+<text x='24' y='34' class='h' style=''>Fundament: lawy obwodowe 60 x 30, spod -1,40, posadzka na gruncie</text>
+<text x='24' y='54' class='tl' style=''>Training Cave, 2026-12-23 (wnetrze 17,00 x 7,20). Wymiary w m, poziomy od posadzki 0,00. Nawiew gorny pod sufitem - w posadzce i fundamencie brak kanalow. Do sprawdzenia i zaprojektowania przez konstruktora.</text>
+<text x='24' y='96' class='h2' style=''>Rzut fundamentow (lawy, sciany fundamentowe, niecka; posadzka na gruncie w calym wnetrzu poza niecka)</text>
+<rect x='129.94' y='192.34' width='1249.12' height='523.92' fill='#fbfcfc' stroke='none'/>
+<rect x='129.2' y='406.2' width='1250.6' height='357.42' fill='url(#zas)' fill-opacity='0.55' stroke='#a04000' stroke-width='1' stroke-dasharray='6 3'/>
+<line x1='129.94' y1='308.52' x2='1379.06' y2='308.52' stroke='#a04000' stroke-width='0.8' stroke-dasharray='2 3'/>
+<text x='362.3' y='302.6' class='ts' style='fill:#a04000'>gorna krawedz skarpy wykopu niecki (1:1) na poziomie -0,45 - na N od niej grunt rodzimy</text>
+<text x='326.78' y='417.3' class='ts' style='fill:#a04000'>dno wykopu niecki -1,77 (przestrzen robocza 0,6 m) - zasypka zageszczana warstwami 20-30 cm</text>
+<rect x='91.46' y='153.86' width='1326.08' height='59.2' fill='url(#stab)' stroke='#7e5109' stroke-width='0.8' stroke-dasharray='3 2'/>
+<rect x='91.46' y='695.54' width='1326.08' height='59.2' fill='url(#stab)' stroke='#7e5109' stroke-width='0.8' stroke-dasharray='3 2'/>
+<rect x='91.46' y='153.86' width='59.2' height='600.88' fill='url(#stab)' stroke='#7e5109' stroke-width='0.8' stroke-dasharray='3 2'/>
+<rect x='1358.34' y='153.86' width='59.2' height='600.88' fill='url(#stab)' stroke='#7e5109' stroke-width='0.8' stroke-dasharray='3 2'/>
+<rect x='98.86' y='161.26' width='1311.28' height='44.4' fill='url(#betL)' stroke='#1c2833' stroke-width='1.5'/>
+<rect x='98.86' y='702.94' width='1311.28' height='44.4' fill='url(#betL)' stroke='#1c2833' stroke-width='1.5'/>
+<rect x='98.86' y='161.26' width='44.4' height='586.08' fill='url(#betL)' stroke='#1c2833' stroke-width='1.5'/>
+<rect x='1365.74' y='161.26' width='44.4' height='586.08' fill='url(#betL)' stroke='#1c2833' stroke-width='1.5'/>
+<rect x='912.12' y='695.54' width='111' height='59.2' fill='url(#betL)' stroke='#1c2833' stroke-width='1.5'/>
+<rect x='1313.2' y='695.54' width='96.94' height='59.2' fill='url(#betL)' stroke='#1c2833' stroke-width='1.5'/>
+<rect x='112.18' y='174.58' width='1284.64' height='17.76' fill='url(#blk)' stroke='#1c2833'/>
+<rect x='112.18' y='716.26' width='1284.64' height='17.76' fill='url(#blk)' stroke='#1c2833'/>
+<rect x='112.18' y='174.58' width='17.76' height='559.44' fill='url(#blk)' stroke='#1c2833'/>
+<rect x='1379.06' y='174.58' width='17.76' height='559.44' fill='url(#blk)' stroke='#1c2833'/>
+<rect x='104.78' y='167.18' width='1299.44' height='7.4' fill='url(#xps)' stroke='none'/>
+<rect x='104.78' y='734.02' width='1299.44' height='7.4' fill='url(#xps)' stroke='none'/>
+<rect x='104.78' y='174.58' width='7.4' height='559.44' fill='url(#xps)' stroke='none'/>
+<rect x='1396.82' y='174.58' width='7.4' height='559.44' fill='url(#xps)' stroke='none'/>
+<rect x='173.6' y='450.6' width='1161.8' height='222' fill='url(#xps)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='181' y='458' width='1147' height='207.2' fill='url(#eps)' stroke='#1c2833' stroke-width='1.5'/>
+<rect x='184.7' y='461.7' width='1139.6' height='199.8' fill='#909497' stroke='none'/>
+<rect x='195.8' y='472.8' width='1117.4' height='177.6' fill='url(#eps)' stroke='none'/>
+<rect x='199.5' y='476.5' width='1110' height='170.2' fill='url(#wod)' stroke='#1f618d' stroke-width='1.5'/>
+<text x='525.1' y='546.8' class='tb' style=''>NIECKA 15,00 x 2,30: plyta 15,70 x 3,00 x 0,20 (-1,30 / -1,50) na XPS 20, bloczki styropianowe z betonem + XPS 10, obsypana</text>
+<text x='525.1' y='580.1' class='ts' style=''>spod scian niecki -1,30 > spod law -1,40: obciazenie law nie daje parcia na sciany niecki</text>
+<rect x='143.26' y='435.8' width='811.04' height='20.72' fill='#e59866' stroke='#a04000' stroke-width='1.2'/>
+<line x1='129.94' y1='451.34' x2='951.34' y2='451.34' stroke='#7d6608' stroke-width='3' stroke-dasharray='8 4'/>
+<line x1='314.94' y1='192.34' x2='314.94' y2='446.9' stroke='#7d6608' stroke-width='3' stroke-dasharray='8 4'/>
+<line x1='745.62' y1='192.34' x2='745.62' y2='446.9' stroke='#7d6608' stroke-width='3' stroke-dasharray='8 4'/>
+<line x1='850.7' y1='192.34' x2='850.7' y2='446.9' stroke='#7d6608' stroke-width='3' stroke-dasharray='8 4'/>
+<line x1='855.14' y1='287.8' x2='940.24' y2='287.8' stroke='#7d6608' stroke-width='3' stroke-dasharray='8 4'/>
+<line x1='940.24' y1='192.34' x2='940.24' y2='287.8' stroke='#7d6608' stroke-width='3' stroke-dasharray='8 4'/>
+<line x1='947.64' y1='369.2' x2='947.64' y2='446.9' stroke='#7d6608' stroke-width='3' stroke-dasharray='8 4'/>
+<text x='152.14' y='241.18' class='tb' style=''>MASZYNOWNIA</text>
+<text x='421.5' y='241.18' class='tb' style=''>FITNESS</text>
+<text x='758.2' y='241.18' class='tb' style=''>SZATNIA</text>
+<text x='880.3' y='241.18' class='tb' style=''>WC</text>
+<text x='864.02' y='398.8' class='tb' style=''>PRYSZNIC</text>
+<text x='998.7' y='241.18' class='tb' style=''>HALA</text>
+<polygon points='1248.08,192.34 1379.06,192.34 1379.06,323.32 1309.5,323.32 1248.08,261.9' fill='none' stroke='#6b5a4c' stroke-width='1.5' stroke-dasharray='6 3'/>
+<text x='1268.8' y='241.18' class='ts' style=''>jacuzzi 1 165 kg</text>
+<text x='1268.8' y='255.98' class='ts' style=''>na posadzce</text>
+<text x='152.14' y='257.46' class='ts' style=''>posadzka na gruncie 0,00</text>
+<text x='421.5' y='257.46' class='ts' style=''>posadzka na gruncie 0,00</text>
+<text x='147.7' y='698.5' class='ts' style=''>plaza W / S / E: posadzka na gruncie (plytki, jastrych 6 zbrojony, XPS 15, chudziak 10, podsypka 10)</text>
+<text x='326.78' y='431.36' class='ts' style='fill:#a04000'>belka 28 x 20 w chudziaku pod sciana dzialowa hala / N, oddzielona od niecki</text>
+<text x='517.7' y='147.2' class='ts' style=''>LAWA N 60 x 30, spod -1,40 na chudym betonie 10 cm - grunt rodzimy</text>
+<text x='628.7' y='775.46' class='ts' style=''>LAWA S 60 x 30, spod -1,40 - na zasypce wykopu niecki (ok. 0,3 m), 0,41 m od XPS niecki</text>
+<text x='921' y='693.32' class='ts' style=''>poszerzenie 0,80</text>
+<text x='1228.1' y='693.32' class='ts' style=''>poszerzenie 0,80</text>
+<text x='1020.9' y='713.3' class='tb' style=''>harmonijka 5,00</text>
+<line x1='983.9' y1='720.7' x2='1353.9' y2='720.7' stroke='#2e86c1' stroke-width='4'/>
+<line x1='495.5' y1='132.4' x2='495.5' y2='761.4' stroke='#c0392b' stroke-width='1.5' stroke-dasharray='12 4 2 4'/>
+<text x='486.62' y='128.7' class='tb' style='fill:#c0392b'>A</text>
+<text x='486.62' y='779.9' class='tb' style='fill:#c0392b'>A</text>
+<line x1='70' y1='742.9' x2='1439' y2='742.9' stroke='#c0392b' stroke-width='1' stroke-dasharray='3 3'/>
+<text x='55.2' y='746.6' class='tb' style='fill:#c0392b'>C</text>
+<text x='1444.18' y='746.6' class='tb' style='fill:#c0392b'>C</text>
+<circle cx='643.5' cy='724.4' r='17' fill='none' stroke='#8e44ad' stroke-width='1.5'/>
+<text x='662' y='705.9' class='tb' style='fill:#8e44ad'>D1</text>
+<circle cx='1013.5' cy='183.46' r='17' fill='none' stroke='#8e44ad' stroke-width='1.5'/>
+<text x='1032' y='164.96' class='tb' style='fill:#8e44ad'>D2</text>
+<circle cx='121.06' cy='183.46' r='17' fill='none' stroke='#8e44ad' stroke-width='1.5'/>
+<text x='139.56' y='164.96' class='tb' style='fill:#8e44ad'>D3</text>
+<circle cx='1161.5' cy='724.4' r='17' fill='none' stroke='#8e44ad' stroke-width='1.5'/>
+<text x='1180' y='705.9' class='tb' style='fill:#8e44ad'>D4</text>
+<line x1='98.86' y1='799.88' x2='1410.14' y2='799.88' stroke='#333' marker-start='url(#ar2)' marker-end='url(#ar)'/>
+<text x='754.5' y='795.44' class='tc' style=''>17,72 (lawy, zewn.)</text>
+<line x1='125.5' y1='117.6' x2='1383.5' y2='117.6' stroke='#333' marker-start='url(#ar2)' marker-end='url(#ar)'/>
+<text x='754.5' y='113.16' class='tc' style=''>17,00 wnetrze (lico silikatu)</text>
+<line x1='1461.2' y1='161.26' x2='1461.2' y2='747.34' stroke='#333' marker-start='url(#ar2)' marker-end='url(#ar)'/>
+<text x='1465.64' y='454.3' class='ts' style=''>7,92</text>
+<line x1='1350.2' y1='702.94' x2='1350.2' y2='672.6' stroke='#333' marker-start='url(#ar2)' marker-end='url(#ar)'/>
+<text x='1354.64' y='687.77' class='ts' style=''></text>
+<text x='1355.38' y='691.1' class='ts' style=''>0,41</text>
+<line x1='143.26' y1='528.3' x2='173.6' y2='528.3' stroke='#333' marker-start='url(#ar2)' marker-end='url(#ar)'/>
+<text x='158.43' y='523.86' class='tc' style=''></text>
+<text x='146.96' y='523.12' class='ts' style=''>0,41</text>
+<text x='40' y='851.2' class='h2' style=''>Przekroj A-A (x = 5,0 m): lawa N - fitness - sciana dzialowa na belce - niecka - plaza S - lawa S</text>
+<rect x='40' y='984' width='946.4' height='176.8' fill='url(#grn)' stroke='none'/>
+<polygon points='306.24,1002.72 445.6,1142.08 947.92,1142.08 986.4,1103.6 986.4,984 881.36,984 881.36,1002.72' fill='url(#zas)' stroke='#a04000' stroke-width='0.8' stroke-dasharray='5 3'/>
+<rect x='497.6' y='1134.8' width='332.8' height='7.28' fill='url(#stab)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='508' y='1114' width='312' height='20.8' fill='url(#xps)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='508' y='1093.2' width='312' height='20.8' fill='url(#bet)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='508' y='966.32' width='10.4' height='126.88' fill='url(#xps)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='508' y='961.12' width='10.4' height='5.2' fill='#e5e7e9' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='518.4' y='971.52' width='5.2' height='121.68' fill='url(#eps)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='539.2' y='971.52' width='5.2' height='121.68' fill='url(#eps)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='518.4' y='961.12' width='5.2' height='10.4' fill='url(#xps)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='539.2' y='961.12' width='5.2' height='10.4' fill='url(#xps)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='523.6' y='961.12' width='15.6' height='132.08' fill='url(#bet)' stroke='#1c2833' stroke-width='1.2'/>
+<line x1='523.6' y1='976.72' x2='539.2' y2='976.72' stroke='#566573' stroke-width='0.8' stroke-dasharray='3 2'/>
+<rect x='508' y='958' width='36.4' height='3.12' fill='#aed6f1' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='809.6' y='966.32' width='10.4' height='126.88' fill='url(#xps)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='809.6' y='961.12' width='10.4' height='5.2' fill='#e5e7e9' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='783.6' y='971.52' width='5.2' height='121.68' fill='url(#eps)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='804.4' y='971.52' width='5.2' height='121.68' fill='url(#eps)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='783.6' y='961.12' width='5.2' height='10.4' fill='url(#xps)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='804.4' y='961.12' width='5.2' height='10.4' fill='url(#xps)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='788.8' y='961.12' width='15.6' height='132.08' fill='url(#bet)' stroke='#1c2833' stroke-width='1.2'/>
+<line x1='788.8' y1='976.72' x2='804.4' y2='976.72' stroke='#566573' stroke-width='0.8' stroke-dasharray='3 2'/>
+<rect x='783.6' y='958' width='36.4' height='3.12' fill='#aed6f1' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='544.4' y='968.4' width='239.2' height='124.8' fill='url(#wod)' stroke='none'/>
+<line x1='544.4' y1='1093.2' x2='783.6' y2='1093.2' stroke='#1f618d' stroke-width='2'/>
+<rect x='148.16' y='992.32' width='359.84' height='10.4' fill='url(#stab)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='148.16' y='981.92' width='359.84' height='10.4' fill='url(#bet)' stroke='#1c2833' stroke-width='1.2'/>
+<polygon points='145.04,1002.72 148.16,1002.72 148.16,981.92 508,981.92 508,966.32 138.8,966.32 138.8,972.56 145.04,972.56' fill='url(#xps)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='145.04' y='981.92' width='3.12' height='20.8' fill='#fcf3cf' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='139.84' y='960.08' width='368.16' height='6.24' fill='#e5e7e9' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='139.84' y='958' width='368.16' height='2.08' fill='#f5b7b1' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='138.8' y='958' width='1.04' height='8.32' fill='#f5d0e6' stroke='none'/>
+<rect x='820' y='992.32' width='58.24' height='10.4' fill='url(#stab)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='820' y='981.92' width='58.24' height='10.4' fill='url(#bet)' stroke='#1c2833' stroke-width='1.2'/>
+<polygon points='881.36,1002.72 878.24,1002.72 878.24,981.92 820,981.92 820,966.32 887.6,966.32 887.6,972.56 881.36,972.56' fill='url(#xps)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='878.24' y='981.92' width='3.12' height='20.8' fill='#fcf3cf' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='820' y='960.08' width='66.56' height='6.24' fill='#e5e7e9' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='820' y='958' width='66.56' height='2.08' fill='#aed6f1' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='886.56' y='958' width='1.04' height='8.32' fill='#f5d0e6' stroke='none'/>
+<rect x='42.08' y='984' width='67.6' height='158.08' fill='url(#grn)' stroke='none'/>
+<rect x='90.96' y='1103.6' width='83.2' height='10.4' fill='url(#stab)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='101.36' y='1072.4' width='62.4' height='31.2' fill='url(#betL)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='109.68' y='1015.2' width='10.4' height='57.2' fill='url(#xps)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='99.28' y='952.8' width='20.8' height='62.4' fill='url(#xps)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='99.28' y='885.2' width='20.8' height='67.6' fill='url(#eps)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='120.08' y='988.16' width='24.96' height='84.24' fill='url(#blk)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='120.08' y='972.56' width='24.96' height='15.6' fill='url(#bet)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='120.08' y='885.2' width='18.72' height='87.36' fill='url(#sil)' stroke='#1c2833' stroke-width='1.2'/>
+<line x1='120.08' y1='972.56' x2='138.8' y2='972.56' stroke='#000' stroke-width='2.5'/>
+<line x1='120.08' y1='1072.4' x2='145.04' y2='1072.4' stroke='#000' stroke-width='2'/>
+<line x1='119.56' y1='1072.4' x2='119.56' y2='1015.2' stroke='#17202a' stroke-width='2'/>
+<line x1='42.08' y1='984' x2='99.28' y2='984' stroke='#6e2c00' stroke-width='1.5'/>
+<line x1='99.28' y1='885.2' x2='138.8' y2='885.2' stroke='#555' stroke-width='1' stroke-dasharray='4 3'/>
+<rect x='916.72' y='984' width='67.6' height='158.08' fill='url(#grn)' stroke='none'/>
+<rect x='852.24' y='1103.6' width='83.2' height='10.4' fill='url(#stab)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='862.64' y='1072.4' width='62.4' height='31.2' fill='url(#betL)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='906.32' y='1015.2' width='10.4' height='57.2' fill='url(#xps)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='906.32' y='952.8' width='20.8' height='62.4' fill='url(#xps)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='906.32' y='885.2' width='20.8' height='67.6' fill='url(#eps)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='881.36' y='988.16' width='24.96' height='84.24' fill='url(#blk)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='881.36' y='972.56' width='24.96' height='15.6' fill='url(#bet)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='887.6' y='885.2' width='18.72' height='87.36' fill='url(#sil)' stroke='#1c2833' stroke-width='1.2'/>
+<line x1='906.32' y1='972.56' x2='887.6' y2='972.56' stroke='#000' stroke-width='2.5'/>
+<line x1='906.32' y1='1072.4' x2='881.36' y2='1072.4' stroke='#000' stroke-width='2'/>
+<line x1='906.84' y1='1072.4' x2='906.84' y2='1015.2' stroke='#17202a' stroke-width='2'/>
+<line x1='984.32' y1='984' x2='927.12' y2='984' stroke='#6e2c00' stroke-width='1.5'/>
+<line x1='927.12' y1='885.2' x2='887.6' y2='885.2' stroke='#555' stroke-width='1' stroke-dasharray='4 3'/>
+<rect x='501.76' y='958' width='16.64' height='46.8' fill='#fff' stroke='none'/>
+<rect x='487.2' y='981.92' width='29.12' height='20.8' fill='#e59866' stroke='#a04000' stroke-width='1.2'/>
+<rect x='516.32' y='981.92' width='2.08' height='22.88' fill='#fcf3cf' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='501.76' y='961.12' width='1.04' height='20.8' fill='url(#xps)' stroke='none'/>
+<rect x='515.28' y='961.12' width='3.12' height='20.8' fill='url(#xps)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='515.28' y='958' width='29.12' height='3.12' fill='#aed6f1' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='502.8' y='947.6' width='12.48' height='34.32' fill='#c98f4a' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='502.8' y='885.2' width='12.48' height='62.4' fill='#fdebd0' stroke='#1c2833' stroke-width='1.2'/>
+<text x='523.6' y='900.8' class='ts' style=''>sciana dzialowa fitness / hala na stelazu</text>
+<line x1='862.64' y1='1103.6' x2='820' y2='1128.2' stroke='#8e44ad' stroke-width='1.5' stroke-dasharray='5 3'/>
+<text x='580.8' y='1036' class='tb' style=''>NIECKA - woda 1,20 m</text>
+<text x='393.6' y='1062' class='tb' style=''>ZASYPKA</text>
+<text x='393.6' y='1076.56' class='ts' style=''>warstwami</text>
+<text x='411.28' y='1091.12' class='ts' style=''>20-30 cm</text>
+<text x='45.2' y='1126.48' class='ts' style=''>grunt rodzimy</text>
+<text x='736.8' y='1155.6' class='ts' style=''>zasypka pod lawa S ok. 0,3 m (Is >= 0,98)</text>
+<line x1='40' y1='958' x2='74.32' y2='958' stroke='#1a5276' stroke-width='0.8' stroke-dasharray='6 3'/>
+<text x='77.44' y='961.12' class='ts' style='fill:#1a5276'>0,00</text>
+<line x1='40' y1='1103.6' x2='74.32' y2='1103.6' stroke='#1a5276' stroke-width='0.8' stroke-dasharray='6 3'/>
+<text x='77.44' y='1106.72' class='ts' style='fill:#1a5276'>-1,40</text>
+<line x1='549.6' y1='1093.2' x2='575.6' y2='1093.2' stroke='#1a5276' stroke-width='0.8' stroke-dasharray='6 3'/>
+<text x='578.72' y='1096.32' class='ts' style='fill:#1a5276'>-1,30</text>
+<text x='931.28' y='979.84' class='ts' style=''>teren -0,25</text>
+<text x='43.12' y='900.8' class='h2' style=''>N</text>
+<text x='960.4' y='900.8' class='h2' style=''>S</text>
+<text x='237.6' y='947.6' class='ts' style=''>FITNESS 0,00</text>
+<text x='804.4' y='947.6' class='ts' style=''>PLAZA S</text>
+<text x='175.2' y='918.48' class='ts' style='fill:#1a5276'>nawiew gorny pod sufitem - w posadzce bez kanalow</text>
+<text x='1030' y='846' class='h2' style=''>Zalozenia</text>
+<text x='1030' y='868' class='ts' style=''>Lawy obwodowe 60 x 30 cm, C25/30, spod -1,40 na calym obwodzie (N, W, S, E),</text>
+<text x='1030' y='883' class='ts' style=''>   na chudym betonie 10 cm; pod N grunt rodzimy, pod S / W / E ok. 0,3 m zasypki</text>
+<text x='1030' y='898' class='ts' style=''>   wykopu niecki zageszczanej warstwami (badanie plyta dynamiczna).</text>
+<text x='1030' y='913' class='ts' style=''>Spod law (-1,40) ponizej spodu scian niecki (-1,30) - ok. 0,41 m od XPS niecki;</text>
+<text x='1030' y='928' class='ts' style=''>   rozklad obciazenia (30 st.) trafia pod sciane, w krawedz plyty dennej.</text>
+<text x='1030' y='943' class='ts' style=''>Sciany fundamentowe z bloczkow 24 cm, ok. 7 warstw (-1,10 / -0,29), wieniec 24 x 15,</text>
+<text x='1030' y='958' class='ts' style=''>   z zewnatrz hydroizolacja + XPS 10, cokol XPS 20 do +0,05; glebokosc</text>
+<text x='1030' y='973' class='ts' style=''>   ok. 1,15 m pod terenem - bez dodatkowej izolacji przeciwprzemarzaniowej.</text>
+<text x='1030' y='988' class='ts' style=''>Pod podporami nadproza harmonijki (filary x 11,16-11,60 i 16,60-17,00)</text>
+<text x='1030' y='1003' class='ts' style=''>   lawa poszerzona do 0,80 na dlugosci ok. 1,5 m.</text>
+<text x='1030' y='1018' class='ts' style=''>Posadzka na gruncie w calym wnetrzu: plytki + jastrych 6 zbrojony (wlokna PP / siatka fi4), XPS 15 (2 warstwy),</text>
+<text x='1030' y='1033' class='ts' style=''>   chudziak 10 C12/15 bez siatki, podsypka 10; dylatacja chudziaka od muru 2-3 cm (pianka PE / XPS) przy scianach.</text>
+<text x='1030' y='1048' class='ts' style=''>Niecka: 15,00 x 2,30, plyta 20 na XPS 20, bloczki styropianowe z betonem, XPS 10, obsypka; polka N 0,28.</text>
+<text x='1030' y='1063' class='ts' style=''>Sciana dzialowa hala / N: belka 28 x 20 w chudziaku (4 fi10, strz. fi6 co 25), pianka PE 2 cm od sciany niecki,</text>
+<text x='1030' y='1078' class='ts' style=''>   XPS sciany niecki przyciety do -0,45</text>
+<text x='1030' y='1093' class='ts' style=''>Nawiew gorny: kanaly pod sufitem nad oknami W i S - w posadzce nic;</text>
+<text x='1030' y='1108' class='ts' style=''>   rury basenowe w zasypce wokol niecki do maszynowni.</text>
+<text x='70' y='1178.3' class='h2' style=''>Przekroj C-C: rozwiniecie lawy i sciany fundamentowej S (widok od wnetrza, W z lewej)</text>
+<rect x='70' y='1278.5' width='1467.8' height='112.34' fill='url(#grn)' stroke='none'/>
+<rect x='69.18' y='1372.8' width='1469.44' height='8.2' fill='url(#stab)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='77.38' y='1348.2' width='1453.04' height='24.6' fill='url(#betL)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='978.56' y='1348.2' width='123' height='24.6' fill='#f5b041' fill-opacity='0.45' stroke='#ca6f1e' stroke-dasharray='4 2'/>
+<rect x='1423' y='1348.2' width='107.42' height='24.6' fill='#f5b041' fill-opacity='0.45' stroke='#ca6f1e' stroke-dasharray='4 2'/>
+<rect x='92.14' y='1281.78' width='1423.52' height='66.42' fill='url(#blk)' stroke='#1c2833' stroke-width='1.2'/>
+<line x1='92.14' y1='1338.71' x2='1515.66' y2='1338.71' stroke='#566573' stroke-width='0.6'/>
+<line x1='92.14' y1='1329.22' x2='1515.66' y2='1329.22' stroke='#566573' stroke-width='0.6'/>
+<line x1='92.14' y1='1319.73' x2='1515.66' y2='1319.73' stroke='#566573' stroke-width='0.6'/>
+<line x1='92.14' y1='1310.25' x2='1515.66' y2='1310.25' stroke='#566573' stroke-width='0.6'/>
+<line x1='92.14' y1='1300.76' x2='1515.66' y2='1300.76' stroke='#566573' stroke-width='0.6'/>
+<line x1='92.14' y1='1291.27' x2='1515.66' y2='1291.27' stroke='#566573' stroke-width='0.6'/>
+<rect x='92.14' y='1269.48' width='1423.52' height='12.3' fill='url(#bet)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='92.14' y='1221.1' width='14.76' height='48.38' fill='url(#sil)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='106.9' y='1221.1' width='32.8' height='48.38' fill='url(#sil)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='287.3' y='1221.1' width='36.08' height='48.38' fill='url(#sil)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='470.98' y='1221.1' width='36.08' height='48.38' fill='url(#sil)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='654.66' y='1221.1' width='36.08' height='48.38' fill='url(#sil)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='838.34' y='1221.1' width='36.08' height='48.38' fill='url(#sil)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='1022.02' y='1221.1' width='36.08' height='48.38' fill='url(#sil)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='1468.1' y='1221.1' width='47.56' height='48.38' fill='url(#sil)' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='139.7' y='1259.64' width='147.6' height='9.84' fill='#7d6608' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='139.7' y='1221.1' width='147.6' height='38.54' fill='#eaf2f8' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='323.38' y='1259.64' width='147.6' height='9.84' fill='#7d6608' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='323.38' y='1221.1' width='147.6' height='38.54' fill='#eaf2f8' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='507.06' y='1259.64' width='147.6' height='9.84' fill='#7d6608' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='507.06' y='1221.1' width='147.6' height='38.54' fill='#eaf2f8' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='690.74' y='1259.64' width='147.6' height='9.84' fill='#7d6608' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='690.74' y='1221.1' width='147.6' height='38.54' fill='#eaf2f8' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='874.42' y='1259.64' width='147.6' height='9.84' fill='#7d6608' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='874.42' y='1221.1' width='147.6' height='38.54' fill='#eaf2f8' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='1058.1' y='1259.64' width='410' height='9.84' fill='#7d6608' stroke='#1c2833' stroke-width='1.2'/>
+<rect x='1058.1' y='1221.1' width='410' height='38.54' fill='#d6eaf8' stroke='#1c2833' stroke-width='1.2'/>
+<text x='188.9' y='1208.8' class='ts' style=''>okna stale 1,80 (5 szt.) na cieplym profilu</text>
+<text x='1140.1' y='1241.6' class='ts' style=''>drzwi harmonijkowe 5,00 - prog na cieplym profilu</text>
+<line x1='70' y1='1258' x2='1537.8' y2='1258' stroke='#1a5276' stroke-width='0.8' stroke-dasharray='6 3'/>
+<line x1='70' y1='1278.5' x2='1537.8' y2='1278.5' stroke='#6e2c00' stroke-width='1.2'/>
+<line x1='1040.06' y1='1221.1' x2='1040.06' y2='1221.1' stroke='#c0392b' stroke-width='2.5' marker-end='url(#ar)'/>
+<line x1='1484.5' y1='1221.1' x2='1484.5' y2='1221.1' stroke='#c0392b' stroke-width='2.5' marker-end='url(#ar)'/>
+<text x='1082.7' y='1207.16' class='ts' style='fill:#c0392b'>podpory nadproza harmonijki (szacunek 25 kN sprzed dachu 7,20 m - do przeliczenia)</text>
+<rect x='1022.02' y='1221.1' width='36.08' height='127.1' fill='#e6b0aa' fill-opacity='0.75' stroke='#c0392b' stroke-width='1.4'/>
+<polyline points='1013.82,1367.88 1026.12,1367.88 1026.12,1221.1' fill='none' stroke='#922b21' stroke-width='2'/>
+<polyline points='1041.7,1367.88 1054,1367.88 1054,1221.1' fill='none' stroke='#922b21' stroke-width='2'/>
+<rect x='287.3' y='1221.1' width='36.08' height='48.38' fill='#f5b7b1' fill-opacity='0.6' stroke='#c0392b' stroke-width='1.4'/>
+<line x1='291.4' y1='1278.5' x2='291.4' y2='1228.48' stroke='#922b21' stroke-width='1.6'/>
+<line x1='319.28' y1='1278.5' x2='319.28' y2='1228.48' stroke='#922b21' stroke-width='1.6'/>
+<rect x='470.98' y='1221.1' width='36.08' height='48.38' fill='#f5b7b1' fill-opacity='0.6' stroke='#c0392b' stroke-width='1.4'/>
+<line x1='475.08' y1='1278.5' x2='475.08' y2='1228.48' stroke='#922b21' stroke-width='1.6'/>
+<line x1='502.96' y1='1278.5' x2='502.96' y2='1228.48' stroke='#922b21' stroke-width='1.6'/>
+<rect x='654.66' y='1221.1' width='36.08' height='48.38' fill='#f5b7b1' fill-opacity='0.6' stroke='#c0392b' stroke-width='1.4'/>
+<line x1='658.76' y1='1278.5' x2='658.76' y2='1228.48' stroke='#922b21' stroke-width='1.6'/>
+<line x1='686.64' y1='1278.5' x2='686.64' y2='1228.48' stroke='#922b21' stroke-width='1.6'/>
+<rect x='838.34' y='1221.1' width='36.08' height='48.38' fill='#f5b7b1' fill-opacity='0.6' stroke='#c0392b' stroke-width='1.4'/>
+<line x1='842.44' y1='1278.5' x2='842.44' y2='1228.48' stroke='#922b21' stroke-width='1.6'/>
+<line x1='870.32' y1='1278.5' x2='870.32' y2='1228.48' stroke='#922b21' stroke-width='1.6'/>
+<text x='1025.3' y='1292.44' class='tb' style='fill:#922b21'>S1</text>
+<text x='352.9' y='1292.44' class='ts' style='fill:#922b21'>slupy T2-T5 18 x 44 (pelne filary; naroze SW murowane, bez T1): prety startowe z wienca fundamentowego (D6)</text>
+<text x='1070.4' y='1303.92' class='ts' style='fill:#922b21'>slup S1: prety startowe z lawy, rdzen zelbetowy w scianie fund. (D6)</text>
+<text x='1070.4' y='1318.68' class='ts' style='fill:#922b21'>naroze SE murowane na poszerzeniu lawy</text>
+<text x='123.3' y='1319.5' class='ts' style=''>sciana fundamentowa: bloczki 38 x 24 x 12, ok. 7 warstw, wieniec 24 x 15 (4 fi10)</text>
+<text x='123.3' y='1362.96' class='ts' style=''>lawa 60 x 30 (4 fi12 + strz. fi8 co 25), spod -1,40; chudy beton 10</text>
+<text x='951.5' y='1362.96' class='ts' style=''>poszerzenie 0,80</text>
+<text x='1394.3' y='1362.96' class='ts' style=''>poszerzenie 0,80</text>
+<line x1='70' y1='1258' x2='82.3' y2='1258' stroke='#1a5276' stroke-width='0.8' stroke-dasharray='6 3'/>
+<text x='84.76' y='1260.46' class='ts' style='fill:#1a5276'></text>
+<text x='1521.4' y='1255.54' class='ts' style=''>0,00</text>
+<text x='1521.4' y='1370.34' class='ts' style=''>-1,40</text>
+<text x='1521.4' y='1276.04' class='ts' style=''>teren -0,25</text>
+<text x='72.46' y='1212.9' class='h2' style=''>W</text>
+<text x='1513.2' y='1212.9' class='h2' style=''>E</text>
+<text x='40' y='1470' class='h2' style=''>Legenda</text>
+<rect x='40' y='1484' width='34' height='18' fill='url(#bet)' stroke='#333'/>
+<text x='82' y='1497' class='ts' style=''>beton (wieniec, plyta niecki, chudziak)</text>
+<rect x='350' y='1484' width='34' height='18' fill='url(#betL)' stroke='#333'/>
+<text x='392' y='1497' class='ts' style=''>lawy fundamentowe</text>
+<rect x='660' y='1484' width='34' height='18' fill='url(#blk)' stroke='#333'/>
+<text x='702' y='1497' class='ts' style=''>bloczki betonowe 38 x 24 x 12</text>
+<rect x='970' y='1484' width='34' height='18' fill='url(#sil)' stroke='#333'/>
+<text x='1012' y='1497' class='ts' style=''>silikat 18</text>
+<rect x='1280' y='1484' width='34' height='18' fill='url(#stab)' stroke='#333'/>
+<text x='1322' y='1497' class='ts' style=''>chudy beton / podsypka</text>
+<rect x='40' y='1510' width='34' height='18' fill='url(#xps)' stroke='#333'/>
+<text x='82' y='1523' class='ts' style=''>XPS 300</text>
+<rect x='350' y='1510' width='34' height='18' fill='url(#eps)' stroke='#333'/>
+<text x='392' y='1523' class='ts' style=''>EPS (bloczki niecki, ETICS EPS 20)</text>
+<rect x='660' y='1510' width='34' height='18' fill='url(#zas)' stroke='#333'/>
+<text x='702' y='1523' class='ts' style=''>zasypka zageszczana</text>
+<rect x='970' y='1510' width='34' height='18' fill='url(#wod)' stroke='#333'/>
+<text x='1012' y='1523' class='ts' style=''>woda</text>
+
+</svg>

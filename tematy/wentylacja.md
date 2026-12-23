@@ -24,6 +24,9 @@
 - Wywiew: kanał 400 × 200 i 300 × 150 mm, opór ok. 42 Pa.
 - Podczas postoju, pod pokrywą, wystarcza ok. 30–40 m³/h świeżego powietrza.
 
+## Maszynownia
+Na 8,75 m² mieści się centrala, osuszanie, filtr, pompa i podgrzewacz wody. Ciasno jest w jednym miejscu: tam, gdzie krzyżują się kanały nawiewu i wywiewu, brakuje ok. 3 cm.
+
 ## Lato i zima
 - **Zima:** powietrze z zewnątrz jest suche, więc osusza halę. Centrala odzyskuje ciepło.
 - **Lato, okna zamknięte:** pompa ciepła chłodzi i osusza powietrze.
@@ -60,4 +63,5 @@ Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.
 - Osuszacz i zwykła wentylacja zamiast centrali basenowej: gdzie jest haczyk?
 - Przy −20 °C podczas pływania hala potrzebuje ok. 6,1 kW, a wymiennik daje ok. 5,5 kW. Zwiększyć go czy zostawić?
 - Czy nawiew od góry z zejściami przy słupach utrzyma suche szyby?
+- Jak skrzyżować kanał Ø315 z kanałem 400 × 200 pod niskim sufitem maszynowni?
 - Używane jacuzzi oddaje ok. 3,1 kg/h pary. Czy kratka wywiewna nad nim wystarczy?
