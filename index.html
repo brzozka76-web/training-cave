@@ -36,6 +36,7 @@ input,select,textarea{font:inherit;color:inherit;background:var(--tlo);border:1p
 #stan,#skop{margin:0;font-weight:600}summary{cursor:pointer;color:var(--akcent)}details textarea{margin-top:10px;font-size:14px}li{margin:4px 0}#stan.blad{color:var(--blad)}
 .wpis{border-top:1px solid var(--linia);padding:14px 0;overflow-wrap:anywhere}.wpis p{margin:4px 0;white-space:pre-wrap}.wpis .meta{color:var(--cichy);font-size:15px}
 video{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:6px}.trzyd p{margin:0}.trzyd .btn{justify-self:start}
+.instr{white-space:pre-line;background:var(--tlo);border:1px solid var(--linia);border-radius:5px;padding:12px;margin:10px 0 6px}#polecenia details{border-top:1px solid var(--linia);padding:8px 0}#polecenia .rzad{margin-top:8px}#polecenia [role=status]{margin:0;font-weight:600}li details{margin:6px 0}
 .stopka{margin-top:56px;color:var(--cichy);font-size:15px}
 .karta{display:grid;gap:16px}
 [hidden]{display:none!important}
@@ -91,8 +92,32 @@ video{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:6
 <div class="rzad"><a class="btn drugi" href="pobierz/training_cave_dla_ai.zip" download>Pobierz pliki dla AI (ZIP, ok. 1 MB)</a></div>
 <ol style="margin:0">
 <li>Rozpakuj pobrany plik.</li>
-<li>Dołącz pliki do nowej rozmowy z AI. Które, piszę w <b>CZYTAJ_NAJPIERW.txt</b>.</li>
-<li>Skopiuj jedno polecenie z pliku <b>polecenia.md</b> i wyślij.</li>
+<li>Dołącz pliki do nowej rozmowy z AI.
+<details><summary>Pokaż, które pliki dołączyć</summary><div class="instr"><!-- CZYTAJ -->ChatGPT, Gemini, Claude i podobne (w przeglądarce lub aplikacji)
+
+1. Rozpakuj ten folder.
+Windows: prawy przycisk myszy na pliku ZIP, "Wyodrębnij wszystkie".
+2. Zacznij nową rozmowę i dołącz pliki (spinacz albo znak plus):
+• INSTRUKCJA.md
+• parametry.md
+• rzut_z_wymiarami.png
+• rzut_z_opisem.jpg
+Masz limit plików? Wystarczą dwa pierwsze.
+3. Otwórz polecenia.md (np. w Notatniku), skopiuj jedno polecenie, uzupełnij miejsca w [nawiasach] i wyślij.
+
+Programy, które pracują na folderach (Claude Code, Codex)
+
+Otwórz w nich ten folder. Instrukcja wczyta się sama z CLAUDE.md albo AGENTS.md.
+To te same treści co INSTRUKCJA.md, więc nie dołączaj ich do zwykłej rozmowy.
+
+Ważne
+
+• To koncepcja, nie projekt budowlany. Konstrukcję, elektrykę i wentylację musi sprawdzić projektant z uprawnieniami.
+• AI może się mylić. Ceny i obliczenia sprawdzaj.
+• Masz lepszy pomysł albo cenę? Podziel się w formularzu na stronie projektu: https://brzozka76-web.github.io/training-cave/#formularz
+• Licencja CC BY-SA 4.0: podaj źródło i zachowaj tę samą licencję.<!-- /CZYTAJ --></div><small>To samo jest w paczce, w pliku CZYTAJ_NAJPIERW.txt.</small></details></li>
+<li>Wybierz polecenie, skopiuj je i wyślij do AI.
+<details><summary>Pokaż gotowe polecenia</summary><p>Kliknij polecenie. Wpisz swoje dane w miejsca w [nawiasach], potem je skopiuj.</p><div id="polecenia"></div><small>Te same polecenia są w paczce, w pliku polecenia.md.</small></details></li>
 </ol>
 </div>
 <!-- PAKIET -->
@@ -285,10 +310,21 @@ function tekstAI() {
 }
 function odswiezTekst() { $("tekst").value = tekstAI(); $("skop").textContent = ""; }
 $("temat").onchange = odswiezTekst;
+for (const o of $("temat").options) {
+  const d = document.createElement("details"), s = document.createElement("summary"), t = document.createElement("textarea"), r = document.createElement("div"), b = document.createElement("button"), p = document.createElement("p");
+  s.textContent = o.text; t.rows = 9; t.value = $(o.value).textContent.trim(); t.setAttribute("aria-label", "Polecenie: " + o.text);
+  r.className = "rzad"; b.type = "button"; b.className = "btn"; b.textContent = "Skopiuj polecenie"; p.setAttribute("role", "status");
+  b.onclick = async () => {
+    let ok = false;
+    try { await navigator.clipboard.writeText(t.value); ok = true; } catch (e) { t.focus(); t.select(); try { ok = document.execCommand("copy"); } catch (e2) {} }
+    p.textContent = ok ? "Skopiowane. Wklej do rozmowy z plikami." : "Zaznaczyłem tekst, skopiuj go ręcznie.";
+  };
+  r.append(b, p); d.append(s, t, r); $("polecenia").append(d);
+}
 $("kopiuj").onclick = async () => {
   let ok = false;
   try { await navigator.clipboard.writeText(tekstAI()); ok = true; } catch (e) {
-    const d = document.querySelector("details"); d.open = true; $("tekst").focus(); $("tekst").select();
+    const d = $("tekst").closest("details"); d.open = true; $("tekst").focus(); $("tekst").select();
     try { ok = document.execCommand("copy"); } catch (e2) {}
   }
   $("skop").textContent = ok ? "Skopiowane. Wklej do swojego AI." : "Zaznaczyłem tekst poniżej, skopiuj go ręcznie.";
