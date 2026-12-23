@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dodaj pomysł – Training Cave</title>
+<meta name="description" content="Podziel się pomysłem, ceną albo doświadczeniem.">
+<link rel="stylesheet" href="styl.css">
+</head>
+<body>
+<main>
+<nav class="gora"><a href="index.html">← Training Cave</a></nav>
+<h1>Dodaj pomysł</h1>
+<p class="lead">Pomysł, cena, błąd w obliczeniach, własne doświadczenie. Wszystko się przyda.</p>
+<p class="uwaga" id="pyt" hidden></p>
+<div id="google" hidden><p>Formularz otworzy się w nowej karcie. Zajmuje ok. 2 minuty, wystarczy nick.</p><a class="btn" id="glink" target="_blank" rel="noopener">Otwórz formularz</a></div>
+<div id="test">
+<p class="uwaga"><b>Wersja testowa.</b> Wpisy zostają tylko w tej przeglądarce. Nikt inny ich nie zobaczy.</p>
+<form id="f">
+<label>Kategoria<select name="kategoria" required><option value="">Wybierz</option><option>Niecka i technologia basenu</option><option>Pokrywa</option><option>Przeciwprąd</option><option>Wentylacja i osuszanie</option><option>Ogrzewanie i energia</option><option>Konstrukcja i okna</option><option>Fitness</option><option>Wycena całości</option><option>Inne</option></select></label>
+<label>Tytuł<input name="tytul" required maxlength="120" placeholder="np. Pokrywa roletowa zamiast podnoszonej"></label>
+<label>Opis<small>Co proponujesz i co to daje?</small><textarea name="opis" required rows="5" maxlength="3000"></textarea></label>
+<label>Kwota netto w zł<small>Nieobowiązkowo</small><input name="kwota" type="number" min="0" step="1" inputmode="numeric"></label>
+<label>Data ceny<small>Nieobowiązkowo</small><input name="data_ceny" type="date"></label>
+<label>Link do źródła lub własnej wersji<small>Nieobowiązkowo</small><input name="link" type="url" placeholder="https://"></label>
+<label>Nick z forum<input name="nick" required maxlength="60"></label>
+<label class="zgoda"><input type="checkbox" name="zgoda" required><span>Zgadzam się na publikację wpisu z moim nickiem na licencji CC BY-SA 4.0. Wpis nie zawiera cudzych danych osobowych.</span></label>
+<div class="rzad"><button class="btn">Wyślij pomysł</button><p id="stan" role="status"></p></div>
+</form>
+<h2>Zgłoszenia testowe (<span id="ile">0</span>)</h2>
+<div class="rzad"><button class="btn drugi" id="csv" type="button">Pobierz do Excela</button><button class="btn drugi" id="czysc" type="button">Usuń wpisy testowe</button></div>
+<div id="lista"></div>
+</div>
+<p class="stopka">Licencja CC BY-SA 4.0. Jeśli publikujesz własną wersję, podaj źródło i użyj tej samej licencji.</p>
+</main>
+<script>
+// Po utworzeniu formularza Google wklej tu jego adres. Pusty adres = wersja testowa.
+const ADRES_FORMULARZA = "";
+const POLA = ["data","kategoria","tytul","opis","kwota","data_ceny","link","nick"];
+const KLUCZ = "training-cave-zgloszenia-test";
+const $ = id => document.getElementById(id);
+if (ADRES_FORMULARZA) { $("glink").href = ADRES_FORMULARZA; $("google").hidden = false; $("test").hidden = true; }
+let wpisy = [];
+try { wpisy = JSON.parse(localStorage.getItem(KLUCZ)) || []; } catch (e) {}
+function zapisz() { try { localStorage.setItem(KLUCZ, JSON.stringify(wpisy)); return true; } catch (e) { return false; } }
+function stan(t, blad) { $("stan").textContent = t; $("stan").className = blad ? "blad" : ""; }
+function el(tag, tekst, klasa) { const e = document.createElement(tag); e.textContent = tekst; if (klasa) e.className = klasa; return e; }
+function pokaz() {
+  $("ile").textContent = wpisy.length; $("csv").disabled = $("czysc").disabled = !wpisy.length;
+  $("lista").replaceChildren(...wpisy.slice().reverse().map(w => {
+    const d = el("div", "", "wpis");
+    const kw = w.kwota ? " · " + Number(w.kwota).toLocaleString("pl-PL") + " zł netto" + (w.data_ceny ? " (" + w.data_ceny + ")" : "") : "";
+    d.append(el("b", w.tytul), el("p", w.kategoria + " · " + w.nick + kw, "meta"), el("p", w.opis));
+    if (/^https?:\/\//i.test(w.link)) { const a = el("a", w.link); a.href = w.link; a.target = "_blank"; a.rel = "noopener nofollow"; d.append(a); }
+    return d;
+  }));
+}
+$("f").addEventListener("submit", e => {
+  e.preventDefault();
+  const dane = new FormData(e.target), w = { data: new Date().toLocaleString("sv-SE").slice(0, 16) };
+  for (const p of POLA.slice(1)) w[p] = String(dane.get(p) || "").trim();
+  if (!w.tytul || !w.opis || !w.nick) { stan("Uzupełnij tytuł, opis i nick.", true); return; }
+  wpisy.push(w);
+  const ok = zapisz(); pokaz(); e.target.reset(); $("pyt").hidden = true;
+  stan(ok ? "Dziękuję, pomysł zapisany (test)." : "Wpis jest widoczny, ale zniknie po odświeżeniu: przeglądarka blokuje zapis.", !ok);
+});
+$("csv").onclick = () => {
+  // apostrof przed = + - @ chroni przed uruchomieniem formuły w Excelu
+  const c = v => { v = String(v); if (/^[=+\-@\t\r]/.test(v)) v = "'" + v; return '"' + v.replace(/"/g, '""') + '"'; };
+  const t = "\ufeff" + [POLA.map(c)].concat(wpisy.map(w => POLA.map(p => c(w[p])))).map(r => r.join(";")).join("\r\n");
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([t], { type: "text/csv" })); a.download = "zgloszenia_test.csv"; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+};
+$("czysc").onclick = () => { if (confirm("Usunąć wszystkie wpisy testowe?")) { wpisy = []; zapisz(); pokaz(); stan(""); } };
+pokaz();
+// adres z podstrony tematu: ?k=kategoria&p=pytanie
+const par = new URLSearchParams(location.search), kat = par.get("k"), pyt = (par.get("p") || "").slice(0, 300);
+if (kat) for (const o of $("f").kategoria.options) if (o.text === kat) o.selected = true;
+if (pyt) { $("pyt").textContent = "Odpowiadasz na pytanie: " + pyt; $("pyt").hidden = false; $("f").tytul.value = pyt.length > 120 ? pyt.slice(0, 117) + "..." : pyt; }
+</script>
+</body>
+</html>

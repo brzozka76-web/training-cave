@@ -1,6 +1,6 @@
 # Moja wersja i jej koszt
 
-Dołącz: `parametry.md`.
+Dołącz: `parametry.md`, `koszty.md`.
 
 ```
 Na podstawie dołączonych plików przygotuj moją wersję budynku z basenem.

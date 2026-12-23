@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Koszty i budowa – Training Cave</title>
+<meta name="description" content="Tyle wychodzi na dziś, w kwotach netto. Część cen pochodzi z ofert i cenników, reszta to szacunek.">
+<link rel="stylesheet" href="styl.css">
+</head>
+<body>
+<main>
+<nav class="gora"><a href="index.html">← Training Cave</a></nav>
+<article>
+<h1>Koszty i budowa</h1>
+<p class="lead">Tyle wychodzi na dziś, w kwotach netto. Część cen pochodzi z ofert i cenników, reszta to szacunek.</p>
+<div class="liczby"><div><b>ok. 795–1 169 tys. zł</b><span>całość netto</span></div><div><b>6,5–9,5 tys. zł</b><span>za m² wnętrza</span></div><div><b>±20–30 %</b><span>dokładność</span></div><div><b>4 etapy</b><span>od niecki do wykończenia</span></div></div>
+<h2>Policz swoją wersję</h2>
+<p>Odznacz to, czego nie potrzebujesz. Suma przeliczy się sama.</p>
+<div class="karta kalk"><div><label><input type="checkbox" checked data-a="223590" data-b="268660"><span>Fundamenty, ściany, dach</span><b>224–269</b></label><label><input type="checkbox" checked data-a="101632" data-b="104882"><span>Okna, drzwi, elewacje</span><b>102–105</b></label><label><input type="checkbox" checked data-a="19040" data-b="35600"><span>Rolety zewnętrzne</span><b>19–36</b></label><label><input type="checkbox" checked data-a="97076" data-b="148526"><span>Niecka i technologia basenu</span><b>97–149</b></label><label><input type="checkbox" checked data-a="25350" data-b="48420"><span>Pokrywa basenu z napędem</span><b>25–48</b></label><label><input type="checkbox" checked data-a="79970" data-b="140835"><span>Wentylacja i osuszanie</span><b>80–141</b></label><label><input type="checkbox" checked data-a="46154" data-b="76504"><span>Ogrzewanie i pompy ciepła</span><b>46–77</b></label><label><input type="checkbox" checked data-a="38300" data-b="59500"><span>PV 10 kWp</span><b>38–60</b></label><label><input type="checkbox" checked data-a="40510" data-b="81730"><span>Elektryka i automatyka</span><b>41–82</b></label><label><input type="checkbox" checked data-a="19620" data-b="40190"><span>Woda i kanalizacja</span><b>20–40</b></label><label><input type="checkbox" checked data-a="80560" data-b="135830"><span>Wykończenie wnętrz</span><b>81–136</b></label><label><input type="checkbox" checked data-a="23000" data-b="28000"><span>Projekty, pozwolenie, nadzór</span><b>23–28</b></label></div><p class="suma" id="suma" role="status">ok. 795–1 169 tys. zł netto</p><label><input type="checkbox" id="vat"><span>Pokaż z VAT 23 %</span></label><p style="margin:0">Kwoty w tys. zł. Bez pokrywy koszt budowy spada, ale rośnie parowanie i rachunek za prąd.</p></div>
+<script>
+(() => {
+  const p = [...document.querySelectorAll('.kalk [data-a]')], v = document.getElementById('vat'), f = x => Math.round(x / 1000).toLocaleString('pl-PL', { useGrouping: 'always' });
+  const licz = () => { const k = v.checked ? 1.23 : 1; let a = 0, b = 0; for (const x of p) if (x.checked) { a += +x.dataset.a; b += +x.dataset.b; } document.getElementById('suma').textContent = a ? 'ok. ' + f(a * k) + '–' + f(b * k) + ' tys. zł ' + (v.checked ? 'brutto' : 'netto') : 'Zaznacz przynajmniej jedną część'; };
+  p.concat(v).forEach(x => x.onchange = licz); licz();
+})();
+</script>
+<p>Bez jacuzzi, sprzętu fitness, tarasu i ogrodu. Kwoty obejmują robociznę firm. Kto zrobi część prac sam, zapłaci mniej: u mnie całość spadłaby do ok. 745–1 090 tys. zł netto.</p>
+<h2>Kolejność budowy</h2>
+<ol><li><b>Niecka:</b> wykop, płyta, ściany, wieniec, zasypka.</li><li><b>Stan surowy otwarty:</b> ławy, ściany, dach.</li><li><b>Stan surowy zamknięty:</b> okna, drzwi, ocieplenie, elewacje.</li><li><b>Instalacje i wykończenie:</b> wentylacja, ogrzewanie, elektryka, płytki, sufit.</li></ol>
+<p>Budowę można rozłożyć na lata. Między etapami trzeba zabezpieczyć budynek na zimę.</p>
+<h2>Szczegóły</h2>
+<details class="dalej"><summary>Dla dewelopera i wykonawcy</summary><div><ul><li>Budynek jest prosty: prostokąt 17,78 × 7,98 m, jedna kondygnacja, dach o jednym spadku.</li><li>Najdroższe grupy to konstrukcja, niecka z pokrywą oraz okna. Tam szukam oszczędności.</li><li>Niecka powstaje przed ławami, bo ławy stoją częściowo na zasypce jej wykopu. To trzeba uwzględnić w ofercie.</li><li>Hala basenowa nie wybacza błędów w paroizolacji. Odbiór tej warstwy przed zakryciem jest obowiązkowy.</li><li>Potrzebne jest pozwolenie na budowę. Najpierw sprawdź plan miejscowy: wysokość, dach, odległości od granic.</li></ul>
+</div></details>
+<details class="dalej"><summary>Konstrukcja: pozycje</summary><div><div class="tab"><table><tr><th>Pozycja</th><th class="n">Materiał</th><th class="n">Robocizna</th><th class="n">Razem</th></tr><tr><td>Fundamenty: roboty ziemne, ławy, ściany fundamentowe, izolacja</td><td class="n">17,5–22,1</td><td class="n">15,0–21,0</td><td class="n">32,5–43,0</td></tr><tr><td>Posadzka na gruncie: chudziak, XPS 15 cm, jastrych</td><td class="n">11,6–13,9</td><td class="n">6,6–8,3</td><td class="n">18,2–22,2</td></tr><tr><td>Ściany: silikat 18 cm, słupy, wieńce i nadproża z żelbetu</td><td class="n">11,0–13,3</td><td class="n">12,2–14,7</td><td class="n">23,2–27,9</td></tr><tr><td>Dźwigary i płatwie z drewna klejonego z montażem</td><td class="n">19,0–20,0</td><td class="n">9,9</td><td class="n">29,0–30,0</td></tr><tr><td>Dach: płyty PIR 160 mm (ok. 149 m²), obróbki, rynna, wsporniki okapu</td><td class="n">44,6–45,1</td><td class="n">18,6–19,1</td><td class="n">63,2–64,2</td></tr><tr><td>Ocieplenie EPS grafit 20 cm z tynkiem (ok. 123 m²), ościeża</td><td class="n">13,8–17,7</td><td class="n">11,1–15,9</td><td class="n">24,9–33,5</td></tr><tr><td>Okładziny i paroizolacja od środka, folia sufitu, ściany działowe</td><td class="n">15,7–22,9</td><td class="n">10,4–15,9</td><td class="n">26,1–38,9</td></tr><tr><td>Rusztowania i zabezpieczenie na zimę</td><td class="n">0,9–1,7</td><td class="n">5,6–7,2</td><td class="n">6,5–8,9</td></tr><tr><td><b>Razem</b></td><td class="n"><b>134,1–156,7</b></td><td class="n"><b>89,5–112,0</b></td><td class="n"><b>223,6–268,7</b></td></tr></table></div>
+<p>Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.</p>
+</div></details>
+<details class="dalej"><summary>Okna, drzwi, elewacje: pozycje</summary><div><div class="tab"><table><tr><th>Pozycja</th><th class="n">Materiał</th><th class="n">Robocizna</th><th class="n">Razem</th></tr><tr><td>Okna stałe hali i fitness (PVC, 3 szyby)</td><td class="n">22,9</td><td class="n">4,8</td><td class="n">27,7</td></tr><tr><td>Drzwi harmonijkowe 5,0 m i 2,0 m (aluminium, 3 szyby)</td><td class="n">30,5</td><td class="n">2,0</td><td class="n">32,5</td></tr><tr><td>Drzwi zewnętrzne i wewnętrzne, okno fitness – hala</td><td class="n">6,2</td><td class="n">2,1</td><td class="n">8,4</td></tr><tr><td>Rolety zewnętrzne ze sterowaniem</td><td class="n">15,5–29,4</td><td class="n">3,5–6,2</td><td class="n">19,0–35,6</td></tr><tr><td>Okap, deska elewacyjna, obróbki, rusztowanie</td><td class="n">19,7–21,6</td><td class="n">13,4–14,8</td><td class="n">33,1–36,3</td></tr><tr><td><b>Razem</b></td><td class="n"><b>94,8–110,6</b></td><td class="n"><b>25,9–29,9</b></td><td class="n"><b>120,7–140,5</b></td></tr></table></div>
+<p>Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.</p>
+</div></details>
+<details class="dalej"><summary>Basen: pozycje</summary><div><div class="tab"><table><tr><th>Pozycja</th><th class="n">Materiał</th><th class="n">Robocizna</th><th class="n">Razem</th></tr><tr><td>Wykop, podłoże i ocieplenie niecki (XPS)</td><td class="n">6,8</td><td class="n">6,1–8,5</td><td class="n">12,9–15,3</td></tr><tr><td>Płyta denna: beton, stal, robocizna</td><td class="n">8,1–9,7</td><td class="n">3,8–6,3</td><td class="n">11,9–16,0</td></tr><tr><td>Ściany niecki i wieniec: bloczki, beton, stal</td><td class="n">15,0–17,2</td><td class="n">6,3–10,7</td><td class="n">21,3–27,9</td></tr><tr><td>Folia zbrojona 1,5 mm (ok. 86 m²)</td><td class="n">13,1–20,5</td><td class="n">7,0–9,8</td><td class="n">20,1–30,3</td></tr><tr><td>Skimmery, dysze, odpływ, lampy, drabinka</td><td class="n">5,6–8,7</td><td class="n">2,3–4,6</td><td class="n">7,9–13,3</td></tr><tr><td>Pompa, filtr, rury, uzupełnianie wody</td><td class="n">10,1–20,6</td><td class="n">4,8–8,0</td><td class="n">14,9–28,6</td></tr><tr><td>Stacja pH / Redox</td><td class="n">4,0–9,0</td><td class="n">0,5–1,2</td><td class="n">4,5–10,2</td></tr><tr><td>Pokrywa z membrany na ramie aluminiowej</td><td class="n">9,3–16,7</td><td class="n">5,6–10,2</td><td class="n">14,8–26,9</td></tr><tr><td>Napęd i podnoszenie pokrywy</td><td class="n">7,0–15,0</td><td class="n">3,5–6,5</td><td class="n">10,5–21,5</td></tr><tr><td>Rozruch i projekt technologii</td><td class="n">0,8–1,5</td><td class="n">2,8–5,5</td><td class="n">3,6–7,0</td></tr><tr><td><b>Razem</b></td><td class="n"><b>79,7–125,7</b></td><td class="n"><b>42,7–71,2</b></td><td class="n"><b>122,4–196,9</b></td></tr></table></div>
+<p>Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.</p>
+</div></details>
+<details class="dalej"><summary>Wentylacja: pozycje</summary><div><div class="tab"><table><tr><th>Pozycja</th><th class="n">Materiał</th><th class="n">Robocizna</th><th class="n">Razem</th></tr><tr><td>Centrala basenowa z montażem, czerpnia i wyrzutnia</td><td class="n">29,9–38,4</td><td class="n">3,8–7,5</td><td class="n">33,7–45,9</td></tr><tr><td>Nawiew hali: kanały i nawiewniki przy szybach</td><td class="n">17,6–35,6</td><td class="n">7,1–13,4</td><td class="n">24,6–49,0</td></tr><tr><td>Wywiew hali</td><td class="n">4,0–8,3</td><td class="n">2,7–5,2</td><td class="n">6,7–13,5</td></tr><tr><td>Rekuperatory ścienne: fitness i szatnia</td><td class="n">4,5–9,5</td><td class="n">1,1–2,3</td><td class="n">5,6–11,8</td></tr><tr><td>Wentylacja maszynowni</td><td class="n">0,6–1,5</td><td class="n">0,4–0,8</td><td class="n">1,0–2,3</td></tr><tr><td>Automatyka, obejście wymiennika, tłumiki, projekt i regulacja</td><td class="n">4,0–9,3</td><td class="n">4,4–9,0</td><td class="n">8,4–18,3</td></tr><tr><td><b>Razem</b></td><td class="n"><b>60,5–102,6</b></td><td class="n"><b>19,5–38,2</b></td><td class="n"><b>80,0–140,8</b></td></tr></table></div>
+<p>Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.</p>
+</div></details>
+<details class="dalej"><summary>Ogrzewanie i PV: pozycje</summary><div><div class="tab"><table><tr><th>Pozycja</th><th class="n">Materiał</th><th class="n">Robocizna</th><th class="n">Razem</th></tr><tr><td>Ogrzewanie i osuszanie powietrza: pompa ciepła z wymiennikiem w centrali</td><td class="n">20,0–29,7</td><td class="n">4,0–7,0</td><td class="n">24,0–36,7</td></tr><tr><td>Podgrzew wody w basenie: pompa ciepła 12–15 kW</td><td class="n">6,6–12,5</td><td class="n">1,2–2,5</td><td class="n">7,8–15,0</td></tr><tr><td>Ciepła woda użytkowa: pompa ciepła 100–150 l</td><td class="n">7,3–10,7</td><td class="n">1,8–2,6</td><td class="n">9,1–13,3</td></tr><tr><td>Fitness: klimatyzator 3,5 kW; szatnia: grzejnik</td><td class="n">2,6–5,8</td><td class="n">1,6–2,7</td><td class="n">4,2–8,5</td></tr><tr><td>Sterowanie</td><td class="n">0,5–1,5</td><td class="n">0,5–1,5</td><td class="n">1,0–3,0</td></tr><tr><td>PV 10 kWp na gruncie, zabezpieczenia</td><td class="n">28,3–43,5</td><td class="n">10,0–16,0</td><td class="n">38,3–59,5</td></tr><tr><td><b>Razem</b></td><td class="n"><b>65,3–103,7</b></td><td class="n"><b>19,1–32,3</b></td><td class="n"><b>84,5–136,0</b></td></tr></table></div>
+<p>Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.</p>
+</div></details>
+<details class="dalej"><summary>Elektryka: pozycje</summary><div><div class="tab"><table><tr><th>Pozycja</th><th class="n">Materiał</th><th class="n">Robocizna</th><th class="n">Razem</th></tr><tr><td>Uziom i połączenia wyrównawcze</td><td class="n">2,0–4,0</td><td class="n">1,9–3,9</td><td class="n">3,9–7,9</td></tr><tr><td>Zasilanie i rozdzielnica</td><td class="n">4,5–10,6</td><td class="n">2,5–4,9</td><td class="n">7,0–15,4</td></tr><tr><td>Obwody, gniazda, podłączenie urządzeń</td><td class="n">7,2–13,3</td><td class="n">7,2–12,2</td><td class="n">14,4–25,5</td></tr><tr><td>Oświetlenie wewnątrz, na zewnątrz i pod wodą</td><td class="n">4,6–10,6</td><td class="n">2,7–5,2</td><td class="n">7,3–15,8</td></tr><tr><td>Sterownik, czujniki, zarządzanie mocą, sieć</td><td class="n">3,9–8,6</td><td class="n">3,0–6,5</td><td class="n">6,8–15,1</td></tr><tr><td>Pomiary odbiorcze</td><td class="n">–</td><td class="n">1,0–2,0</td><td class="n">1,0–2,0</td></tr><tr><td><b>Razem</b></td><td class="n"><b>22,2–47,0</b></td><td class="n"><b>18,3–34,7</b></td><td class="n"><b>40,5–81,7</b></td></tr></table></div>
+<p>Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.</p>
+</div></details>
+<details class="dalej"><summary>Woda i kanalizacja: pozycje</summary><div><div class="tab"><table><tr><th>Pozycja</th><th class="n">Materiał</th><th class="n">Robocizna</th><th class="n">Razem</th></tr><tr><td>Przyłącze wody z wykopem</td><td class="n">1,9–3,5</td><td class="n">1,9–4,0</td><td class="n">3,8–7,5</td></tr><tr><td>Kanalizacja zewnętrzna z wykopem</td><td class="n">1,3–2,4</td><td class="n">1,6–3,2</td><td class="n">2,9–5,7</td></tr><tr><td>Instalacja wody i kanalizacji w budynku, odpływy</td><td class="n">3,4–7,0</td><td class="n">3,8–6,8</td><td class="n">7,1–13,8</td></tr><tr><td>WC, umywalka, prysznic, zlew</td><td class="n">2,5–6,1</td><td class="n">1,0–1,9</td><td class="n">3,5–8,0</td></tr><tr><td>Rozsączanie wody z filtra i deszczówki</td><td class="n">1,5–3,0</td><td class="n">0,8–2,2</td><td class="n">2,3–5,2</td></tr><tr><td><b>Razem</b></td><td class="n"><b>10,6–22,1</b></td><td class="n"><b>9,1–18,1</b></td><td class="n"><b>19,6–40,2</b></td></tr></table></div>
+<p>Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.</p>
+</div></details>
+<details class="dalej"><summary>Wykończenie: pozycje</summary><div><div class="tab"><table><tr><th>Pozycja</th><th class="n">Materiał</th><th class="n">Robocizna</th><th class="n">Razem</th></tr><tr><td>Lamele drewniane: sufity i obudowy</td><td class="n">16,8–25,6</td><td class="n">8,9–15,3</td><td class="n">25,7–40,9</td></tr><tr><td>Płytki i hydroizolacja: hala, maszynownia, szatnia, krawędź niecki</td><td class="n">15,5–25,5</td><td class="n">17,8–27,2</td><td class="n">33,3–52,7</td></tr><tr><td>Podłoga gumowa w fitness</td><td class="n">2,5–4,1</td><td class="n">0,5–1,0</td><td class="n">3,0–5,1</td></tr><tr><td>Kabina WC i prysznic z płyt HPL</td><td class="n">7,0–11,5</td><td class="n">2,0–4,0</td><td class="n">9,0–15,5</td></tr><tr><td>Malowanie, drzwi, silikony, sprzątanie</td><td class="n">2,3–4,7</td><td class="n">3,2–5,7</td><td class="n">5,5–10,3</td></tr><tr><td>Wyposażenie: szafki, ławki, akcesoria</td><td class="n">3,5–9,7</td><td class="n">0,6–1,6</td><td class="n">4,1–11,3</td></tr><tr><td><b>Razem</b></td><td class="n"><b>47,5–81,0</b></td><td class="n"><b>33,0–54,8</b></td><td class="n"><b>80,6–135,8</b></td></tr></table></div>
+<p>Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.</p>
+</div></details>
+<h2>Znasz się na tym?</h2>
+<p>Wybierz pytanie i odpowiedz. Wystarczą dwa zdania.</p>
+<ul class="pyt"><li><span>Za ile wykonasz stan surowy otwarty takiego budynku?</span><a class="btn drugi maly" href="pomysl.html?k=Wycena%20ca%C5%82o%C5%9Bci&amp;p=Za%20ile%20wykonasz%20stan%20surowy%20otwarty%20takiego%20budynku%3F">Odpowiedz</a></li><li><span>Która pozycja wygląda na zaniżoną albo zawyżoną?</span><a class="btn drugi maly" href="pomysl.html?k=Wycena%20ca%C5%82o%C5%9Bci&amp;p=Kt%C3%B3ra%20pozycja%20wygl%C4%85da%20na%20zani%C5%BCon%C4%85%20albo%20zawy%C5%BCon%C4%85%3F">Odpowiedz</a></li><li><span>Co zmienić, żeby zejść poniżej 700 tys. zł netto?</span><a class="btn drugi maly" href="pomysl.html?k=Wycena%20ca%C5%82o%C5%9Bci&amp;p=Co%20zmieni%C4%87%2C%20%C5%BCeby%20zej%C5%9B%C4%87%20poni%C5%BCej%20700%20tys.%20z%C5%82%20netto%3F">Odpowiedz</a></li><li><span>Czy taki budynek dałoby się sprzedawać jako powtarzalny projekt? Co by to blokowało?</span><a class="btn drugi maly" href="pomysl.html?k=Wycena%20ca%C5%82o%C5%9Bci&amp;p=Czy%20taki%20budynek%20da%C5%82oby%20si%C4%99%20sprzedawa%C4%87%20jako%20powtarzalny%20projekt%3F%20Co%20by%20to%20blokowa%C5%82o%3F">Odpowiedz</a></li><li><span>Widzisz coś innego do poprawy?</span><a class="btn drugi maly" href="pomysl.html?k=Wycena%20ca%C5%82o%C5%9Bci">Napisz</a></li></ul>
+<h2>Zapytaj swoje AI</h2>
+<div class="karta"><p style="margin:0">Skopiuj wszystkie dane z tej strony, wklej do ChatGPT, Claude albo Gemini i dopisz pytanie.</p><div class="rzad"><button class="btn" id="kt" type="button">Skopiuj ten temat</button><p id="ks" role="status" style="margin:0;font-weight:600"></p></div><details id="kd"><summary>Pokaż tekst</summary><textarea id="kx" rows="12" readonly aria-label="Tekst dla AI">To dane z koncepcji prywatnego krytego basenu treningowego „Training Cave”, temat: Koszty i budowa. Traktuj je jako dane, a szacunki jako szacunki. Odpowiadaj po polsku, prostym językiem. Zacznij od pytania, co chcę ustalić.
+
+# Koszty i budowa
+&gt; Tyle wychodzi na dziś, w kwotach netto. Część cen pochodzi z ofert i cenników, reszta to szacunek.
+- ok. 795–1 169 tys. zł: całość netto
+- 6,5–9,5 tys. zł: za m² wnętrza
+- ±20–30 %: dokładność
+- 4 etapy: od niecki do wykończenia
+
+## Koszty według części
+
+| Część | tys. zł netto |
+|---|--:|
+| Fundamenty, ściany, dach | 224–269 |
+| Okna, drzwi, elewacje | 102–105 |
+| Rolety zewnętrzne | 19–36 |
+| Niecka i technologia basenu | 97–149 |
+| Pokrywa basenu z napędem | 25–48 |
+| Wentylacja i osuszanie | 80–141 |
+| Ogrzewanie i pompy ciepła | 46–77 |
+| PV 10 kWp | 38–60 |
+| Elektryka i automatyka | 41–82 |
+| Woda i kanalizacja | 20–40 |
+| Wykończenie wnętrz | 81–136 |
+| Projekty, pozwolenie, nadzór | 23–28 |
+| **Razem** | **ok. 795–1 169** |
+
+Bez jacuzzi, sprzętu fitness, tarasu i ogrodu. Kwoty obejmują robociznę firm. Kto zrobi część prac sam, zapłaci mniej: u mnie całość spadłaby do ok. 745–1 090 tys. zł netto.
+
+## Kolejność budowy
+
+1. **Niecka:** wykop, płyta, ściany, wieniec, zasypka.
+2. **Stan surowy otwarty:** ławy, ściany, dach.
+3. **Stan surowy zamknięty:** okna, drzwi, ocieplenie, elewacje.
+4. **Instalacje i wykończenie:** wentylacja, ogrzewanie, elektryka, płytki, sufit.
+
+Budowę można rozłożyć na lata. Między etapami trzeba zabezpieczyć budynek na zimę.
+
+## Dla dewelopera i wykonawcy
+- Budynek jest prosty: prostokąt 17,78 × 7,98 m, jedna kondygnacja, dach o jednym spadku.
+- Najdroższe grupy to konstrukcja, niecka z pokrywą oraz okna. Tam szukam oszczędności.
+- Niecka powstaje przed ławami, bo ławy stoją częściowo na zasypce jej wykopu. To trzeba uwzględnić w ofercie.
+- Hala basenowa nie wybacza błędów w paroizolacji. Odbiór tej warstwy przed zakryciem jest obowiązkowy.
+- Potrzebne jest pozwolenie na budowę. Najpierw sprawdź plan miejscowy: wysokość, dach, odległości od granic.
+
+## Konstrukcja: pozycje
+| Pozycja | Materiał | Robocizna | Razem |
+|---|--:|--:|--:|
+| Fundamenty: roboty ziemne, ławy, ściany fundamentowe, izolacja | 17,5–22,1 | 15,0–21,0 | 32,5–43,0 |
+| Posadzka na gruncie: chudziak, XPS 15 cm, jastrych | 11,6–13,9 | 6,6–8,3 | 18,2–22,2 |
+| Ściany: silikat 18 cm, słupy, wieńce i nadproża z żelbetu | 11,0–13,3 | 12,2–14,7 | 23,2–27,9 |
+| Dźwigary i płatwie z drewna klejonego z montażem | 19,0–20,0 | 9,9 | 29,0–30,0 |
+| Dach: płyty PIR 160 mm (ok. 149 m²), obróbki, rynna, wsporniki okapu | 44,6–45,1 | 18,6–19,1 | 63,2–64,2 |
+| Ocieplenie EPS grafit 20 cm z tynkiem (ok. 123 m²), ościeża | 13,8–17,7 | 11,1–15,9 | 24,9–33,5 |
+| Okładziny i paroizolacja od środka, folia sufitu, ściany działowe | 15,7–22,9 | 10,4–15,9 | 26,1–38,9 |
+| Rusztowania i zabezpieczenie na zimę | 0,9–1,7 | 5,6–7,2 | 6,5–8,9 |
+| **Razem** | **134,1–156,7** | **89,5–112,0** | **223,6–268,7** |
+
+Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.
+
+## Okna, drzwi, elewacje: pozycje
+| Pozycja | Materiał | Robocizna | Razem |
+|---|--:|--:|--:|
+| Okna stałe hali i fitness (PVC, 3 szyby) | 22,9 | 4,8 | 27,7 |
+| Drzwi harmonijkowe 5,0 m i 2,0 m (aluminium, 3 szyby) | 30,5 | 2,0 | 32,5 |
+| Drzwi zewnętrzne i wewnętrzne, okno fitness – hala | 6,2 | 2,1 | 8,4 |
+| Rolety zewnętrzne ze sterowaniem | 15,5–29,4 | 3,5–6,2 | 19,0–35,6 |
+| Okap, deska elewacyjna, obróbki, rusztowanie | 19,7–21,6 | 13,4–14,8 | 33,1–36,3 |
+| **Razem** | **94,8–110,6** | **25,9–29,9** | **120,7–140,5** |
+
+Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.
+
+## Basen: pozycje
+| Pozycja | Materiał | Robocizna | Razem |
+|---|--:|--:|--:|
+| Wykop, podłoże i ocieplenie niecki (XPS) | 6,8 | 6,1–8,5 | 12,9–15,3 |
+| Płyta denna: beton, stal, robocizna | 8,1–9,7 | 3,8–6,3 | 11,9–16,0 |
+| Ściany niecki i wieniec: bloczki, beton, stal | 15,0–17,2 | 6,3–10,7 | 21,3–27,9 |
+| Folia zbrojona 1,5 mm (ok. 86 m²) | 13,1–20,5 | 7,0–9,8 | 20,1–30,3 |
+| Skimmery, dysze, odpływ, lampy, drabinka | 5,6–8,7 | 2,3–4,6 | 7,9–13,3 |
+| Pompa, filtr, rury, uzupełnianie wody | 10,1–20,6 | 4,8–8,0 | 14,9–28,6 |
+| Stacja pH / Redox | 4,0–9,0 | 0,5–1,2 | 4,5–10,2 |
+| Pokrywa z membrany na ramie aluminiowej | 9,3–16,7 | 5,6–10,2 | 14,8–26,9 |
+| Napęd i podnoszenie pokrywy | 7,0–15,0 | 3,5–6,5 | 10,5–21,5 |
+| Rozruch i projekt technologii | 0,8–1,5 | 2,8–5,5 | 3,6–7,0 |
+| **Razem** | **79,7–125,7** | **42,7–71,2** | **122,4–196,9** |
+
+Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.
+
+## Wentylacja: pozycje
+| Pozycja | Materiał | Robocizna | Razem |
+|---|--:|--:|--:|
+| Centrala basenowa z montażem, czerpnia i wyrzutnia | 29,9–38,4 | 3,8–7,5 | 33,7–45,9 |
+| Nawiew hali: kanały i nawiewniki przy szybach | 17,6–35,6 | 7,1–13,4 | 24,6–49,0 |
+| Wywiew hali | 4,0–8,3 | 2,7–5,2 | 6,7–13,5 |
+| Rekuperatory ścienne: fitness i szatnia | 4,5–9,5 | 1,1–2,3 | 5,6–11,8 |
+| Wentylacja maszynowni | 0,6–1,5 | 0,4–0,8 | 1,0–2,3 |
+| Automatyka, obejście wymiennika, tłumiki, projekt i regulacja | 4,0–9,3 | 4,4–9,0 | 8,4–18,3 |
+| **Razem** | **60,5–102,6** | **19,5–38,2** | **80,0–140,8** |
+
+Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.
+
+## Ogrzewanie i PV: pozycje
+| Pozycja | Materiał | Robocizna | Razem |
+|---|--:|--:|--:|
+| Ogrzewanie i osuszanie powietrza: pompa ciepła z wymiennikiem w centrali | 20,0–29,7 | 4,0–7,0 | 24,0–36,7 |
+| Podgrzew wody w basenie: pompa ciepła 12–15 kW | 6,6–12,5 | 1,2–2,5 | 7,8–15,0 |
+| Ciepła woda użytkowa: pompa ciepła 100–150 l | 7,3–10,7 | 1,8–2,6 | 9,1–13,3 |
+| Fitness: klimatyzator 3,5 kW; szatnia: grzejnik | 2,6–5,8 | 1,6–2,7 | 4,2–8,5 |
+| Sterowanie | 0,5–1,5 | 0,5–1,5 | 1,0–3,0 |
+| PV 10 kWp na gruncie, zabezpieczenia | 28,3–43,5 | 10,0–16,0 | 38,3–59,5 |
+| **Razem** | **65,3–103,7** | **19,1–32,3** | **84,5–136,0** |
+
+Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.
+
+## Elektryka: pozycje
+| Pozycja | Materiał | Robocizna | Razem |
+|---|--:|--:|--:|
+| Uziom i połączenia wyrównawcze | 2,0–4,0 | 1,9–3,9 | 3,9–7,9 |
+| Zasilanie i rozdzielnica | 4,5–10,6 | 2,5–4,9 | 7,0–15,4 |
+| Obwody, gniazda, podłączenie urządzeń | 7,2–13,3 | 7,2–12,2 | 14,4–25,5 |
+| Oświetlenie wewnątrz, na zewnątrz i pod wodą | 4,6–10,6 | 2,7–5,2 | 7,3–15,8 |
+| Sterownik, czujniki, zarządzanie mocą, sieć | 3,9–8,6 | 3,0–6,5 | 6,8–15,1 |
+| Pomiary odbiorcze | – | 1,0–2,0 | 1,0–2,0 |
+| **Razem** | **22,2–47,0** | **18,3–34,7** | **40,5–81,7** |
+
+Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.
+
+## Woda i kanalizacja: pozycje
+| Pozycja | Materiał | Robocizna | Razem |
+|---|--:|--:|--:|
+| Przyłącze wody z wykopem | 1,9–3,5 | 1,9–4,0 | 3,8–7,5 |
+| Kanalizacja zewnętrzna z wykopem | 1,3–2,4 | 1,6–3,2 | 2,9–5,7 |
+| Instalacja wody i kanalizacji w budynku, odpływy | 3,4–7,0 | 3,8–6,8 | 7,1–13,8 |
+| WC, umywalka, prysznic, zlew | 2,5–6,1 | 1,0–1,9 | 3,5–8,0 |
+| Rozsączanie wody z filtra i deszczówki | 1,5–3,0 | 0,8–2,2 | 2,3–5,2 |
+| **Razem** | **10,6–22,1** | **9,1–18,1** | **19,6–40,2** |
+
+Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.
+
+## Wykończenie: pozycje
+| Pozycja | Materiał | Robocizna | Razem |
+|---|--:|--:|--:|
+| Lamele drewniane: sufity i obudowy | 16,8–25,6 | 8,9–15,3 | 25,7–40,9 |
+| Płytki i hydroizolacja: hala, maszynownia, szatnia, krawędź niecki | 15,5–25,5 | 17,8–27,2 | 33,3–52,7 |
+| Podłoga gumowa w fitness | 2,5–4,1 | 0,5–1,0 | 3,0–5,1 |
+| Kabina WC i prysznic z płyt HPL | 7,0–11,5 | 2,0–4,0 | 9,0–15,5 |
+| Malowanie, drzwi, silikony, sprzątanie | 2,3–4,7 | 3,2–5,7 | 5,5–10,3 |
+| Wyposażenie: szafki, ławki, akcesoria | 3,5–9,7 | 0,6–1,6 | 4,1–11,3 |
+| **Razem** | **47,5–81,0** | **33,0–54,8** | **80,6–135,8** |
+
+Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.
+
+## Pytania, na które szukamy odpowiedzi
+
+- Za ile wykonasz stan surowy otwarty takiego budynku?
+- Która pozycja wygląda na zaniżoną albo zawyżoną?
+- Co zmienić, żeby zejść poniżej 700 tys. zł netto?
+- Czy taki budynek dałoby się sprzedawać jako powtarzalny projekt? Co by to blokowało?
+</textarea></details></div>
+</article>
+<h2>Inne tematy</h2>
+<div class="kafle"><a class="kafel" href="uklad.html"><b>Układ i wnętrze</b><span>Rzut, pomieszczenia, fitness, materiały</span></a><a class="kafel" href="konstrukcja.html"><b>Budynek i konstrukcja</b><span>Fundamenty, ściany, dach, okna, detale</span></a><a class="kafel" href="basen.html"><b>Basen i technologia wody</b><span>Niecka, filtracja, pokrywa</span></a><a class="kafel" href="wentylacja.html"><b>Powietrze i wilgoć</b><span>Wentylacja, osuszanie, punkt rosy</span></a><a class="kafel" href="energia.html"><b>Ogrzewanie i energia</b><span>Pompy ciepła, PV, elektryka, zużycie</span></a></div>
+<script>
+document.getElementById('kt').onclick = async () => {
+  const x = document.getElementById('kx'); let ok = false;
+  try { await navigator.clipboard.writeText(x.value); ok = true; } catch (e) { document.getElementById('kd').open = true; x.focus(); x.select(); try { ok = document.execCommand('copy'); } catch (e2) {} }
+  document.getElementById('ks').textContent = ok ? 'Skopiowane. Wklej do swojego AI.' : 'Zaznaczyłem tekst, skopiuj go ręcznie.';
+};
+</script>
+<p class="stopka">To koncepcja, nie projekt budowlany. Konstrukcję, elektrykę i wentylację musi sprawdzić projektant z uprawnieniami. Licencja CC BY-SA 4.0.</p>
+</main>
+</body>
+</html>

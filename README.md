@@ -9,6 +9,8 @@ Projektuję prywatny budynek z torem 15 m, fitness i odnową. Udostępniam konce
 | Plik | Co w nim jest |
 |---|---|
 | [parametry.md](parametry.md) | wymiary, temperatury, materiały, energia |
+| [koszty.md](koszty.md) | koszty w przedziałach i pytania do Was |
+| [tematy/](tematy/) | szczegóły dla fachowców: układ, konstrukcja, basen, wentylacja, energia, koszty z pozycjami |
 | [rzut parteru](rysunki/rzut_parteru.svg) | układ pomieszczeń z wymiarami |
 | [film](film/training_cave.mp4) i `3d/` | film i model 3D budynku, najlepiej oglądać na stronie projektu |
 | [prompty/](prompty/) | gotowe polecenia dla Twojego AI |

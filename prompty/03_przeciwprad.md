@@ -1,6 +1,6 @@
 # Krótsza niecka z przeciwprądem
 
-Dołącz: `parametry.md`.
+Dołącz: `parametry.md`, `koszty.md`.
 
 ```
 Porównaj nieckę 15 × 2,3 m z krótszą niecką z przeciwprądem, ok. [6 × 3] m.

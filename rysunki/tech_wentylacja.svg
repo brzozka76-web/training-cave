@@ -1,0 +1,271 @@
+﻿<svg xmlns='http://www.w3.org/2000/svg' width='1440' height='1120' viewBox='0 0 1440 1120' font-family='Segoe UI, Arial, sans-serif'>
+<style>.h{font-size:20px;font-weight:bold;fill:#1c2833}.tl{font-size:13px;fill:#34495e}.tb{font-size:14px;font-weight:bold;fill:#1c2833}.ts{font-size:11px;fill:#333}.tn{font-size:12px;font-weight:bold;fill:#1c2833}.tr{font-size:12px;fill:#c0392b;font-weight:bold}</style><defs><pattern id='ros' width='9' height='9' patternUnits='userSpaceOnUse'><rect width='9' height='9' fill='#a9dfbf'/><circle cx='3' cy='3' r='2.2' fill='#27ae60'/><circle cx='7.5' cy='7' r='1.7' fill='#1e8449'/></pattern></defs><rect width='1440' height='1120' fill='#fff'/>
+<text x='24' y='70' class='h'>Rzut parteru - jacuzzi w narozniku NE, niecka 15,00 x 2,30 m, budynek szerszy o 0,70 m (wnetrze 17,00 x 7,20 m)</text>
+<text x='24' y='92' class='tl'>2026-12-23. Skala 70 px = 1 m, N u gory. Wymiary w swietle scian [m].</text>
+<rect x='77.7' y='207.7' width='1244.6' height='558.6' fill='#cfd5da'/>
+<rect x='92.4' y='222.4' width='1215.2' height='529.2' fill='#8f9ea9'/>
+<rect x='105' y='235' width='1190' height='504' fill='#e2f1fa'/>
+<rect x='105' y='235' width='175' height='245' fill='#eceff1'/>
+<rect x='288.4' y='235' width='399' height='245' fill='#f5efe2'/>
+<rect x='695.8' y='235' width='91' height='245' fill='#f5efe2'/>
+<rect x='795.2' y='235' width='77' height='91' fill='#c9e5f4'/>
+<rect x='795.2' y='410' width='84' height='70' fill='#c9e5f4'/>
+<rect x='150.5' y='483.5' width='1099' height='210' fill='none' stroke='#c2185b' stroke-dasharray='5 3'/>
+<rect x='175' y='508' width='1050' height='161' fill='#6fb9e3' stroke='#2b7bb0' stroke-width='2'/>
+<rect x='175' y='488.4' width='711.2' height='5.6' fill='url(#ros)' stroke='#1e8449'/>
+<rect x='169.4' y='502.4' width='1061.2' height='172.2' fill='none' stroke='#1b4f72' stroke-width='1.6' stroke-dasharray='9 4'/>
+<rect x='105' y='480' width='781.2' height='8.4' fill='#555'/>
+<rect x='280' y='235' width='8.4' height='245' fill='#555'/>
+<rect x='687.4' y='235' width='8.4' height='245' fill='#555'/>
+<rect x='786.8' y='235' width='8.4' height='245' fill='#555'/>
+<rect x='795.2' y='326' width='84' height='7' fill='#555'/>
+<rect x='872.2' y='235' width='7' height='98' fill='#555'/>
+<rect x='879.2' y='403' width='7' height='77' fill='#555'/>
+<rect x='795.2' y='404.4' width='42' height='4.2' fill='#bfe6fb' stroke='#3a8fc4' stroke-width='1.5'/>
+<rect x='133' y='739' width='126' height='27.3' fill='#bfe6fb' stroke='#3a8fc4' stroke-width='1.5'/>
+<rect x='289.8' y='739' width='126' height='27.3' fill='#bfe6fb' stroke='#3a8fc4' stroke-width='1.5'/>
+<rect x='446.6' y='739' width='126' height='27.3' fill='#bfe6fb' stroke='#3a8fc4' stroke-width='1.5'/>
+<rect x='603.4' y='739' width='126' height='27.3' fill='#bfe6fb' stroke='#3a8fc4' stroke-width='1.5'/>
+<rect x='760.2' y='739' width='126' height='27.3' fill='#bfe6fb' stroke='#3a8fc4' stroke-width='1.5'/>
+<rect x='917' y='739' width='350' height='27.3' fill='#9fd6f5' stroke='#3a8fc4' stroke-width='1.5'/>
+<rect x='77.7' y='522' width='27.3' height='175' fill='#bfe6fb' stroke='#3a8fc4' stroke-width='1.5'/>
+<rect x='1295' y='396' width='27.3' height='126' fill='#bfe6fb' stroke='#3a8fc4' stroke-width='1.5'/>
+<rect x='1295' y='557' width='27.3' height='140' fill='#bfe6fb' stroke='#3a8fc4' stroke-width='1.5'/>
+<rect x='444.5' y='207.7' width='144.2' height='27.3' fill='#bfe6fb' stroke='#3a8fc4' stroke-width='1.5'/>
+<rect x='432.6' y='480' width='168' height='8.4' fill='#bfe6fb' stroke='#3a8fc4' stroke-width='1.5'/>
+<rect x='77.7' y='305' width='27.3' height='63' fill='#fff'/>
+<line x1='77.7' y1='368' x2='14.7' y2='368' stroke='#222' stroke-width='2'/>
+<path d='M 14.7 368 A 63 63 0 0 1 77.7 305' fill='none' stroke='#888' stroke-dasharray='4 3'/>
+<rect x='108.5' y='480' width='59.5' height='8.4' fill='#fff'/>
+<line x1='108.5' y1='488.4' x2='108.5' y2='547.9' stroke='#222' stroke-width='2'/>
+<path d='M 108.5 547.9 A 59.5 59.5 0 0 0 168 488.4' fill='none' stroke='#888' stroke-dasharray='4 3'/>
+<rect x='702.8' y='207.7' width='63' height='27.3' fill='#fff'/>
+<line x1='702.8' y1='207.7' x2='702.8' y2='144.7' stroke='#222' stroke-width='2'/>
+<path d='M 702.8 144.7 A 63 63 0 0 1 765.8 207.7' fill='none' stroke='#888' stroke-dasharray='4 3'/>
+<rect x='786.8' y='340' width='8.4' height='56' fill='#fff'/>
+<line x1='786.8' y1='340' x2='730.8' y2='340' stroke='#222' stroke-width='2'/>
+<path d='M 730.8 340 A 56 56 0 0 0 786.8 396' fill='none' stroke='#888' stroke-dasharray='4 3'/>
+<rect x='687.4' y='413.5' width='8.4' height='56' fill='#fff'/>
+<line x1='687.4' y1='469.5' x2='631.4' y2='469.5' stroke='#222' stroke-width='2'/>
+<path d='M 631.4 469.5 A 56 56 0 0 1 687.4 413.5' fill='none' stroke='#888' stroke-dasharray='4 3'/>
+<rect x='814.1' y='326' width='49' height='7' fill='#fff'/>
+<path d='M 863.1 331.6 L 856.8 355.4 L 850.5 331.6' fill='none' stroke='#222' stroke-width='1.6'/>
+<rect x='108.5' y='235' width='81.9' height='56' fill='#fdebd0' stroke='#555'/>
+<text x='149.8' y='260.2' class='ts' text-anchor='middle'>centrala</text>
+<text x='149.8' y='274.2' class='ts' text-anchor='middle'>BSR 1100</text>
+<rect x='192.5' y='242' width='35' height='38.5' fill='#fadbd8' stroke='#555'/>
+<text x='210' y='265.1' class='ts' text-anchor='middle'>DX</text>
+<circle cx='253.4' cy='378.5' r='21' fill='#fff' stroke='#555'/>
+<text x='253.4' y='382' class='ts' text-anchor='middle'>CWU</text>
+<circle cx='199.5' cy='441.5' r='21' fill='#fff' stroke='#555'/>
+<text x='199.5' y='445' class='ts' text-anchor='middle'>filtr</text>
+<rect x='231' y='441.5' width='28' height='21' fill='#fff' stroke='#555'/>
+<text x='245' y='436.6' class='ts' text-anchor='middle'>pompa</text>
+<rect x='269.5' y='298' width='10.5' height='35' fill='#ddd' stroke='#555'/>
+<rect x='288.4' y='235' width='140' height='77' fill='#fff' stroke='#555'/>
+<text x='358.4' y='277' class='ts' text-anchor='middle'>atlas 2,0 x 1,1</text>
+<rect x='288.4' y='431' width='105' height='49' fill='#fff' stroke='#555'/>
+<text x='340.9' y='459' class='ts' text-anchor='middle'>sofa 1,5 x 0,7</text>
+<rect x='455' y='245.5' width='59.5' height='140' fill='#fff' stroke='#555'/>
+<text x='487.2' y='315.5' class='ts' text-anchor='middle' transform='rotate(-90 487.2 315.5)'>bieznia 2,0 x 0,85</text>
+<rect x='532' y='249' width='42' height='126' fill='#fff' stroke='#555'/>
+<text x='555.8' y='312' class='ts' text-anchor='middle' transform='rotate(-90 555.8 312)'>trenazer 1,8 x 0,6</text>
+<rect x='645.4' y='235' width='42' height='84' fill='#fff' stroke='#555'/>
+<text x='669.2' y='277' class='ts' text-anchor='middle' transform='rotate(-90 669.2 277)'>aneks</text>
+<rect x='765.8' y='242' width='21' height='87.5' fill='#fff' stroke='#555'/>
+<text x='779.8' y='285.4' class='ts' text-anchor='middle' transform='rotate(-90 779.8 285.4)'>szafki</text>
+<rect x='758.8' y='403' width='28' height='77' fill='#fff' stroke='#555'/>
+<text x='776.3' y='441.5' class='ts' text-anchor='middle' transform='rotate(-90 776.3 441.5)'>lawka</text>
+<rect x='795.2' y='235' width='77' height='10.5' fill='#ddd' stroke='#777'/>
+<rect x='821.1' y='245.5' width='25.2' height='34.3' rx='11' fill='#fff' stroke='#555'/>
+<rect x='795.2' y='289.6' width='14' height='28' fill='#fff' stroke='#555'/>
+<circle cx='811.3' cy='425.4' r='10' fill='none' stroke='#2e86c1' stroke-width='1.6' stroke-dasharray='3 2'/>
+<rect x='800.1' y='473' width='74.2' height='4.2' fill='#7f8c8d'/>
+<rect x='990.5' y='508' width='35' height='14' fill='#d6eaf8' stroke='#555'/>
+<text x='1008' y='534.6' class='ts' text-anchor='middle'>drabinka</text>
+<rect x='924' y='259.5' width='136.5' height='45.5' rx='5' fill='none' stroke='#8a6a3a' stroke-dasharray='6 4'/>
+<text x='991.9' y='286.1' class='ts' text-anchor='middle'>lezak (opcja)</text>
+<rect x='924' y='322.5' width='136.5' height='45.5' rx='5' fill='none' stroke='#8a6a3a' stroke-dasharray='6 4'/>
+<text x='991.9' y='349.1' class='ts' text-anchor='middle'>lezak (opcja)</text>
+<polygon points='1169,237.1 1292.9,237.1 1292.9,361 1225.9,361 1169,304.1' stroke-linejoin='round' fill='#6b5a4c' stroke='#6b5a4c' stroke-width='4'/>
+<polygon points='1178.1,246.2 1283.8,246.2 1283.8,351.9 1229.6,351.9 1178.1,300.4' stroke-linejoin='round' fill='#eef3f5' stroke='#eef3f5' stroke-width='6'/>
+<polygon points='1185.8,253.9 1276.1,253.9 1276.1,344.2 1232.7,344.2 1185.8,297.3' stroke-linejoin='round' fill='#9fd6ee' stroke='#9fd6ee' stroke-width='10'/>
+<text x='1239.7' y='286.8' class='tn' text-anchor='middle'>Jacuzzi TX</text>
+<text x='1242.5' y='300.8' class='ts' text-anchor='middle'>1,83 x 1,83 x 0,74</text>
+<text x='175' y='333' class='tb' text-anchor='middle'>Maszynownia</text>
+<text x='175' y='347' class='ts' text-anchor='middle'>2,50 x 3,50 - 8,75 m2</text>
+<text x='518' y='410' class='tb' text-anchor='middle'>Fitness</text>
+<text x='518' y='424' class='ts' text-anchor='middle'>5,70 x 3,50 - 19,95 m2</text>
+<text x='728' y='264.4' class='tb' text-anchor='middle'>Szatnia</text>
+<text x='728' y='278.4' class='ts' text-anchor='middle'>4,55 m2</text>
+<text x='848.4' y='301.5' class='tb' text-anchor='middle'>WC</text>
+<text x='845.6' y='315.5' class='ts' text-anchor='middle'>1,43 m2</text>
+<text x='848.4' y='439.4' class='tn' text-anchor='middle'>Prysznic</text>
+<text x='848.4' y='453.4' class='ts' text-anchor='middle'>1,20 m2</text>
+<text x='821.8' y='376.4' class='ts' text-anchor='middle'>korytarz</text>
+<text x='1036' y='396' class='tb' text-anchor='middle'>Hala basenowa</text>
+<text x='1036' y='410' class='ts' text-anchor='middle'>83,44 m2 (w tym niecka 34,50 m2)</text>
+<text x='700' y='588.5' class='tb' text-anchor='middle'>Niecka 15,00 x 2,30 m, woda 1,20 m</text>
+<text x='700' y='603.9' class='ts' text-anchor='middle'>ok. 41,4 m3</text>
+<text x='700' y='719.4' class='ts' text-anchor='middle'>plaza S 1,00</text>
+<text x='129.5' y='599' class='ts' text-anchor='middle' transform='rotate(-90 129.5 599)'>plaza W</text>
+<text x='1286.6' y='627' class='ts' text-anchor='middle' transform='rotate(-90 1286.6 627)'>plaza E</text>
+<text x='516.6' y='199.3' class='ts' text-anchor='middle'>okno 2,06</text>
+<text x='778.4' y='161.5' class='ts' text-anchor='start'>wejscie</text>
+<text x='69.3' y='273.5' class='ts' text-anchor='middle' transform='rotate(-90 69.3 273.5)'>wejscie</text>
+<text x='1092' y='781.7' class='ts' text-anchor='middle'>harmonijka 5,00</text>
+<text x='196' y='781.7' class='ts' text-anchor='middle'>okno 1,80</text>
+<text x='352.8' y='781.7' class='ts' text-anchor='middle'>okno 1,80</text>
+<text x='509.6' y='781.7' class='ts' text-anchor='middle'>okno 1,80</text>
+<text x='666.4' y='781.7' class='ts' text-anchor='middle'>okno 1,80</text>
+<text x='823.2' y='781.7' class='ts' text-anchor='middle'>okno 1,80</text>
+<text x='1334.9' y='459' class='ts' text-anchor='middle' transform='rotate(-90 1334.9 459)'>okno 1,80</text>
+<text x='1334.9' y='627' class='ts' text-anchor='middle' transform='rotate(-90 1334.9 627)'>harmonijka 2,00</text>
+<text x='69.3' y='609.5' class='ts' text-anchor='middle' transform='rotate(-90 69.3 609.5)'>okno 2,50</text>
+<line x1='105' y1='126.5' x2='280' y2='126.5' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='100.8' y1='130.7' x2='109.2' y2='122.3' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='275.8' y1='130.7' x2='284.2' y2='122.3' stroke='#c0392b' stroke-width='1.1'/>
+<text x='192.5' y='120.9' class='tr' text-anchor='middle'>2,50</text>
+<line x1='288.4' y1='126.5' x2='687.4' y2='126.5' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='284.2' y1='130.7' x2='292.6' y2='122.3' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='683.2' y1='130.7' x2='691.6' y2='122.3' stroke='#c0392b' stroke-width='1.1'/>
+<text x='487.9' y='120.9' class='tr' text-anchor='middle'>5,70</text>
+<line x1='695.8' y1='126.5' x2='786.8' y2='126.5' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='691.6' y1='130.7' x2='700' y2='122.3' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='782.6' y1='130.7' x2='791' y2='122.3' stroke='#c0392b' stroke-width='1.1'/>
+<text x='741.3' y='120.9' class='tr' text-anchor='middle'>1,30</text>
+<line x1='795.2' y1='126.5' x2='872.2' y2='126.5' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='791' y1='130.7' x2='799.4' y2='122.3' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='868' y1='130.7' x2='876.4' y2='122.3' stroke='#c0392b' stroke-width='1.1'/>
+<text x='833.7' y='120.9' class='tr' text-anchor='middle'>1,10</text>
+<line x1='879.2' y1='126.5' x2='1295' y2='126.5' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='875' y1='130.7' x2='883.4' y2='122.3' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1290.8' y1='130.7' x2='1299.2' y2='122.3' stroke='#c0392b' stroke-width='1.1'/>
+<text x='1087.1' y='120.9' class='tr' text-anchor='middle'>5,94</text>
+<line x1='105' y1='812.5' x2='1295' y2='812.5' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='100.8' y1='816.7' x2='109.2' y2='808.3' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1290.8' y1='816.7' x2='1299.2' y2='808.3' stroke='#c0392b' stroke-width='1.1'/>
+<text x='700' y='806.9' class='tr' text-anchor='middle'>17,00 wnetrze</text>
+<line x1='77.7' y1='844' x2='1322.3' y2='844' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='73.5' y1='848.2' x2='81.9' y2='839.8' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1318.1' y1='848.2' x2='1326.5' y2='839.8' stroke='#c0392b' stroke-width='1.1'/>
+<text x='700' y='838.4' class='tr' text-anchor='middle'>17,78 z ociepleniem</text>
+<line x1='1368.5' y1='235' x2='1368.5' y2='508' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1364.3' y1='239.2' x2='1372.7' y2='230.8' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1364.3' y1='512.2' x2='1372.7' y2='503.8' stroke='#c0392b' stroke-width='1.1'/>
+<text x='1362.9' y='371.5' class='tr' text-anchor='middle' transform='rotate(-90 1362.9 371.5)'>3,90</text>
+<line x1='1368.5' y1='508' x2='1368.5' y2='669' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1364.3' y1='512.2' x2='1372.7' y2='503.8' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1364.3' y1='673.2' x2='1372.7' y2='664.8' stroke='#c0392b' stroke-width='1.1'/>
+<text x='1362.9' y='588.5' class='tr' text-anchor='middle' transform='rotate(-90 1362.9 588.5)'>2,30</text>
+<line x1='1368.5' y1='669' x2='1368.5' y2='739' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1364.3' y1='673.2' x2='1372.7' y2='664.8' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1364.3' y1='743.2' x2='1372.7' y2='734.8' stroke='#c0392b' stroke-width='1.1'/>
+<text x='1362.9' y='704' class='tr' text-anchor='middle' transform='rotate(-90 1362.9 704)'>1,00</text>
+<line x1='1400' y1='235' x2='1400' y2='739' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1395.8' y1='239.2' x2='1404.2' y2='230.8' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1395.8' y1='743.2' x2='1404.2' y2='734.8' stroke='#c0392b' stroke-width='1.1'/>
+<text x='1394.4' y='487' class='tr' text-anchor='middle' transform='rotate(-90 1394.4 487)'>7,20 wnetrze</text>
+<line x1='1249.5' y1='363.1' x2='1249.5' y2='508' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1245.3' y1='367.3' x2='1253.7' y2='358.9' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1245.3' y1='512.2' x2='1253.7' y2='503.8' stroke='#c0392b' stroke-width='1.1'/>
+<text x='1243.9' y='435.6' class='tr' text-anchor='middle' transform='rotate(-90 1243.9 435.6)'>2,07</text>
+<line x1='897.4' y1='235' x2='897.4' y2='326' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='893.2' y1='239.2' x2='901.6' y2='230.8' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='893.2' y1='330.2' x2='901.6' y2='321.8' stroke='#c0392b' stroke-width='1.1'/>
+<text x='891.8' y='280.5' class='tr' text-anchor='middle' transform='rotate(-90 891.8 280.5)'>1,30</text>
+<line x1='897.4' y1='333' x2='897.4' y2='403' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='893.2' y1='337.2' x2='901.6' y2='328.8' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='893.2' y1='407.2' x2='901.6' y2='398.8' stroke='#c0392b' stroke-width='1.1'/>
+<text x='891.8' y='368' class='tr' text-anchor='middle' transform='rotate(-90 891.8 368)'>1,00</text>
+<line x1='904.4' y1='410' x2='904.4' y2='480' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='900.2' y1='414.2' x2='908.6' y2='405.8' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='900.2' y1='484.2' x2='908.6' y2='475.8' stroke='#c0392b' stroke-width='1.1'/>
+<text x='898.8' y='445' class='tr' text-anchor='middle' transform='rotate(-90 898.8 445)'>1,00</text>
+<line x1='105' y1='581.5' x2='175' y2='581.5' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='100.8' y1='585.7' x2='109.2' y2='577.3' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='170.8' y1='585.7' x2='179.2' y2='577.3' stroke='#c0392b' stroke-width='1.1'/>
+<text x='140' y='575.9' class='tr' text-anchor='middle'>1,00</text>
+<line x1='1225' y1='539.5' x2='1295' y2='539.5' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1220.8' y1='543.7' x2='1229.2' y2='535.3' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1290.8' y1='543.7' x2='1299.2' y2='535.3' stroke='#c0392b' stroke-width='1.1'/>
+<text x='1260' y='533.9' class='tr' text-anchor='middle'>1,00</text>
+<line x1='637' y1='491.2' x2='637' y2='523.4' stroke='#1e8449'/>
+<text x='637' y='533.2' class='tn' text-anchor='middle'>polka N 0,28: trawa 0,08 + wolne 0,12 + oparcie pokrywy 0,08</text>
+<text x='24' y='925' class='tb'>Porownanie</text>
+<text x='24' y='946' class='tb'></text><text x='190' y='946' class='tb'>rzut</text><text x='330' y='946' class='tb'>rzut</text>
+<text x='24' y='967' class='tl'>Wnetrze</text><text x='190' y='967' class='tl'>17,00 x 6,50 m</text><text x='330' y='967' class='tl'>17,00 x 7,20 m</text>
+<text x='24' y='988' class='tl'>Obrys z ociepleniem</text><text x='190' y='988' class='tl'>17,78 x 7,28 m</text><text x='330' y='988' class='tl'>17,78 x 7,98 m</text>
+<text x='24' y='1009' class='tl'>Niecka</text><text x='190' y='1009' class='tl'>15,00 x 2,50 m</text><text x='330' y='1009' class='tl'>15,00 x 2,30 m</text>
+<text x='24' y='1030' class='tl'>Plaza S</text><text x='190' y='1030' class='tl'>1,00 m</text><text x='330' y='1030' class='tl'>1,00 m</text>
+<text x='24' y='1051' class='tl'>Pas N</text><text x='190' y='1051' class='tl'>2,80 m</text><text x='330' y='1051' class='tl'>3,50 m</text>
+<text x='24' y='1072' class='tl'>Polka N</text><text x='190' y='1072' class='tl'>0,08 m</text><text x='330' y='1072' class='tl'>0,28 m</text>
+<text x='520' y='925' class='tb'>Uwagi</text>
+<text x='520' y='946' class='tl'>Sciana N bez zmian (4,0 m od granicy); budynek rosnie na S o 0,70 m. Niecka zwezona od N: 20 cm przechodzi na polke, plaza S zostaje 1,00 m.</text>
+<text x='520' y='967' class='tl'>Polka N 28 cm: trawa szer. 8 cm przy scianie (zielona), 12 cm wolne, oparcie pokrywy 8 cm. Obrys pokrywy (linia) 15,16 x 2,46 m.</text>
+<text x='520' y='988' class='tl'>Sciana dzialowa nie stoi juz nad rdzeniem sciany niecki - potrzebuje wlasnego podparcia (pogrubiony chudziak), dylatacja pod polka; do detalu.</text>
+<text x='520' y='1009' class='tl'>Skimmery, dysze, nawiew S i wal pokrywy - do przeprojektowania na nowy uklad.</text>
+<text x='520' y='1030' class='tl'>Sciana E: 1 okno 1,80 (y 2,30-4,10, jak okna S) zamiast 2 x 1,00 - wolne od jacuzzi (47 cm) + harmonijka 2,00. Lezaki pogladowo.</text>
+<text x='520' y='1051' class='tl'>Jacuzzi Hot Spring TX (2 os., 720 l, z woda i ludzmi 1 165 kg = ok. 3,5 kN/m2): narozne, dosuniete do scian N i E. Zasilanie i odplyw do ustalenia.</text>
+<rect x='0' y='0' width='1440' height='104' fill='#fff'/><rect x='0' y='905' width='1440' height='215' fill='#fff'/>
+<text x='24' y='70' class='h'>Schemat wentylacji (hala 7,20 m, niecka 2,30 m, jacuzzi)</text><text x='24' y='92' class='tl'>2026-12-23. Nawiew 1 000, wywiew 1 060 m3/h (hala w podcisnieniu). Przekroje kanalow wewnetrzne w mm, przeplywy w m3/h. Nie zastepuje projektu.</text>
+<polyline points='157.5,294.5 157.5,322.5 196,322.5 196,505.2 124.6,505.2 124.6,711 901.6,711' fill='none' stroke='#1f6fb5' stroke-width='9' stroke-linejoin='round' opacity='0.85' />
+<polyline points='901.6,711 1275.4,711' fill='none' stroke='#1f6fb5' stroke-width='6' stroke-linejoin='round' opacity='0.85' />
+<polyline points='1275.4,711 1275.4,379.9' fill='none' stroke='#1f6fb5' stroke-width='4' stroke-linejoin='round' opacity='0.85' />
+<polyline points='175,294.5 227.5,294.5 227.5,466 728,466' fill='none' stroke='#d35400' stroke-width='9' stroke-linejoin='round' opacity='0.85' />
+<polyline points='728,466 945,466 945,256 1218,256' fill='none' stroke='#d35400' stroke-width='6' stroke-linejoin='round' opacity='0.85' />
+<polyline points='843.5,466 843.5,287.5' fill='none' stroke='#d35400' stroke-width='3.5' stroke-linejoin='round' opacity='0.85' />
+<circle cx='262.5' cy='484.2' r='8' fill='#fff' stroke='#d35400' stroke-width='3'/>
+<text x='275.1' y='477.9' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#d35400;stroke:#fff;stroke-width:3px;paint-order:stroke'>240</text>
+<circle cx='497' cy='484.2' r='8' fill='#fff' stroke='#d35400' stroke-width='3'/>
+<text x='509.6' y='477.9' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#d35400;stroke:#fff;stroke-width:3px;paint-order:stroke'>240</text>
+<circle cx='714' cy='484.2' r='8' fill='#fff' stroke='#d35400' stroke-width='3'/>
+<text x='726.6' y='477.9' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#d35400;stroke:#fff;stroke-width:3px;paint-order:stroke'>240</text>
+<rect x='860' y='458' width='16' height='16' fill='#fff' stroke='#d35400' stroke-width='3'/>
+<text x='834.4' y='488.4' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#d35400;stroke:#fff;stroke-width:3px;paint-order:stroke'>100</text>
+<rect x='835.5' y='279.5' width='16' height='16' fill='#fff' stroke='#d35400' stroke-width='3'/>
+<text x='848.4' y='278.4' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#d35400;stroke:#fff;stroke-width:3px;paint-order:stroke'>40</text>
+<rect x='1210' y='248' width='16' height='16' fill='#fff' stroke='#d35400' stroke-width='3'/>
+<text x='1186.5' y='264.4' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#d35400;stroke:#fff;stroke-width:3px;paint-order:stroke'>200</text>
+<circle cx='115.5' cy='505.2' r='7' fill='#5dade2' stroke='#123f66' stroke-width='2'/>
+<text x='134.4' y='526.2' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#123f66;stroke:#fff;stroke-width:3px;paint-order:stroke'>D8 62</text>
+<circle cx='744.8' cy='723.6' r='7' fill='#5dade2' stroke='#123f66' stroke-width='2'/>
+<text x='729.4' y='697' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#123f66;stroke:#fff;stroke-width:3px;paint-order:stroke'>D5 89</text>
+<circle cx='1284.5' cy='539.5' r='7' fill='#5dade2' stroke='#123f66' stroke-width='2'/>
+<text x='1228.5' y='534.6' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#123f66;stroke:#fff;stroke-width:3px;paint-order:stroke'>D9 94</text>
+<circle cx='1275.4' cy='721.5' r='7' fill='#5dade2' stroke='#123f66' stroke-width='2'/>
+<text x='1223.6' y='697' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#123f66;stroke:#fff;stroke-width:3px;paint-order:stroke'>D7 172</text>
+<circle cx='588' cy='723.6' r='7' fill='#5dade2' stroke='#123f66' stroke-width='2'/>
+<text x='572.6' y='697' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#123f66;stroke:#fff;stroke-width:3px;paint-order:stroke'>D4 89</text>
+<circle cx='1284.5' cy='379.9' r='7' fill='#5dade2' stroke='#123f66' stroke-width='2'/>
+<text x='1221.5' y='387.6' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#123f66;stroke:#fff;stroke-width:3px;paint-order:stroke'>D10 44</text>
+<circle cx='431.2' cy='723.6' r='7' fill='#5dade2' stroke='#123f66' stroke-width='2'/>
+<text x='415.8' y='697' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#123f66;stroke:#fff;stroke-width:3px;paint-order:stroke'>D3 89</text>
+<circle cx='274.4' cy='723.6' r='7' fill='#5dade2' stroke='#123f66' stroke-width='2'/>
+<text x='259' y='697' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#123f66;stroke:#fff;stroke-width:3px;paint-order:stroke'>D2 89</text>
+<circle cx='124.6' cy='721.5' r='7' fill='#5dade2' stroke='#123f66' stroke-width='2'/>
+<text x='134.4' y='697' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#123f66;stroke:#fff;stroke-width:3px;paint-order:stroke'>D1 106</text>
+<circle cx='901.6' cy='723.6' r='7' fill='#5dade2' stroke='#123f66' stroke-width='2'/>
+<text x='886.2' y='697' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#123f66;stroke:#fff;stroke-width:3px;paint-order:stroke'>D6 167</text>
+<text x='134.4' y='609.5' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#1f6fb5;stroke:#fff;stroke-width:3px;paint-order:stroke'>400 x 230</text>
+<text x='175' y='732' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#1f6fb5;stroke:#fff;stroke-width:3px;paint-order:stroke'>500 x 150</text>
+<text x='322' y='732' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#1f6fb5;stroke:#fff;stroke-width:3px;paint-order:stroke'>450</text>
+<text x='483' y='732' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#1f6fb5;stroke:#fff;stroke-width:3px;paint-order:stroke'>400</text>
+<text x='637' y='732' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#1f6fb5;stroke:#fff;stroke-width:3px;paint-order:stroke'>350</text>
+<text x='798' y='732' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#1f6fb5;stroke:#fff;stroke-width:3px;paint-order:stroke'>300</text>
+<text x='1043' y='732' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#1f6fb5;stroke:#fff;stroke-width:3px;paint-order:stroke'>200 x 150</text>
+<text x='413' y='459' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#d35400;stroke:#fff;stroke-width:3px;paint-order:stroke'>400 x 200</text>
+<text x='953.4' y='368' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#d35400;stroke:#fff;stroke-width:3px;paint-order:stroke'>300 x 150</text>
+<text x='1029' y='278.4' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#d35400;stroke:#fff;stroke-width:3px;paint-order:stroke'>pod dzwigarem 7, spod +2,35</text>
+<text x='785.4' y='371.5' text-anchor='start' style='font-size:11.5px;font-weight:bold;fill:#d35400;stroke:#fff;stroke-width:3px;paint-order:stroke'>O100</text>
+<rect x='619.5' y='211' width='26' height='24' fill='#abebc6' stroke='#1e8449' stroke-width='2'/>
+<text x='632.1' y='203' text-anchor='middle' style='font-size:11px;font-weight:bold;fill:#1e8449;stroke:#fff;stroke-width:3px;paint-order:stroke'>rekuperator 150</text>
+<rect x='689.5' y='211' width='26' height='24' fill='#abebc6' stroke='#1e8449' stroke-width='2'/>
+<text x='702.1' y='203' text-anchor='middle' style='font-size:11px;font-weight:bold;fill:#1e8449;stroke:#fff;stroke-width:3px;paint-order:stroke'>rek. 60</text>
+<line x1='24' y1='931' x2='64' y2='931' stroke='#1f6fb5' stroke-width='8'/><text x='74' y='935' class='tl'>nawiew hali, zejscia D1-D10 do nawiewnikow przy szybach</text><line x1='470' y1='931' x2='510' y2='931' stroke='#d35400' stroke-width='8'/><text x='520' y='935' class='tl'>wywiew hali, zawory i kratki</text><rect x='760' y='921' width='16' height='14' fill='#abebc6' stroke='#1e8449'/><text x='784' y='935' class='tl'>rekuperatory scienne (fitness, szatnia)</text>
+<text x='24' y='959' class='tl'>Opor nawiewu ok. 72 Pa, wywiewu ok. 42 Pa (bez centrali, filtrow i DX). Centrala BSR 1100 + DX bez zmian.</text>
+<text x='24' y='983' class='tl'>Parowanie: plywanie 7,4 kg/h, samo jacuzzi 3,1 kg/h. Jacuzzi uzywac po plywaniu, przy zakrytej niecce.</text>
+<text x='24' y='1007' class='tl'>WC przy scianie N ma osobne odejscie O100 nad korytarzem.</text>
+<text x='24' y='1031' class='tl'>E: jedno okno 1,80 i harmonijka - D9 na filarze 0,50 m, D10 miedzy jacuzzi a oknem. D8 przy drzwiach maszynowni - skrzydlo z ogranicznikiem otwarcia.</text>
+<text x='24' y='1055' class='tl'>Kratka wywiewna hali nad jacuzzi (x 15,9) - zbiera pare u zrodla; kanal przy scianie N widoczny pod dzwigarem 7.</text>
+</svg>

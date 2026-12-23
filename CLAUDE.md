@@ -4,7 +4,7 @@ Ten plik czyta AI osoby, która pracuje na własnej kopii projektu. W Claude Cod
 
 ## Projekt
 
-Koncepcja prywatnego, całorocznego basenu treningowego z fitness w osobnym budynku. Dane: `parametry.md`, rzut: `rysunki/rzut_parteru.svg`.
+Koncepcja prywatnego, całorocznego basenu treningowego z fitness w osobnym budynku. Dane: `parametry.md`, koszty: `koszty.md`, szczegóły według tematów: folder `tematy/`, rzut: `rysunki/rzut_parteru.svg`.
 
 ## Jak pracować
 
