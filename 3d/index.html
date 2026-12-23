@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Training Cave – model 3D</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#b9cbd6;font:16px/1.4 "Segoe UI",system-ui,Arial,sans-serif;color:#17282c}
+canvas{display:block;touch-action:none}
+.pas{position:fixed;left:0;right:0;display:flex;flex-wrap:wrap;gap:8px;padding:10px;justify-content:center;pointer-events:none}
+.pas>*{pointer-events:auto}
+#gora{top:0}#dol{bottom:0}
+button,a.p{font:inherit;font-weight:600;color:#17282c;background:#ffffffe8;border:1px solid #b5c4c7;border-radius:6px;padding:9px 14px;text-decoration:none;cursor:pointer}
+button[aria-pressed=true]{background:#0b6f85;color:#fff;border-color:#0b6f85}
+:focus-visible{outline:3px solid #0b6f85;outline-offset:2px}
+#stan{position:fixed;inset:0;display:grid;place-items:center;text-align:center;background:#e9f0f2;padding:20px}
+[hidden]{display:none!important}
+@media(max-width:600px){button,a.p{padding:7px 10px;font-size:14px}.pas{gap:6px;padding:8px}}
+</style>
+</head>
+<body>
+<div id="gora" class="pas"><a class="p" href="../index.html">← Strona projektu</a><span id="widoki" class="pas" style="position:static;padding:0"></span></div>
+<div id="dol" class="pas"><button id="dach">Dach</button><button id="pow">Wentylacja</button><button id="woda">Woda</button><button id="prad">Prąd</button></div>
+<div id="stan"><p id="tekst">Wczytuję model (ok. 5 MB)…</p></div>
+<script src="three-lib.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+function blad(t) { $("stan").hidden = false; $("tekst").textContent = t; }
+function start() {
+  const T = THREE3, M = window.MODEL;
+  let R; try { R = new T.Renderer({ antialias: true }); } catch (e) { return blad("Ta przeglądarka nie pokazuje grafiki 3D. Obejrzyj film na stronie projektu."); }
+  R.outputColorSpace = T.SRGB; R.toneMapping = T.Tone; R.toneMappingExposure = 1.05; R.shadowMap.enabled = true; R.shadowMap.type = T.Soft; R.shadowMap.autoUpdate = false;
+  document.body.prepend(R.domElement);
+  const S = new T.Scene(), C = new T.Camera(50, 1, .05, 400), O = new T.Orbit(C, R.domElement);
+  O.enableDamping = true; O.dampingFactor = .1; O.maxPolarAngle = Math.PI * .495; O.minDistance = .3; O.maxDistance = 70; O.zoomToCursor = true;
+  // niebo rysowane w kodzie
+  const nc = document.createElement("canvas"); nc.width = 1024; nc.height = 512; const ng = nc.getContext("2d"), gr = ng.createLinearGradient(0, 0, 0, 512);
+  [[0, "#4f86b8"], [.35, "#9cc0da"], [.5, "#dfe9ee"], [.56, "#dfe9ee"], [1, "#8f9c78"]].forEach(k => gr.addColorStop(...k)); ng.fillStyle = gr; ng.fillRect(0, 0, 1024, 512);
+  const niebo = new T.CanvasTexture(nc); niebo.mapping = T.Equirect; niebo.colorSpace = T.SRGB; S.background = S.environment = niebo; S.environmentIntensity = .75; S.fog = new T.Fog(0xdfe9ee, 60, 150);
+  S.add(new T.Hemi(0xdce8ff, 0xd1b795, 1.1));
+  const sun = new T.Dir(0xffe6bf, 3.2); sun.position.set(-14, 34, 42); sun.target.position.set(8.5, 0, 4); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
+  Object.assign(sun.shadow.camera, { left: -18, right: 18, top: 16, bottom: -16, near: 5, far: 100 }); sun.shadow.bias = -.0002; sun.shadow.normalBias = .02; S.add(sun, sun.target);
+  // trawnik
+  const tc = document.createElement("canvas"); tc.width = tc.height = 256; const tg = tc.getContext("2d"); tg.fillStyle = "#6f8f45"; tg.fillRect(0, 0, 256, 256);
+  for (let i = 0; i < 9000; i++) { tg.fillStyle = ["#5e7d38", "#7fa052", "#88a65c", "#567333"][i % 4]; tg.globalAlpha = .35; tg.fillRect(Math.random() * 256, Math.random() * 256, 1.5, 3); }
+  const tt = new T.CanvasTexture(tc); tt.colorSpace = T.SRGB; tt.wrapS = tt.wrapT = 1000; tt.repeat.set(70, 70);
+  const lawn = new T.Mesh(new T.Circle(120, 64), new T.Std({ map: tt, roughness: 1 })); lawn.rotation.x = -Math.PI / 2; lawn.position.set(8.5, -.17, 4); lawn.receiveShadow = true;
+  // otwor na budynek, zeby trawa nie przykryla niecki
+  lawn.material.onBeforeCompile = s => { s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nvarying vec2 vW;").replace("#include <begin_vertex>", "#include <begin_vertex>\nvW=(modelMatrix*vec4(position,1.)).xz;"); s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying vec2 vW;").replace("void main() {", "void main() {\nif(vW.x>-.42&&vW.x<17.42&&vW.y>-.42&&vW.y<7.6)discard;"); };
+  S.add(lawn);
+  const bin = Uint8Array.from(atob(M.bin), c => c.charCodeAt(0)).buffer; M.bin = null;
+  const obr = M.texs.map(t => { const i = new Image(); i.src = t.d; return i; });
+  const tex = d => { const t = new T.Texture(obr[d.i]); t.repeat.fromArray(d.r); t.offset.fromArray(d.o); t.wrapS = d.w[0]; t.wrapT = d.w[1]; t.flipY = !!d.f; t.colorSpace = d.s; t.rotation = d.rot; t.anisotropy = 8; const i = obr[d.i], ok = () => { t.needsUpdate = true; rys = 3; }; i.complete && i.naturalWidth ? ok() : i.addEventListener("load", ok); return t; };
+  let rys = 3;
+  const mats = M.mats.map(d => { const m = d.b ? new T.Basic({ color: d.c }) : new T.Std({ color: d.c, roughness: d.r, metalness: d.m, emissive: d.e, emissiveIntensity: d.ei });
+    m.opacity = d.o; m.transparent = !!d.t; m.side = d.s; m.vertexColors = !!d.vc; m.alphaTest = d.at; m.depthWrite = !!d.dw; if (d.po) { m.polygonOffset = true; m.polygonOffsetFactor = d.po; }
+    if (d.map) m.map = tex(d.map); if (d.em) m.emissiveMap = tex(d.em); if (d.al) m.alphaMap = tex(d.al); if (!d.b) { if (d.bump) { m.bumpMap = tex(d.bump); m.bumpScale = d.bs; } if (d.nrm) { m.normalMap = tex(d.nrm); m.normalScale.fromArray(d.ns); } if (d.rgh) m.roughnessMap = tex(d.rgh); }
+    return m; });
+  const G = {}, xm = new Map();
+  for (const p of M.parts) {
+    const g = new T.Geometry(), q = new Uint16Array(bin, p.p, p.n * 3), f = new Float32Array(p.n * 3); for (let i = 0; i < f.length; i++) f[i] = p.lo[i % 3] + q[i] / 65535 * p.sc[i % 3];
+    g.setAttribute("position", new T.Attribute(f, 3)); g.setAttribute("normal", new T.Attribute(new Int8Array(bin, p.N, p.n * 3), 3, true));
+    if (p.u !== undefined) g.setAttribute("uv", new T.Attribute(new Float32Array(bin, p.u, p.n * 2), 2)); if (p.c !== undefined) g.setAttribute("color", new T.Attribute(new Uint8Array(bin, p.c, p.n * 3), 3, true));
+    g.setIndex(new T.Attribute(p.n < 65536 ? new Uint16Array(bin, p.i, p.k) : new Uint32Array(bin, p.i, p.k), 1));
+    const o = new T.Mesh(g, mats[p.m]), prz = mats[p.m].transparent; o.castShadow = !prz && !["air", "water", "power"].includes(p.g); o.receiveShadow = !prz; if (prz) o.renderOrder = 3;
+    if (!G[p.g]) S.add(G[p.g] = new T.Group()); G[p.g].add(o);
+  }
+  const w = new T.Mesh(new T.Plane(15, 2.3), new T.Std({ color: 0x2fa9cf, roughness: .08, metalness: 0, transparent: true, opacity: .62, depthWrite: false })); w.rotation.x = -Math.PI / 2; w.position.set(8.5, -.1, 5.05); w.renderOrder = 2; S.add(w);
+  // X-ray: przezroczyste kopie materialow
+  const duch = m => { let k = xm.get(m); if (!k) { k = m.clone(); k.transparent = true; k.opacity = Math.min(m.opacity, .13); k.depthWrite = false; xm.set(m, k); } return k; };
+  let dach = false, xr = null;
+  function stan() {
+    const bryla = ["shell", "roof", "interior", "furn", "cover"];
+    for (const n of bryla) G[n] && G[n].children.forEach(o => { o.userData.m ??= o.material; o.material = xr ? duch(o.userData.m) : o.userData.m; });
+    G.roof.visible = G.cover.visible = dach || !!xr; for (const n of ["air", "water", "power"]) G[n].visible = xr === n;
+    $("dach").setAttribute("aria-pressed", dach); for (const [b, n] of [["pow", "air"], ["woda", "water"], ["prad", "power"]]) $(b).setAttribute("aria-pressed", xr === n);
+    R.shadowMap.needsUpdate = true; rys = 3;
+  }
+  const W = [["Z góry", [8.5, 20, 13], [8.5, 0, 3.9], 0], ["Z zewnątrz", [25, 6.5, 19], [9, 1, 4], 1], ["Hala", [1.0, 1.7, 6.5], [12, .9, 4.2], 1, 72], ["Jacuzzi", [11.7, 1.75, 6.5], [15.3, .8, .9], 1, 66], ["Fitness", [7.7, 1.7, 3.0], [3.6, 1.0, 1.0], 1, 74]];
+  let lot = null; const cel = (i, od) => { const v = W[i], wasp = C.aspect < 1.2 ? Math.min(2.4, 1.3 / C.aspect) : 1, zew = i < 2, c = new T.Vector3(...v[2]), p = new T.Vector3(...v[1]); if (zew) p.sub(c).multiplyScalar(wasp).add(c);
+    dach = !!v[3]; stan(); const f = v[4] || 50; [...$("widoki").children].forEach((b, k) => b.setAttribute("aria-pressed", k === i));
+    if (od || matchMedia("(prefers-reduced-motion:reduce)").matches) { C.position.copy(p); O.target.copy(c); C.fov = f; C.updateProjectionMatrix(); rys = 3; } else lot = { a: C.position.clone(), b: p, c: O.target.clone(), d: c, f0: C.fov, f1: f, t: performance.now() }; };
+  W.forEach((v, i) => { const b = document.createElement("button"); b.textContent = v[0]; b.onclick = () => cel(i); $("widoki").append(b); });
+  $("dach").onclick = () => { dach = !dach; stan(); }; for (const [b, n] of [["pow", "air"], ["woda", "water"], ["prad", "power"]]) $(b).onclick = () => { xr = xr === n ? null : n; stan(); };
+  O.addEventListener("change", () => rys = Math.max(rys, 2)); O.addEventListener("start", () => { lot = null; [...$("widoki").children].forEach(b => b.setAttribute("aria-pressed", false)); });
+  function roz() { C.aspect = innerWidth / innerHeight; C.updateProjectionMatrix(); R.setPixelRatio(Math.min(devicePixelRatio, 2)); R.setSize(innerWidth, innerHeight); rys = 3; } addEventListener("resize", roz); roz(); cel(0, true);
+  function petla() { if (lot) { let u = Math.min(1, (performance.now() - lot.t) / 1300); const e = u * u * (3 - 2 * u); C.position.lerpVectors(lot.a, lot.b, e); O.target.lerpVectors(lot.c, lot.d, e); C.fov = lot.f0 + (lot.f1 - lot.f0) * e; C.updateProjectionMatrix(); if (u >= 1) lot = null; rys = 2; }
+    O.update(); if (rys > 0) { rys--; R.render(S, C); } requestAnimationFrame(petla); }
+  $("stan").hidden = true; petla(); window.__v = { S, C, O, R, G, cel, rys: () => { R.render(S, C); return R.info.render; } };
+}
+const s = document.createElement("script"); s.src = "model.js"; s.onload = () => { try { start(); } catch (e) { console.error(e); blad("Nie udało się wczytać modelu. Obejrzyj film na stronie projektu."); } }; s.onerror = () => blad("Nie udało się pobrać modelu. Odśwież stronę."); document.body.append(s);
+</script>
+</body>
+</html>
