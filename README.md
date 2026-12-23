@@ -12,6 +12,7 @@ Projektuję prywatny budynek z torem 15 m, fitness i odnową. Udostępniam konce
 | [rzut parteru](rysunki/rzut_parteru.svg) | układ pomieszczeń z wymiarami |
 | [film](film/training_cave.mp4) i `3d/` | film i model 3D budynku, najlepiej oglądać na stronie projektu |
 | [prompty/](prompty/) | gotowe polecenia dla Twojego AI |
+| [paczka ZIP dla AI](pobierz/training_cave_dla_ai.zip) | pliki do dołączenia w ChatGPT, Gemini, Claude i podobnych |
 | [CLAUDE.md](CLAUDE.md) | instrukcja dla AI |
 
 ## Mam pomysł albo cenę
