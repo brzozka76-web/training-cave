@@ -11,7 +11,7 @@ Stan: grudzień 2026, kwoty **netto**, zaokrąglone, dokładność ok. ±20–30
 | Pokrywa basenu z napędem | 25–48 |
 | Wentylacja i osuszanie | 80–141 |
 | Ogrzewanie i pompy ciepła | 46–77 |
-| PV 10 kWp | 38–60 |
+| Fotowoltaika 10 kWp na gruncie | 38–60 |
 | Elektryka i automatyka | 41–82 |
 | Woda i kanalizacja | 20–40 |
 | Wykończenie wnętrz | 81–136 |

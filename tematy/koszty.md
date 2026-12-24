@@ -16,14 +16,14 @@
 | Pokrywa basenu z napędem | 25–48 |
 | Wentylacja i osuszanie | 80–141 |
 | Ogrzewanie i pompy ciepła | 46–77 |
-| PV 10 kWp | 38–60 |
+| Fotowoltaika 10 kWp na gruncie | 38–60 |
 | Elektryka i automatyka | 41–82 |
 | Woda i kanalizacja | 20–40 |
 | Wykończenie wnętrz | 81–136 |
 | Projekty, pozwolenie, nadzór | 23–28 |
 | **Razem** | **ok. 795–1 169** |
 
-Bez jacuzzi, sprzętu fitness, tarasu i ogrodu. Kwoty obejmują robociznę firm. Kto zrobi część prac sam, zapłaci mniej: u mnie całość spadłaby do ok. 745–1 090 tys. zł netto.
+W cenie jest własna fotowoltaika 10 kWp, bo projekt liczę jako samodzielną inwestycję. Bez jacuzzi, sprzętu fitness, tarasu i ogrodu. Kwoty obejmują robociznę firm. Kto zrobi część prac sam, zapłaci mniej: u mnie całość spadłaby do ok. 745–1 090 tys. zł netto.
 
 ## Kolejność budowy
 
@@ -106,7 +106,7 @@ Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.
 | Ciepła woda użytkowa: pompa ciepła 100–150 l | 7,3–10,7 | 1,8–2,6 | 9,1–13,3 |
 | Fitness: klimatyzator 3,5 kW; szatnia: grzejnik | 2,6–5,8 | 1,6–2,7 | 4,2–8,5 |
 | Sterowanie | 0,5–1,5 | 0,5–1,5 | 1,0–3,0 |
-| PV 10 kWp na gruncie, zabezpieczenia | 28,3–43,5 | 10,0–16,0 | 38,3–59,5 |
+| PV 10 kWp na gruncie: panele, falownik, konstrukcja, montaż, zabezpieczenia | 28,3–43,5 | 10,0–16,0 | 38,3–59,5 |
 | **Razem** | **65,3–103,7** | **19,1–32,3** | **84,5–136,0** |
 
 Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.

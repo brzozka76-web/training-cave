@@ -1,19 +1,30 @@
 # Ogrzewanie, energia i elektryka
-> Wszystko na prąd: pompy ciepła, odzysk ciepła i fotowoltaika. Bez gazu.
+> Wszystko na prąd: pompy ciepła, odzysk ciepła i fotowoltaika. Bez gazu. Budynek ma własną instalację PV 10 kWp i sam się rozlicza w net-billingu.
 - 5 800 kWh: prądu rocznie bez jacuzzi
 - 6 250 kWh: z jacuzzi
-- ok. 19 kW: największy pobór mocy
+- ok. 10 100 kWh: produkcja PV w roku
 - 125–218 tys. zł: ogrzewanie, PV i elektryka
 
 ## Ile kosztuje prąd w roku
 
 | | bez jacuzzi | z jacuzzi |
 |---|---|---|
-| Bez PV (1,00 zł/kWh) | ok. 5 800 zł | ok. 6 250 zł |
-| Z PV, stare zasady (opusty) | 0 zł | 0 zł |
-| Z PV, nowe zasady (net-billing) | ok. 1 850 zł | ok. 2 250 zł |
+| Zużycie prądu | ok. 5 800 kWh | ok. 6 250 kWh |
+| Rachunek z PV 10 kWp (net-billing) | ok. 1 850 zł | ok. 2 250 zł |
 
-To obliczenie, nie pomiar. Dokładność ok. ±10–15 %. Dlatego tak przydadzą się dane z działających basenów.
+Prąd kupowany liczę po 1,00 zł/kWh, oddawany do sieci po ok. 0,25–0,46 zł/kWh, zależnie od miesiąca. Bez stałych opłat za przyłącze. To obliczenie, nie pomiar. Dokładność ok. ±10–15 %. Dlatego tak przydadzą się dane z działających basenów.
+
+## Fotowoltaika 10 kWp na gruncie
+
+| | |
+|---|---|
+| Moc | 24 panele po ok. 420 W, razem ok. 10 kWp |
+| Ustawienie | 2 stoły po 12 paneli, nachylenie 30° na południe, bez cienia od budynku |
+| Miejsce | ok. 10 m na zachód od budynku, pas ok. 7 × 12 m |
+| Produkcja | ok. 10 100 kWh rocznie |
+| Zużycie na miejscu | przyjęte 35 % potrzeb budynku, resztę wymienia z siecią |
+
+Liczba i rozstaw paneli to wstępny układ. Dokładny dobór należy do projektanta instalacji.
 
 ## Co zużywa prąd
 Wersja z jacuzzi, hala poza pływaniem 27 °C.
@@ -63,7 +74,7 @@ Projekt i pomiary musi wykonać elektryk z uprawnieniami.
 | Ciepła woda użytkowa: pompa ciepła 100–150 l | 7,3–10,7 | 1,8–2,6 | 9,1–13,3 |
 | Fitness: klimatyzator 3,5 kW; szatnia: grzejnik | 2,6–5,8 | 1,6–2,7 | 4,2–8,5 |
 | Sterowanie | 0,5–1,5 | 0,5–1,5 | 1,0–3,0 |
-| PV 10 kWp na gruncie, zabezpieczenia | 28,3–43,5 | 10,0–16,0 | 38,3–59,5 |
+| PV 10 kWp na gruncie: panele, falownik, konstrukcja, montaż, zabezpieczenia | 28,3–43,5 | 10,0–16,0 | 38,3–59,5 |
 | **Razem** | **65,3–103,7** | **19,1–32,3** | **84,5–136,0** |
 
 Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.
@@ -85,6 +96,6 @@ Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.
 
 - Ile prądu naprawdę zużywa Twój kryty basen? Podaj wielkość, temperaturę i sposób przykrycia.
 - Czy jedna pompa ciepła zamiast trzech osobnych byłaby tańsza i pewniejsza?
-- PV w net-billingu: czy magazyn energii ma tu sens?
+- Czy przy net-billingu magazyn energii ma tu sens? Jaki rozmiar?
 - Jaki sterownik wybrać, żeby po 10 latach dało się go naprawić?
 - Które zabezpieczenia do pomp z falownikiem sprawdzają się w praktyce?

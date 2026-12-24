@@ -43,7 +43,7 @@ Stan: grudzień 2026, koncepcja. To jest plik, który warto dać swojemu AI jako
 | Podgrzew wody | basenowa pompa ciepła |
 | Parowanie | ok. 7,4 kg/h podczas pływania |
 | Fitness | klimatyzator + rekuperator ścienny |
-| PV | 10 kWp |
+| PV | 10 kWp na gruncie, 24 panele na 2 stołach, ok. 10 m na zachód od budynku, rozliczenie net-billing |
 
 ## Użytkowanie
 
@@ -54,8 +54,6 @@ Basen 5 razy w tygodniu do 2 h, fitness 6 razy w tygodniu ok. 2 h, zwykle 1–2 
 | | bez jacuzzi | z jacuzzi |
 |---|---|---|
 | Zużycie | ok. 5 800 kWh/rok | ok. 6 250 kWh/rok |
-| Koszt bez PV (1,00 zł/kWh) | ok. 5 800 zł/rok | ok. 6 250 zł/rok |
-| Z PV, stare zasady (opusty) | 0 zł/rok | 0 zł/rok |
-| Z PV, nowe zasady (net-billing) | ok. 1 850 zł/rok | ok. 2 250 zł/rok |
+| Rachunek z PV 10 kWp (net-billing, zakup 1,00 zł/kWh) | ok. 1 850 zł/rok | ok. 2 250 zł/rok |
 
 Wynik obliczeń, nie pomiar. Dokładność ok. ±10–15 %.

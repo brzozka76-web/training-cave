@@ -24,6 +24,7 @@ button[aria-pressed=true]{background:#0b6f85;color:#fff;border-color:#0b6f85}
 <div id="dol" class="pas"><button id="dach">Dach</button><button id="pow">Wentylacja</button><button id="woda">Woda</button><button id="prad">Prąd</button></div>
 <div id="stan"><p id="tekst">Wczytuję model (ok. 5 MB)…</p></div>
 <script src="three-lib.js"></script>
+<script src="pv.js"></script>
 <script>
 const $ = id => document.getElementById(id);
 function blad(t) { $("stan").hidden = false; $("tekst").textContent = t; }
@@ -39,8 +40,8 @@ function start() {
   [[0, "#4f86b8"], [.35, "#9cc0da"], [.5, "#dfe9ee"], [.56, "#dfe9ee"], [1, "#8f9c78"]].forEach(k => gr.addColorStop(...k)); ng.fillStyle = gr; ng.fillRect(0, 0, 1024, 512);
   const niebo = new T.CanvasTexture(nc); niebo.mapping = T.Equirect; niebo.colorSpace = T.SRGB; S.background = S.environment = niebo; S.environmentIntensity = .75; S.fog = new T.Fog(0xdfe9ee, 60, 150);
   S.add(new T.Hemi(0xdce8ff, 0xd1b795, 1.1));
-  const sun = new T.Dir(0xffe6bf, 3.2); sun.position.set(-14, 34, 42); sun.target.position.set(8.5, 0, 4); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
-  Object.assign(sun.shadow.camera, { left: -18, right: 18, top: 16, bottom: -16, near: 5, far: 100 }); sun.shadow.bias = -.0002; sun.shadow.normalBias = .02; S.add(sun, sun.target);
+  const sun = new T.Dir(0xffe6bf, 3.2); sun.position.set(-14, 34, 42); sun.target.position.set(8.5, 0, 4); sun.castShadow = true; sun.shadow.mapSize.set(4096, 4096);
+  Object.assign(sun.shadow.camera, { left: -30, right: 20, top: 24, bottom: -20, near: 5, far: 110 }); sun.shadow.bias = -.0002; sun.shadow.normalBias = .02; S.add(sun, sun.target);
   // trawnik
   const tc = document.createElement("canvas"); tc.width = tc.height = 256; const tg = tc.getContext("2d"); tg.fillStyle = "#6f8f45"; tg.fillRect(0, 0, 256, 256);
   for (let i = 0; i < 9000; i++) { tg.fillStyle = ["#5e7d38", "#7fa052", "#88a65c", "#567333"][i % 4]; tg.globalAlpha = .35; tg.fillRect(Math.random() * 256, Math.random() * 256, 1.5, 3); }
@@ -67,6 +68,8 @@ function start() {
     if (!G[p.g]) S.add(G[p.g] = new T.Group()); G[p.g].add(o);
   }
   const w = new T.Mesh(new T.Plane(15, 2.3), new T.Std({ color: 0x2fa9cf, roughness: .08, metalness: 0, transparent: true, opacity: .62, depthWrite: false })); w.rotation.x = -Math.PI / 2; w.position.set(8.5, -.1, 5.05); w.renderOrder = 2; S.add(w);
+  // fotowoltaika na gruncie
+  const pv = PV({ Mesh: T.Mesh, Geometry: T.Geometry, Attribute: T.Attribute, Std: T.Std, Texture: T.Texture, SRGB: T.SRGB }); S.add(...pv.bryla); G.power.add(pv.kabel);
   // X-ray: przezroczyste kopie materialow
   const duch = m => { let k = xm.get(m); if (!k) { k = m.clone(); k.transparent = true; k.opacity = Math.min(m.opacity, .13); k.depthWrite = false; xm.set(m, k); } return k; };
   let dach = false, xr = null;
@@ -77,8 +80,8 @@ function start() {
     $("dach").setAttribute("aria-pressed", dach); for (const [b, n] of [["pow", "air"], ["woda", "water"], ["prad", "power"]]) $(b).setAttribute("aria-pressed", xr === n);
     R.shadowMap.needsUpdate = true; rys = 3;
   }
-  const W = [["Z góry", [8.5, 20, 13], [8.5, 0, 3.9], 0], ["Z zewnątrz", [25, 6.5, 19], [9, 1, 4], 1], ["Hala", [1.0, 1.7, 6.5], [12, .9, 4.2], 1, 72], ["Jacuzzi", [11.7, 1.75, 6.5], [15.3, .8, .9], 1, 66], ["Fitness", [7.7, 1.7, 3.0], [3.6, 1.0, 1.0], 1, 74]];
-  let lot = null; const cel = (i, od) => { const v = W[i], wasp = C.aspect < 1.2 ? Math.min(2.4, 1.3 / C.aspect) : 1, zew = i < 2, c = new T.Vector3(...v[2]), p = new T.Vector3(...v[1]); if (zew) p.sub(c).multiplyScalar(wasp).add(c);
+  const W = [["Z góry", [8.5, 20, 13], [8.5, 0, 3.9], 0], ["Z zewnątrz", [25, 6.5, 19], [9, 1, 4], 1], ["Fotowoltaika", [-22, 7, 21], [-7, .6, 4], 1], ["Hala", [1.0, 1.7, 6.5], [12, .9, 4.2], 1, 72], ["Jacuzzi", [11.7, 1.75, 6.5], [15.3, .8, .9], 1, 66], ["Fitness", [7.7, 1.7, 3.0], [3.6, 1.0, 1.0], 1, 74]];
+  let lot = null; const cel = (i, od) => { const v = W[i], wasp = C.aspect < 1.2 ? Math.min(2.4, 1.3 / C.aspect) : 1, zew = i < 3, c = new T.Vector3(...v[2]), p = new T.Vector3(...v[1]); if (zew) p.sub(c).multiplyScalar(wasp).add(c);
     dach = !!v[3]; stan(); const f = v[4] || 50; [...$("widoki").children].forEach((b, k) => b.setAttribute("aria-pressed", k === i));
     if (od || matchMedia("(prefers-reduced-motion:reduce)").matches) { C.position.copy(p); O.target.copy(c); C.fov = f; C.updateProjectionMatrix(); rys = 3; } else lot = { a: C.position.clone(), b: p, c: O.target.clone(), d: c, f0: C.fov, f1: f, t: performance.now() }; };
   W.forEach((v, i) => { const b = document.createElement("button"); b.textContent = v[0]; b.onclick = () => cel(i); $("widoki").append(b); });
