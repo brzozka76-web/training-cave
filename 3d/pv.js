@@ -1,7 +1,7 @@
 // Fotowoltaika 10 kWp na gruncie: 2 stoly po 12 paneli 420 W (1,13 x 1,76 m), nachylenie 30 st. na S, ok. 10 m na zachod od budynku.
 window.PV = A => {
   const Y0 = .6, KAT = Math.PI / 6, sn = Math.sin(KAT), cs = Math.cos(KAT), PW = 1.134, PH = 1.762, L = .02, XL = -17.1;
-  const STOLY = [1.5, 10.5]; // z dolnej krawedzi
+  const D = 4, STOLY = [1.5 + D, 10.5 + D]; // z dolnej krawedzi
   const nowa = () => ({ p: [], n: [], u: [], i: [] });
   // prostopadloscian w ukladzie f(u,v,w) -> [x,y,z], d(...) -> kierunek
   const box = (g, f, d, a, b, uv, bezGory) => {
@@ -17,10 +17,10 @@ window.PV = A => {
       for (const v of [.55, 2.95]) { const t = f(u, v, -.14); box(stal, W, W, [t[0] - .04, -.2, t[2] - .04], [t[0] + .04, t[1], t[2] + .04]); } }
   }
   // falownik na tylnym slupie stolu N
-  box(skrz, W, W, [-11.1, .75, -1.32], [-10.6, 1.4, -1.12]);
+  box(skrz, W, W, [-11.1, .75, -1.32 + D], [-10.6, 1.4, -1.12 + D]);
   // kabel do rozdzielnicy w maszynowni (warstwa Prad)
-  const k = .045, tr = [[-13.6, 9, .3], [-9.7, 9, .3], [-9.7, 1.15, .3], [2.3, 1.15, .3]]; for (let i = 0; i < 3; i++) { const [a, b] = [tr[i], tr[i + 1]]; box(kabel, W, W, [Math.min(a[0], b[0]) - k, .1, Math.min(a[1], b[1]) - k], [Math.max(a[0], b[0]) + k, .1 + 2 * k, Math.max(a[1], b[1]) + k]); }
-  box(kabel, W, W, [-10.85 - k, .1, -1.2 - k], [-10.85 + k, .8, -1.2 + k]); box(kabel, W, W, [-10.85, .1, -1.2 - k], [-9.7 + k, .1 + 2 * k, -1.2 + k]); box(kabel, W, W, [-9.7 - k, .1, -1.2], [-9.7 + k, .1 + 2 * k, 1.15]); box(kabel, W, W, [2.3 - k, .1, 1.15 - k], [2.3 + k, 1.3, 1.15 + k]);
+  const k = .045, tr = [[-13.6, 9 + D, .3], [-9.7, 9 + D, .3], [-9.7, 1.15, .3], [2.3, 1.15, .3]]; for (let i = 0; i < 3; i++) { const [a, b] = [tr[i], tr[i + 1]]; box(kabel, W, W, [Math.min(a[0], b[0]) - k, .1, Math.min(a[1], b[1]) - k], [Math.max(a[0], b[0]) + k, .1 + 2 * k, Math.max(a[1], b[1]) + k]); }
+  box(kabel, W, W, [-10.85 - k, .1, -1.2 + D - k], [-10.85 + k, .8, -1.2 + D + k]); box(kabel, W, W, [-10.85, .1, -1.2 + D - k], [-9.7 + k, .1 + 2 * k, -1.2 + D + k]); box(kabel, W, W, [2.3 - k, .1, 1.15 - k], [2.3 + k, 1.3, 1.15 + k]);
   // ogniwa
   const c = document.createElement("canvas"); c.width = 384; c.height = 596; const g = c.getContext("2d"); g.fillStyle = "#aeb6bb"; g.fillRect(0, 0, 384, 596); g.fillStyle = "#1a2536"; g.fillRect(7, 7, 370, 582);
   for (let x = 0; x < 6; x++) for (let y = 0; y < 18; y++) { const X = 11 + x * 60.6, Y = 11 + y * 31.7 + (y > 8 ? 5 : 0), q = g.createLinearGradient(X, Y, X + 58, Y + 29); q.addColorStop(0, "#0c1a33"); q.addColorStop(1, "#12264a"); g.fillStyle = q; g.fillRect(X, Y, 58.4, 29.6); g.fillStyle = "#5b6f8c55"; for (let m = 1; m < 6; m++) g.fillRect(X + m * 9.7, Y, .8, 29.6); }

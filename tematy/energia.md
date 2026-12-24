@@ -19,7 +19,7 @@ Prąd kupowany liczę po 1,00 zł/kWh, oddawany do sieci po ok. 0,25–0,46 zł/
 | | |
 |---|---|
 | Moc | 24 panele po ok. 420 W, razem ok. 10 kWp |
-| Ustawienie | 2 stoły po 12 paneli, nachylenie 30° na południe, bez cienia od budynku |
+| Ustawienie | 2 stoły po 12 paneli, nachylenie 30° na południe, z dala od cienia budynku i żywopłotu |
 | Miejsce | ok. 10 m na zachód od budynku, pas ok. 7 × 12 m |
 | Produkcja | ok. 10 100 kWh rocznie |
 | Zużycie na miejscu | przyjęte 35 % potrzeb budynku, resztę wymienia z siecią |
