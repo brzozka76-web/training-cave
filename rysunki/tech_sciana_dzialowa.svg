@@ -219,25 +219,22 @@
 <text x='1215' y='950' class='ts' text-anchor='start'>HALA: plyta cementowa 12,5, szpachla, farba; laty 25; folia Al (czerwona)</text>
 <line x1='1701' y1='800' x2='1701' y2='935' stroke='#333' marker-start='url(#ar)' marker-end='url(#ar)'/>
 <text x='1710' y='871.1' class='td' text-anchor='start'>15,0 cm</text>
-<text x='1200' y='984' class='tb' text-anchor='start'>b) hala / prysznic (x 9,86-11,06)</text>
-<text x='1215' y='1002' class='ts' text-anchor='start'>PRYSZNIC: plytki, hydroizolacja 2K (niebieska), plyta cementowa</text>
+<text x='1200' y='984' class='tb' text-anchor='start'>b) hala / prysznic (x 9,86-11,06) - plyta wprost na stelazu</text>
+<text x='1215' y='1002' class='ts' text-anchor='start'>PRYSZNIC: HPL 8 na EPDM 5 (nie rys.), hydroizolacja 2K, plyta cementowa</text>
 <line x1='1215' y1='1010' x2='1683' y2='1010' stroke='#2471a3' stroke-width='3'/>
 <rect x='1215' y='1010' width='468' height='11.3' fill='#95a5a6' stroke='#444' stroke-width='0.7'/>
-<rect x='1215' y='1021.3' width='468' height='22.5' fill='#fbfcfc' stroke='#bbb'/>
-<rect x='1260' y='1021.3' width='45' height='22.5' fill='#e2c496' stroke='#8a6a3a' stroke-width='0.7'/>
-<rect x='1593' y='1021.3' width='45' height='22.5' fill='#e2c496' stroke='#8a6a3a' stroke-width='0.7'/>
-<line x1='1215' y1='1043.8' x2='1683' y2='1043.8' stroke='#b03a2e' stroke-width='2.5'/>
-<rect x='1215' y='1043.8' width='468' height='90' fill='url(#wel)' stroke='#9a7d0a' stroke-width='0.6'/>
-<rect x='1260' y='1043.8' width='45' height='90' fill='#d7b98e' stroke='#6b4520'/>
-<rect x='1593' y='1043.8' width='45' height='90' fill='#d7b98e' stroke='#6b4520'/>
-<line x1='1215' y1='1133.8' x2='1683' y2='1133.8' stroke='#b03a2e' stroke-width='2.5'/>
-<rect x='1215' y='1133.8' width='468' height='22.5' fill='#fbfcfc' stroke='#bbb'/>
-<rect x='1260' y='1133.8' width='45' height='22.5' fill='#e2c496' stroke='#8a6a3a' stroke-width='0.7'/>
-<rect x='1593' y='1133.8' width='45' height='22.5' fill='#e2c496' stroke='#8a6a3a' stroke-width='0.7'/>
-<rect x='1215' y='1156.3' width='468' height='11.3' fill='#95a5a6' stroke='#444' stroke-width='0.7'/>
-<text x='1215' y='1182.5' class='ts' text-anchor='start'>HALA: jak a). Uklad po stronie prysznica - propozycja (brak decyzji)</text>
-<line x1='1701' y1='1010' x2='1701' y2='1167.5' stroke='#333' marker-start='url(#ar)' marker-end='url(#ar)'/>
-<text x='1710' y='1092.4' class='td' text-anchor='start'>17,5 cm</text>
+<line x1='1215' y1='1021.3' x2='1683' y2='1021.3' stroke='#b03a2e' stroke-width='2.5'/>
+<rect x='1215' y='1021.3' width='468' height='90' fill='url(#wel)' stroke='#9a7d0a' stroke-width='0.6'/>
+<rect x='1260' y='1021.3' width='45' height='90' fill='#d7b98e' stroke='#6b4520'/>
+<rect x='1593' y='1021.3' width='45' height='90' fill='#d7b98e' stroke='#6b4520'/>
+<line x1='1215' y1='1111.3' x2='1683' y2='1111.3' stroke='#b03a2e' stroke-width='2.5'/>
+<rect x='1215' y='1111.3' width='468' height='22.5' fill='#fbfcfc' stroke='#bbb'/>
+<rect x='1260' y='1111.3' width='45' height='22.5' fill='#e2c496' stroke='#8a6a3a' stroke-width='0.7'/>
+<rect x='1593' y='1111.3' width='45' height='22.5' fill='#e2c496' stroke='#8a6a3a' stroke-width='0.7'/>
+<rect x='1215' y='1133.8' width='468' height='11.3' fill='#95a5a6' stroke='#444' stroke-width='0.7'/>
+<text x='1215' y='1160' class='ts' text-anchor='start'>HALA: jak a). Od prysznica bez lat; HPL z przekladkami +1,3 cm</text>
+<line x1='1701' y1='1010' x2='1701' y2='1145' stroke='#333' marker-start='url(#ar)' marker-end='url(#ar)'/>
+<text x='1710' y='1081.1' class='td' text-anchor='start'>15,0 cm</text>
 <text x='40' y='1290' class='tt' text-anchor='start'>5. Przeszklenie fitness - rzut przy slupkach (x 4,68, N u gory)</text>
 <rect x='70' y='1330' width='478.8' height='36.1' fill='#f7f3ea'/>
 <rect x='70' y='1480.1' width='478.8' height='47.5' fill='#eef6fb'/>
@@ -342,18 +339,17 @@
 <text x='666' y='1785' class='ts' text-anchor='start'>slupki podwojne przy drzwiach, cokol zaczyna sie od x 0,90; w swietle drzwi bez cokolu</text>
 <circle cx='649' cy='1801' r='9' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><text x='649' y='1805' class='tn' text-anchor='middle'>19</text>
 <text x='666' y='1805' class='ts' text-anchor='start'>oscieznica nierdzewna / alu 0,85 x 2,05, prog niski z profilem dylatacyjnym</text>
-<rect x='1200' y='1240' width='515' height='262' fill='#fef9e7' stroke='#b7950b'/>
-<text x='1212' y='1262' class='tr' text-anchor='start'>Do rozstrzygniecia (rysunek tego nie zmienia):</text>
+<rect x='1200' y='1240' width='515' height='240' fill='#fef9e7' stroke='#b7950b'/>
+<text x='1212' y='1262' class='tr' text-anchor='start'>Przyjete (A) i do rozstrzygniecia (B-D):</text>
 <text x='1212' y='1284' class='ts' text-anchor='start'>A. Grubosc przyjeta: 15,0 cm (GK 1,25 + stelaz 10 + laty 2,5 + plyta 1,25), y 3,47-3,62.</text>
-<text x='1212' y='1305' class='ts' text-anchor='start'>    Przy prysznicu uklad 4b ma 17,5 cm + plytki - swiatlo ok. 0,94 zamiast 0,97 m,</text>
-<text x='1212' y='1326' class='ts' text-anchor='start'>    chyba ze plyta cementowa pojdzie od prysznica wprost na stelaz (15 cm).</text>
+<text x='1212' y='1305' class='ts' text-anchor='start'>    Prysznic: plyta wprost na stelazu, tez 15 cm. Swiatlo 0,97 m do plyty,</text>
+<text x='1212' y='1326' class='ts' text-anchor='start'>    ok. 0,96 m do okladu HPL. Bez pustki - szczelna hydroizolacja, suche drewno.</text>
 <text x='1212' y='1347' class='ts' text-anchor='start'>B. Zawory O200 (+2,45-2,65) wchodza ok. 1 cm w oczep (spod +2,64) -</text>
 <text x='1212' y='1368' class='ts' text-anchor='start'>    os zaworow trzeba obnizyc do ok. +2,52.</text>
 <text x='1212' y='1389' class='ts' text-anchor='start'>C. Gora sciany: tak samo jak na detalu wentylacji:</text>
 <text x='1212' y='1410' class='ts' text-anchor='start'>    konczy sie pod dzwigarami, a folia sufitu jest ciagla nad nia. Platew (y 3,60)</text>
 <text x='1212' y='1431' class='ts' text-anchor='start'>    wtedy nie koliduje. Akustyka nad folia miedzy dzwigarami - do decyzji.</text>
 <text x='1212' y='1452' class='ts' text-anchor='start'>D. Cokol +0,10 - lepiej drewno 15 cm nad posadzka.</text>
-<text x='1212' y='1473' class='ts' text-anchor='start'>E. Uklad warstw po stronie prysznica nie ma decyzji (4b - propozycja).</text>
 <text x='1200' y='1535' class='tt' text-anchor='start'>Ilosci (orientacyjnie)</text>
 <text x='1200' y='1556' class='ts' text-anchor='start'>sciana 25,0 m2 bez otworow; drewno 50 x 100 ok. 91 m;</text>
 <text x='1200' y='1573' class='ts' text-anchor='start'>cokol i podwalina ok. 10,3 m; belka 28 x 20 ok. 11,0 m; ciezar sciany ok. 40-45 kg/m2 (1,1-1,3 kN/m).</text>

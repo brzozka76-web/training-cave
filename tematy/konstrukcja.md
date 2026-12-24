@@ -47,7 +47,7 @@ Styropian idzie bez przerwy aż pod płytę dachową. Dolna blacha płyty ma nac
 ## Ściana działowa między halą a fitness
 - Stelaż drewniany 5 × 10 cm z wełną, od strony hali folia aluminiowa i płyta cementowa.
 - Stoi na belce w chudziaku i nie obciąża ściany niecki. U góry ma 25 mm luzu na ugięcie dachu.
-- Z okładzinami ma 15 cm. Do rozstrzygnięcia zostały warstwy od strony prysznica, bo pełny układ zabiera tam jeszcze 2,5 cm.
+- Z okładzinami ma 15 cm. Od strony prysznica płyta cementowa jest wprost na stelażu, z hydroizolacją i okładziną HPL.
 
 ## Elewacje
 ## Koszt konstrukcji
