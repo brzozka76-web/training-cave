@@ -36,7 +36,7 @@
 <line x1='1060.9' y1='106' x2='1060.9' y2='624.4' stroke='#8a6a3a' stroke-width='2' stroke-dasharray='8 4'/>
 <line x1='1266.8' y1='106' x2='1266.8' y2='624.4' stroke='#8a6a3a' stroke-width='2' stroke-dasharray='8 4'/>
 <rect x='50' y='355.8' width='803.5' height='10.8' fill='#e3c94b' stroke='#7d6608'/>
-<rect x='751.3' y='106' width='8.6' height='249.8' fill='#e3c94b' stroke='#7d6608'/>
+<rect x='748' y='106' width='11.9' height='249.8' fill='#e3c94b' stroke='#7d6608'/>
 <polyline points='759.9,343.6 914,343.6 914,127.6 1194.8,127.6' fill='none' stroke='#d35400' stroke-width='22' opacity='0.45'/>
 <rect x='1184' y='116.8' width='21.6' height='21.6' fill='#fff' stroke='#d35400' stroke-width='2.5'/>
 <rect x='826.2' y='335' width='17.3' height='17.3' fill='#fff' stroke='#d35400' stroke-width='2'/>

@@ -12,7 +12,7 @@
 <rect x='66' y='161.2' width='376' height='28.8' fill='url(#mur)' stroke='#444'/>
 <rect x='128.4' y='166' width='140' height='17' fill='#fff' opacity='0.85'/>
 <text x='197.2' y='178.8' class='tg' text-anchor='middle'>sciana N: Silka 18 + EPS 20</text>
-<rect x='66' y='190' width='54.4' height='555.2' fill='#f5efe2'/>
+<rect x='66' y='190' width='47.2' height='555.2' fill='#f5efe2'/>
 <rect x='139.6' y='190' width='302.4' height='579.2' fill='url(#plyt)' stroke='none'/>
 <rect x='139.6' y='190' width='176' height='208' fill='#dcedf7'/>
 <rect x='139.6' y='590' width='192' height='155.2' fill='#dcedf7'/>
@@ -21,11 +21,11 @@
 <text x='174.8' y='801.2' class='tg' text-anchor='middle'>polka N 0,28 (rosliny, oparcie pokrywy)</text>
 <rect x='66' y='814' width='376' height='19.2' fill='#6fb9e3' stroke='#2b7bb0'/>
 <text x='178' y='828.4' class='tg' text-anchor='middle'>niecka</text>
-<rect x='120.4' y='190' width='19.2' height='555.2' fill='url(#stel)' stroke='#5d6d7e' stroke-width='1.2'/>
+<rect x='113.2' y='190' width='26.4' height='555.2' fill='url(#stel)' stroke='#5d6d7e' stroke-width='1.2'/>
 <rect x='66' y='745.2' width='281.6' height='24' fill='url(#stel)' stroke='#5d6d7e' stroke-width='1.2'/>
 <rect x='101.2' y='750' width='170' height='15' fill='#fff' opacity='0.85'/>
 <text x='186' y='764.4' class='tg' text-anchor='middle'>sciana dzialowa z okladzinami 15 cm</text>
-<rect x='122.3' y='228.4' width='15' height='166' fill='#fff' opacity='0.85'/><text x='134' y='311.6' class='tg' text-anchor='middle' transform='rotate(-90 134 311.6)'>sciana szatni na stelazu</text>
+<rect x='118.8' y='228.4' width='15' height='166' fill='#fff' opacity='0.85'/><text x='130' y='311.6' class='tg' text-anchor='middle' transform='rotate(-90 130 311.6)'>sciana szatni na stelazu</text>
 <rect x='139.6' y='398' width='192' height='16' fill='none' stroke='#8895a0' stroke-width='1' stroke-dasharray='3 3'/>
 <rect x='315.6' y='190' width='16' height='224' fill='none' stroke='#8895a0' stroke-width='1' stroke-dasharray='3 3'/>
 <rect x='331.6' y='574' width='16' height='171.2' fill='none' stroke='#8895a0' stroke-width='1' stroke-dasharray='3 3'/>
@@ -41,10 +41,10 @@
 <path d='M 294.8 399.6 L 280.4 455.6 L 266 399.6' fill='none' stroke='#222' stroke-width='2'/>
 <line x1='182.8' y1='399.6' x2='266' y2='399.6' stroke='#222' stroke-dasharray='4 3'/>
 <text x='206.8' y='434.8' class='tg' text-anchor='middle'>drzwi skladane 0,70</text>
-<rect x='120.4' y='430' width='19.2' height='128' fill='#fff'/>
-<line x1='120.4' y1='430' x2='69.2' y2='430' stroke='#333' stroke-width='1.5'/>
-<text x='93.2' y='494' class='tg' text-anchor='middle'>drzwi</text>
-<text x='93.2' y='510' class='tg' text-anchor='middle'>0,80</text>
+<rect x='113.2' y='430' width='26.4' height='128' fill='#fff'/>
+<line x1='113.2' y1='430' x2='69.2' y2='430' stroke='#333' stroke-width='1.5'/>
+<text x='90' y='494' class='tg' text-anchor='middle'>drzwi</text>
+<text x='90' y='510' class='tg' text-anchor='middle'>0,80</text>
 <rect x='139.6' y='190' width='176' height='24' fill='#d5d8dc' stroke='#555'/>
 <text x='206.8' y='206' class='tg' text-anchor='middle'>zabudowa stelaza 15 cm</text>
 <rect x='198.8' y='214' width='57.6' height='78.4' rx='24' fill='#fff' stroke='#333' stroke-width='1.2'/>
@@ -89,7 +89,7 @@
 <text x='540' y='96' class='h2'>2. Widok z korytarza na N - WC (lewo W, prawo E)</text>
 <rect x='599.2' y='202.8' width='257.6' height='9.6' fill='#c99a62' stroke='#6b4520' stroke-width='0.6'/>
 <text x='728.8' y='194.8' class='tg' text-anchor='middle'>folia Al pod dzwigarami, pod nia lamele</text>
-<rect x='599.2' y='212.4' width='19.2' height='407.6' fill='url(#stel)' stroke='#5d6d7e' stroke-width='1.2'/>
+<rect x='592' y='212.4' width='26.4' height='407.6' fill='url(#stel)' stroke='#5d6d7e' stroke-width='1.2'/>
 <rect x='618.4' y='236' width='177.9' height='384' fill='#e9edf0' stroke='#4a5560' stroke-width='1.2'/>
 <rect x='661.6' y='296.8' width='112' height='318.4' fill='#d5dbe0' stroke='#4a5560' stroke-width='1.3'/>
 <line x1='717.6' y1='296.8' x2='717.6' y2='615.2' stroke='#4a5560' stroke-dasharray='5 3'/>
@@ -114,7 +114,7 @@
 <rect x='1156.4' y='229.6' width='192' height='390.4' fill='#e9edf0' stroke='#4a5560'/>
 <text x='1255.6' y='247.2' class='tg' text-anchor='middle'>sciana dzialowa z okladem HPL 8 mm</text>
 <rect x='1154.5' y='268' width='1.9' height='352' fill='#4a5560' stroke='#222' stroke-width='0.8'/>
-<rect x='1348.4' y='203.6' width='19.2' height='416.4' fill='url(#stel)' stroke='#5d6d7e' stroke-width='1.2'/>
+<rect x='1348.4' y='203.6' width='26.4' height='416.4' fill='url(#stel)' stroke='#5d6d7e' stroke-width='1.2'/>
 <rect x='1167.6' y='616.8' width='169.6' height='3.2' fill='#7f8c8d'/>
 <rect x='1342' y='284' width='4' height='176' fill='#7f8c8d'/>
 <rect x='1306.8' y='284' width='35.2' height='4.8' fill='#7f8c8d'/>

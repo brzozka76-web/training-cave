@@ -6,11 +6,11 @@
 <text x='30' y='36' class='h'>Zabudowa maszynowni: rzut i przekroj</text>
 <text x='30' y='58' class='t'>2026-12-23. Maszynownia 2,50 x 3,47 m. Centrala - krocce boczne, wykonanie lewe. Zespol DX z obejsciem i mieszaniem, bez wentylatora przewietrzania. Uklad orientacyjny - do potwierdzenia po DTR urzadzen.</text>
 <text x='30' y='105' class='tb'>RZUT (urzadzenia na posadzce - wypelnione, pod stropem - kontury przerywane / kolorowe)</text>
-<rect x='224' y='244' width='600' height='800' fill='#dfe3e6' stroke='#999'/>
-<rect x='264' y='284' width='560' height='760' fill='#8f9ea9'/>
-<rect x='300' y='320' width='524' height='724' fill='#fff'/>
-<rect x='800' y='320' width='24' height='724' fill='#e2c496' stroke='#8a6a3a'/>
-<rect x='300' y='1014' width='524' height='30' fill='#e2c496' stroke='#8a6a3a'/>
+<rect x='224' y='244' width='606' height='800' fill='#dfe3e6' stroke='#999'/>
+<rect x='264' y='284' width='566' height='760' fill='#8f9ea9'/>
+<rect x='300' y='320' width='530' height='724' fill='#fff'/>
+<rect x='800' y='320' width='30' height='724' fill='#e2c496' stroke='#8a6a3a'/>
+<rect x='300' y='1014' width='530' height='30' fill='#e2c496' stroke='#8a6a3a'/>
 <rect x='224' y='520' width='76' height='180' fill='#fff'/>
 <path d='M 224 700 L 44 700 A 180 180 0 0 1 224 520' fill='none' stroke='#777' stroke-dasharray='4 3'/>
 <rect x='310' y='1014' width='170' height='30' fill='#fff'/>
