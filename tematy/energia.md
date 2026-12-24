@@ -2,7 +2,7 @@
 > Wszystko na prąd: pompy ciepła, odzysk ciepła i fotowoltaika. Bez gazu.
 - 5 800 kWh: prądu rocznie bez jacuzzi
 - 6 250 kWh: z jacuzzi
-- ok. 16 kW: największy pobór mocy
+- ok. 19 kW: największy pobór mocy
 - 125–218 tys. zł: ogrzewanie, PV i elektryka
 
 ## Ile kosztuje prąd w roku
@@ -46,7 +46,8 @@ Wersja z jacuzzi, hala poza pływaniem 27 °C.
 | Szatnia | grzejnik 300–500 W |
 
 ## Elektryka i bezpieczeństwo
-- Moc zainstalowana ok. 23,5 kW, szczyt zimą ok. 16 kW, w postoju 1–4 kW.
+- Moc zainstalowana ok. 30 kW. Szczyt zimą: ok. 17 kW przy pływaniu, ok. 19 kW z jacuzzi po pływaniu. W postoju 1–4 kW.
+- Jacuzzi i pływanie nie razem. Przy dużym poborze sterownik wyłącza kolejno: ładowanie auta, grzałki pompy ciepła, grzałkę ciepłej wody i grzałkę jacuzzi.
 - W niecce i do 2 m od krawędzi tylko bardzo niskie napięcie (strefy 0 i 1 wg PN-HD 60364-7-702). Oświetlenie podwodne 12 V.
 - Wyłączniki różnicowoprądowe 30 mA na obwodach hali, maszynowni i gniazd.
 - Uziom otokowy i połączenia wyrównawcze: zbrojenie niecki, ramy, kanały, elementy pokrywy.

@@ -27,7 +27,7 @@
 - Przepływ ok. 7 m³/h, pełna wymiana wody w ok. 6 h, pompa ok. 10 h dziennie na niskich obrotach.
 - Każdy skimmer i odpływ ma osobną rurę do maszynowni. Rury leżą w rowkach ocieplenia.
 - Próba ciśnieniowa 6 bar przez 24 h przed zasypaniem.
-- Płukanie filtra raz w tygodniu, ok. 26 m³ wody rocznie.
+- Płukanie filtra raz w tygodniu, ok. 26 m³ wody rocznie. Ta woda trafia na teren działki, nie do przydomowej oczyszczalni.
 
 ## Pokrywa podnoszona pod sufit
 - 3 segmenty 5,05 × 2,46 m, po ok. 35 kg, jeden wał, 12 pasów i silnik ok. 0,25 kW.
